@@ -14,6 +14,12 @@ B = json.load(open(blocks_path))
 ARCHIVE_START = 375
 
 ADOBE_IMAGES = {2248, 2253, 2258}
+# Our own figures (curves.py) in place of the Adobe Stock images
+REPLACE_IMAGES = {
+    2248: ('normal-curve.svg', 'A bell-shaped normal curve. The mean, median, and mode line up at the peak in the center, and the two sides mirror each other.'),
+    2253: ('normal-curve-68.svg', 'A normal curve with the area within one standard deviation of the mean shaded: 34% on each side of the mean, 68% in all.'),
+    2258: ('normal-curve-typical.svg', 'A normal curve divided into low, average, and high. The average band, within one standard deviation of the mean, holds about two-thirds of the population.'),
+}
 NOT_HEADINGS = {578, 579, 580, 581, 620, 1743, 2295, 2903}  # example statements and sentences, not headings
 DROP_PAGE = re.compile(r'self-quiz|^optional|^articulating and sharing|^notes from our reading vacations|video|imls cuts|skills lab: excel skills|skills lab: i\.r\.b\. at unt', re.I)
 DROP_SUBSECTION = {'module to-do list'}
@@ -122,7 +128,7 @@ def render_blocks(blocks, prefix, fig_prefix):
             continue
         if x['type'] == 'img':
             if x['i'] in ADOBE_IMAGES:
-                continue
+                x = dict(x, src=REPLACE_IMAGES[x['i']][0], alt=REPLACE_IMAGES[x['i']][1])
             close_lists()
             used_figs.add(x['src'])
             alt = html.escape(x['alt'] or 'Figure')
