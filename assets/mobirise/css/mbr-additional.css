@@ -2564,3 +2564,13 @@ a {
     gap: 1rem;
   }
 }
+
+/* Once the page scrolls, give the menu a solid white band so page text doesn't show through or above it */
+.cid-tJS6tZXiPa .navbar.navbar-short {
+  background: #ffffff !important;
+  box-shadow: 0 1px 0 #e7ebf1 !important;
+}
+.cid-tJS6tZXiPa .navbar.navbar-short .container {
+  background: #ffffff !important;
+  box-shadow: none;
+}
