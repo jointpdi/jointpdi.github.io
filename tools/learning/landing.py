@@ -10,8 +10,11 @@ HEAD = open(os.path.join(build, 'shell_head.html')).read()
 FOOT = open(os.path.join(build, 'shell_foot.html')).read()
 
 modules = '\n'.join(
-    f'          <li><a href="learning/module-{m["num"]}.html">{html.escape(m["name"], quote=False)}</a>'
-    f'<span class="module-summary">{html.escape(m["summary"], quote=False)}</span></li>'
+    f'          <li><a class="module-card" href="learning/module-{m["num"]}.html">'
+    f'<span class="module-num" aria-hidden="true">{m["num"]}</span>'
+    f'<span class="module-body"><span class="module-title">{html.escape(m["name"], quote=False)}</span>'
+    f'<span class="module-summary">{html.escape(m["summary"], quote=False)}</span></span>'
+    f'<span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>'
     for m in L['modules'])
 objectives = '\n'.join(f'          <li>{o}</li>' for o in L['objectives'])
 
@@ -47,6 +50,7 @@ body = f'''
   <section class="learning-block" id="modules">
     <div class="container">
       <h2>Modules</h2>
+      <p>Open a module to read its overview, readings, research steps, and skills lab.</p>
       <ol class="module-list">
 {modules}
       </ol>

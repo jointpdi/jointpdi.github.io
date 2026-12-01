@@ -32,17 +32,21 @@
     .credit { background: #f5f8fc; border-left: 4px solid #1b5eab; padding: 1rem 1.25rem; margin: 1.25rem 0 0; color: #444; }
     .credit p { margin: 0 0 0.5rem; font-size: 0.97rem; }
     .credit p:last-child { margin-bottom: 0; }
-    .module-list { margin: 0; padding-left: 1.5rem; }
-    .module-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0f2f6; line-height: 1.45; }
-    .module-list li::marker { color: #aaa; font-weight: 600; }
-    .module-list a { font-weight: 600; color: #222; }
-    .module-list a:hover { color: #1b5eab; }
-    .module-list .module-summary { display: block; color: #666; font-size: 0.93rem; margin-top: 0.2rem; }
+    .module-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+    .module-card { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border: 1px solid #dfe4ec; border-radius: 10px; background: #fff; color: inherit; text-decoration: none !important; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s; }
+    .module-card:hover, .module-card:focus-visible { border-color: #1b5eab; background: #f5f8fc; box-shadow: 0 4px 14px rgba(27, 94, 171, 0.12); }
+    .module-num { flex: 0 0 auto; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #1b5eab; color: #fff; font-weight: 700; font-size: 1.05rem; display: flex; align-items: center; justify-content: center; }
+    .module-body { flex: 1 1 auto; min-width: 0; }
+    .module-title { display: block; font-weight: 700; color: #1b5eab; font-size: 1.05rem; line-height: 1.35; }
+    .module-list .module-summary { display: block; color: #555; font-size: 0.93rem; line-height: 1.45; margin-top: 0.2rem; }
+    .module-go { flex: 0 0 auto; color: #1b5eab; font-weight: 600; font-size: 0.92rem; white-space: nowrap; }
+    .module-card:hover .module-go { text-decoration: underline; }
     .downloads { list-style: none; padding: 0; margin: 0; }
     .downloads li { padding: 0.6rem 0; border-bottom: 1px solid #f0f2f6; }
     .downloads .file-title { font-weight: 600; color: #222; display: block; }
     .downloads .file-meta { color: #666; font-size: 0.93rem; }
-    .downloads a.file-link { margin-right: 0.9rem; font-size: 0.9rem; font-weight: 600; color: #1b5eab; }
+    .downloads a.file-link { display: inline-block; margin: 0.45rem 0.5rem 0 0; padding: 0.35rem 0.9rem; border: 1px solid #1b5eab; border-radius: 999px; font-size: 0.9rem; font-weight: 600; color: #1b5eab; text-decoration: none !important; }
+    .downloads a.file-link:hover, .downloads a.file-link:focus-visible { background: #1b5eab; color: #fff; }
     .note { color: #777; font-size: 0.93rem; margin-top: 1rem; }
     .lesson { padding: 0 0 3rem; }
     .lesson-toc { background: #f5f8fc; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
@@ -64,7 +68,7 @@
     .lesson-section th { background: #f5f8fc; font-weight: 700; }
     .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
     .lesson-pager a { color: #1b5eab; }
-    @media (max-width: 767px) { .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
+    @media (max-width: 767px) { .module-go { display: none; } .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
   </style>
 </head>
 <body>
@@ -148,17 +152,18 @@
   <section class="learning-block" id="modules">
     <div class="container">
       <h2>Modules</h2>
+      <p>Open a module to read its overview, readings, research steps, and skills lab.</p>
       <ol class="module-list">
-          <li><a href="learning/module-1.html">Locating Your Topic &amp; Creating Your Organizational System</a><span class="module-summary">In this module, we will explore topic selection and research organization.</span></li>
-          <li><a href="learning/module-2.html">Launching the Research and Writing Processes</a><span class="module-summary">In this module, we will launch your research and writing, and revise your topic.</span></li>
-          <li><a href="learning/module-3.html">Developing the Literature Review, Hypotheses, and Research Questions</a><span class="module-summary">In this module, you will further develop your literature review and draft your hypothesis(es) (H) and/or research question(s) (RQ).</span></li>
-          <li><a href="learning/module-4.html">Building Your Research Data Infrastructure, Articulating Your Focus, and Planning for Research Quality</a><span class="module-summary">In this module, you will build research data infrastructure, articulate the unit of analysis and population of your study, and plan for research quality.</span></li>
-          <li><a href="learning/module-5.html">Diving into Research Method(s)</a><span class="module-summary">In this module, you will explore research methods from autoethnography to focus groups to surveying and more.</span></li>
-          <li><a href="learning/module-6.html">Performing Descriptive Statistical Analysis</a><span class="module-summary">In this first of our two statistics modules, we will explore descriptive statistics such as counts, medians, and interquartile ranges.</span></li>
-          <li><a href="learning/module-7.html">Undertaking Inferential Statistical Analysis</a><span class="module-summary">In this second statistics module, we move from describing a dataset to inferential statistics: hypothesis testing, chi-square tests, t-tests, ANOVA, and regression.</span></li>
-          <li><a href="learning/module-8.html">Finalizing Your Study Design and Data Management Plan... and Preparing to Write Your Findings, Results, Discussion, and Conclusions</a><span class="module-summary">In this module, we will wrap up research preparation and review best practices for the reporting-half of journal articles.</span></li>
-          <li><a href="learning/module-9.html">Exploring Publishing Genres, Opportunities, and Strategies</a><span class="module-summary">In this module, you will explore publishing genres, opportunities, and strategies.</span></li>
-          <li><a href="learning/module-10.html">Submitting, Communicating, Championing, Celebrating, &amp; Continuing Your Research</a><span class="module-summary">In this module, we will wrap up your research plan and this course: which journals you'll target, how you'll share your findings, how to package your research for promotion or tenure, research prizes, and a multi-year research agenda.</span></li>
+          <li><a class="module-card" href="learning/module-1.html"><span class="module-num" aria-hidden="true">1</span><span class="module-body"><span class="module-title">Locating Your Topic &amp; Creating Your Organizational System</span><span class="module-summary">In this module, we will explore topic selection and research organization.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-2.html"><span class="module-num" aria-hidden="true">2</span><span class="module-body"><span class="module-title">Launching the Research and Writing Processes</span><span class="module-summary">In this module, we will launch your research and writing, and revise your topic.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-3.html"><span class="module-num" aria-hidden="true">3</span><span class="module-body"><span class="module-title">Developing the Literature Review, Hypotheses, and Research Questions</span><span class="module-summary">In this module, you will further develop your literature review and draft your hypothesis(es) (H) and/or research question(s) (RQ).</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-4.html"><span class="module-num" aria-hidden="true">4</span><span class="module-body"><span class="module-title">Building Your Research Data Infrastructure, Articulating Your Focus, and Planning for Research Quality</span><span class="module-summary">In this module, you will build research data infrastructure, articulate the unit of analysis and population of your study, and plan for research quality.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-5.html"><span class="module-num" aria-hidden="true">5</span><span class="module-body"><span class="module-title">Diving into Research Method(s)</span><span class="module-summary">In this module, you will explore research methods from autoethnography to focus groups to surveying and more.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-6.html"><span class="module-num" aria-hidden="true">6</span><span class="module-body"><span class="module-title">Performing Descriptive Statistical Analysis</span><span class="module-summary">In this first of our two statistics modules, we will explore descriptive statistics such as counts, medians, and interquartile ranges.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-7.html"><span class="module-num" aria-hidden="true">7</span><span class="module-body"><span class="module-title">Undertaking Inferential Statistical Analysis</span><span class="module-summary">In this second statistics module, we move from describing a dataset to inferential statistics: hypothesis testing, chi-square tests, t-tests, ANOVA, and regression.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-8.html"><span class="module-num" aria-hidden="true">8</span><span class="module-body"><span class="module-title">Finalizing Your Study Design and Data Management Plan... and Preparing to Write Your Findings, Results, Discussion, and Conclusions</span><span class="module-summary">In this module, we will wrap up research preparation and review best practices for the reporting-half of journal articles.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-9.html"><span class="module-num" aria-hidden="true">9</span><span class="module-body"><span class="module-title">Exploring Publishing Genres, Opportunities, and Strategies</span><span class="module-summary">In this module, you will explore publishing genres, opportunities, and strategies.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
+          <li><a class="module-card" href="learning/module-10.html"><span class="module-num" aria-hidden="true">10</span><span class="module-body"><span class="module-title">Submitting, Communicating, Championing, Celebrating, &amp; Continuing Your Research</span><span class="module-summary">In this module, we will wrap up your research plan and this course: which journals you'll target, how you'll share your findings, how to package your research for promotion or tenure, research prizes, and a multi-year research agenda.</span></span><span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>
       </ol>
       <p class="note">Readings and resources link to outside sites as they were listed in the course.</p>
     </div>
