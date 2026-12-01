@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-30
+
+- New Learning page: the Level 1 course "Research Will Save Us" by Sarah Ryan (UNT), with all 10 modules, the course workbook (Word and PDF), and the whole course as one PDF. Personal contact details, UNT course policies, quizzes, discussion boards, and links into the closed Canvas course are left out.
+- Learning added to the menu and footer on every page; the home page Learning and Practicum cards link to their pages.
+
 ## 2026-11-06
 
 - Showcases: linked the CRISPR Communication slides and added Jessica Spence and Cozette Comer to its team.

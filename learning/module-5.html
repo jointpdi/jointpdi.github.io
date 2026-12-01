@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.9.13, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="../assets/images/jpdi-128x127.png" type="image/x-icon">
+  <meta name="description" content="Research Will Save Us, Module 5: Diving into Research Method(s). Open course materials from Joint PDI Level 1.">
+
+  <title>Module 5: Diving into Research Method(s) | Joint PDI</title>
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="../assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="../assets/theme/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V"><link rel="stylesheet" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V" type="text/css">
+  <style>
+    body { background: #fff; }
+    .learning-hero { padding: 8.5rem 0 1.5rem; text-align: center; }
+    .learning-hero h1 { font-size: 2.4rem; font-weight: 700; color: #333; margin: 0 auto 1rem; max-width: 52rem; line-height: 1.2; }
+    .learning-hero p { max-width: 46rem; margin: 0 auto 0.75rem; color: #666; font-size: 1.05rem; line-height: 1.6; }
+    .learning-hero .eyebrow { font-size: 0.95rem; font-weight: 600; color: #888; margin-bottom: 0.5rem; }
+    .learning-hero .eyebrow a { color: #1b5eab; }
+    .learning-block { padding: 2rem 0; border-top: 1px solid #e7ebf1; }
+    .learning-block .container, .lesson .container { max-width: 860px; }
+    .learning-block h2 { font-size: 1.75rem; font-weight: 700; color: #333; margin-bottom: 0.75rem; }
+    .learning-block p, .learning-block li { color: #444; line-height: 1.6; }
+    .credit { background: #f5f8fc; border-left: 4px solid #1b5eab; padding: 1rem 1.25rem; margin: 1.25rem 0 0; color: #444; }
+    .credit p { margin: 0 0 0.5rem; font-size: 0.97rem; }
+    .credit p:last-child { margin-bottom: 0; }
+    .module-list { margin: 0; padding-left: 1.5rem; }
+    .module-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0f2f6; line-height: 1.45; }
+    .module-list li::marker { color: #aaa; font-weight: 600; }
+    .module-list a { font-weight: 600; color: #222; }
+    .module-list a:hover { color: #1b5eab; }
+    .module-list .module-summary { display: block; color: #666; font-size: 0.93rem; margin-top: 0.2rem; }
+    .downloads { list-style: none; padding: 0; margin: 0; }
+    .downloads li { padding: 0.6rem 0; border-bottom: 1px solid #f0f2f6; }
+    .downloads .file-title { font-weight: 600; color: #222; display: block; }
+    .downloads .file-meta { color: #666; font-size: 0.93rem; }
+    .downloads a.file-link { margin-right: 0.9rem; font-size: 0.9rem; font-weight: 600; color: #1b5eab; }
+    .note { color: #777; font-size: 0.93rem; margin-top: 1rem; }
+    .lesson { padding: 0 0 3rem; }
+    .lesson-toc { background: #f5f8fc; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    .lesson-toc h2 { font-size: 1rem; font-weight: 700; color: #555; margin: 0 0 0.4rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .lesson-toc ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+    .lesson-toc li { font-size: 0.93rem; padding: 0.15rem 0; break-inside: avoid; }
+    .lesson-toc a { color: #1b5eab; }
+    .lesson-section { padding: 1.75rem 0 0.5rem; border-top: 1px solid #e7ebf1; margin-top: 1.25rem; scroll-margin-top: 6rem; }
+    .lesson-section h2 { font-size: 1.5rem; font-weight: 700; color: #333; margin-bottom: 0.9rem; }
+    .lesson-section h3 { font-size: 1.2rem; font-weight: 700; color: #1b5eab; margin: 1.4rem 0 0.5rem; }
+    .lesson-section h4 { font-size: 1.02rem; font-weight: 700; color: #333; margin: 1.1rem 0 0.35rem; }
+    .lesson-section p, .lesson-section li { color: #333; line-height: 1.65; font-size: 1rem; }
+    .lesson-section a { color: #1b5eab; word-break: break-word; }
+    .lesson-section figure { margin: 1.25rem 0; text-align: center; }
+    .lesson-section figure img { max-width: 100%; height: auto; border: 1px solid #e7ebf1; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
+    .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
+    .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
+    .lesson-pager a { color: #1b5eab; }
+    @media (max-width: 767px) { .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+
+  <section data-bs-version="5.1" class="menu menu2 cid-tJS6tZXiPa" once="menu" id="menu02-learning">
+    <nav class="navbar navbar-dropdown navbar-fixed-top navbar-expand-lg">
+      <div class="container">
+        <div class="navbar-brand">
+          <span class="navbar-logo">
+            <a href="../index.html">
+              <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo" style="height: 3rem;">
+            </a>
+          </span>
+          <span class="navbar-caption-wrap"><a class="navbar-caption text-black text-primary display-4" href="../index.html#header05-1">Joint PDI</a></span>
+        </div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbarSupportedContent" data-bs-target="#navbarSupportedContent" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true">
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#features04-w" aria-expanded="false">Program</a></li>
+            <li class="nav-item"><a class="nav-link link text-primary display-4" style="font-weight: 700;" href="../learning.html" aria-current="page">Learning</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../project-showcase.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../news.html">News</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#header01-7">About</a></li>
+            <!-- <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="https://forms.gle/Ew8s939y2Lqpd4m99" target="_blank">Contacts</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+
+  <section class="learning-hero">
+    <div class="container">
+      <p class="eyebrow"><a href="../learning.html">Research Will Save Us</a> &middot; Module 5 of 10</p>
+      <h1>Diving into Research Method(s)</h1>
+    </div>
+  </section>
+  <section class="lesson">
+    <div class="container">
+      <nav class="lesson-toc" aria-label="On this page"><h2>On this page</h2><ol>
+<li><a href="#overview-learning-objectives-key-concepts-10-15-minutes">Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</a></li>
+<li><a href="#suggested-readings-60-minutes">Suggested Readings (60 minutes)</a></li>
+<li><a href="#research-step-5-1-entertain-possible-research-methods-determ">Research Step 5.1: Entertain Possible Research Methods &amp; Determine Your Human Subjects Research Pathway (10 minutes)</a></li>
+<li><a href="#research-step-5-2-explore-possible-research-method-s-select-">Research Step 5.2: Explore Possible Research Method(s) (select two or more methods pages; 90-180 minutes)</a></li>
+<li><a href="#method-1-autoethnography">Method 1: Autoethnography</a></li>
+<li><a href="#method-2-archival-research">Method 2: Archival Research</a></li>
+<li><a href="#method-3-case-study">Method 3: Case Study</a></li>
+<li><a href="#method-4-content-analysis">Method 4: Content Analysis</a></li>
+<li><a href="#method-5-experiment-staged-laboratory">Method 5: Experiment (staged, laboratory)</a></li>
+<li><a href="#method-6-focus-group">Method 6: Focus Group</a></li>
+<li><a href="#method-7-found-data-analysis">Method 7: Found-data Analysis</a></li>
+<li><a href="#method-8-interviewing">Method 8: Interviewing</a></li>
+<li><a href="#method-9-machine-analysis">Method 9: Machine Analysis</a></li>
+<li><a href="#method-10-legal-analysis">Method 10: Legal Analysis</a></li>
+<li><a href="#method-11-observation-naturalistic-participatory">Method 11: Observation (naturalistic, participatory)</a></li>
+<li><a href="#method-12-surveying-i-e-a-crash-course-on-surveying">Method 12: Surveying; i.e., a crash course on surveying</a></li>
+<li><a href="#method-13-systematic-and-other-literature-reviews-as-researc">Method 13: Systematic and Other Literature Reviews (as Research)</a></li>
+<li><a href="#method-14-text-mining">Method 14: Text Mining</a></li>
+<li><a href="#method-15-other-methods">Method 15: Other Methods</a></li>
+<li><a href="#research-step-5-3-consider-a-triangulated-research-methods-d">Research Step 5.3: Consider a (Triangulated) Research Methods Design (15-20 minutes)</a></li>
+<li><a href="#research-step-5-4-explore-the-i-r-b-optional-but-highly-reco">Research Step 5.4: Explore the I.R.B. (optional but highly recommended; 15-25 minutes)</a></li>
+<li><a href="#research-5-5-engage-your-research-support-team-and-possible-">Research 5.5: Engage Your Research Support Team (and Possible Co-Authors!) (5-10 minutes)</a></li>
+      </ol></nav>
+<section class="lesson-section" id="overview-learning-objectives-key-concepts-10-15-minutes">
+<h2>Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</h2>
+<h3>Overview</h3>
+<p>In this module, you will explore research methods from autoethnography to focus groups to surveying and more. This exploration is the heart of this course. You should leave this course with more knowledge and nuance about the various methods that social scientists use. When you reach the 15 methods pages, you can choose which methods to explore. Plan to spend a couple of hours learning about methods. In case you do not choose <em>Method 15: Other Methods</em>, I want to share two pieces of advice from that page:</p>
+<ol>
+<li>Know that the methods covered in this module are by no means exhaustive, and</li>
+<li>Do not be concerned if your idea for conducting research does not seem to have a name.</li>
+</ol>
+<p>Both messages are meant to encourage you to accept uncertainty. New researchers will notice all of the ways that we exert control over our research; seasoned researchers will understand that uncertainty is a part of every research project too. Uncertainty arises from our failures and out of our discoveries. When I conduct semi-structured interviewing, for instance, I write a script that I hope will work well and then I embrace the uncertainty of not knowing how real humans will respond to that script. I am uncertain because I am not in my interviewees' shoes; I am always surprised by aspects of their lives and experiences.</p>
+<p>By the end of this module, you will have decided if you'll be conducting human subjects research, entertained a variety of methods for your research--as well as a triangulated design that would include multiple methods and/or data sources, thought about your research team, and more. This module involves our last foundational study-design content before we jump into statistics. But your work can continue outside of and beyond this module. The materials in this module will remain available to you as you complete your I.R.B. application, or write a research grant proposal, or describe the benefits and limitations of research methods in your journal article, etc.</p>
+<h3>Learning Objectives</h3>
+<p>This Module will help you make progress on the following course learning objectives:</p>
+<ol>
+<li>Create organizational systems and marshal human support for your research</li>
+<li>Understand and plan for reliable, valid, and high-quality research</li>
+<li>Explore, describe, and adopt social science research methodologies</li>
+<li>Describe and follow human subjects research ethics rules and guidelines</li>
+<li>Discover or create research data collection instruments</li>
+<li>Meet other researchers and find connections in a research community</li>
+</ol>
+<h3>Meet a Librarian-Scholar Specializing in Bibliometrics</h3>
+<p>Bibliometrics is a hybrid, applied research technique for analyzing academic literature and research output, focusing on metrics such as citations, journal impact factors, and author productivity indicators to evaluate the impact and influence of scholarly publications and individuals within a particular field or across fields. This module does not include bibliometrics as its own research method. But, the technique is related to methods described in this module, including: content analysis, found-data analysis, systematic reviewing, and text mining.</p>
+<p>Still, no Library and Information Science (LIS) scholar would be well-grounded in research methods without considering bibliometrics. For an introduction to the topic, watch part or all of the <a href="https://www.youtube.com/watch?v=GvFrnyEB_9U" target="_blank" rel="noopener">Bibliometrics for Librarians video</a> by Dr. Selenay Aytac of Long Island University. Dr. Aytac has published extensively on bibliometrics, as her <a href="https://scholar.google.com/citations?user=DmRPt-0AAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar profile</a> demonstrates.</p>
+<h3>Key Concepts</h3>
+<p><em>Note: Due to the choose-your-own adventure nature of this module, you will cover only some of the following key concepts. Additionally, some concepts require you to do further, external research.</em></p>
+<ol>
+<li>Archival Research</li>
+<li>Autoethnography</li>
+<li>Belmont Report</li>
+<li>Bibliometrics</li>
+<li>Case Study Research</li>
+<li>Categorical Data/Nominal</li>
+<li>CITI (leading human subjects research course provider)</li>
+<li>Closed Research Item (e.g., survey question)</li>
+<li>Codebook</li>
+<li>Content Analysis</li>
+<li>Controlled Research Environment (e.g., laboratory)</li>
+<li>Census Data/U.S. Census Bureau Data</li>
+<li>Data Kind/Type (e.g., text, narrative)</li>
+<li>Data Level (e.g., nominal, ordinal, interval-ratio)</li>
+<li>Digital Humanities</li>
+<li>Dissonance (e.g., in data from different methods that are triangulated in one study)</li>
+<li>Double-barreled Questions</li>
+<li>Experiment(al) Research (e.g., lab experiment)</li>
+<li>Focus Group</li>
+<li>Found-data Analysis</li>
+<li>Henrietta Lacks</li>
+<li>Hypothesis(es)/Hs</li>
+<li>Informed Consent</li>
+<li>Institutional Review Board (I.R.B.)</li>
+<li>Instrument</li>
+<li>Intercoder/inter-rater Reliability</li>
+<li>Interval-ratio Data</li>
+<li>Interviewing</li>
+<li>Klaus Krippendorff</li>
+<li>Law Review/Law Journal</li>
+<li>Leading Question</li>
+<li>Legal Analysis</li>
+<li>Lemmatizing</li>
+<li>Literature Review</li>
+<li>Machine Analysis</li>
+<li>Machine Learning</li>
+<li>Mixed Methods</li>
+<li>Moderator</li>
+<li>Mutual (Un)Exclusivity</li>
+<li>Naturalistic Observation/Naturalistic Research</li>
+<li>Nominal/Categorical Data</li>
+<li>Non-interference</li>
+<li>Objectivity</li>
+<li>Open Research Item (e.g., survey question)</li>
+<li>Optical Character Recognition (OCR)</li>
+<li>Ordinal Data</li>
+<li>Participant Observation</li>
+<li>Population</li>
+<li>Principal Investigator (P.I., an I.R.B. term)</li>
+<li>PRISMA Framework (e.g., for systematic reviews)</li>
+<li>Protocol (I.R.B. protocol)</li>
+<li>Qualitative Research</li>
+<li>Quantitative Research</li>
+<li>Rapid Review</li>
+<li>Recruitment (of participants)</li>
+<li>Reliability</li>
+<li>Research Question(s)/RQs</li>
+<li>SALSA Framework (e.g., for systematic reviews)</li>
+<li>Sample</li>
+<li>Sampling Frame</li>
+<li>Script (e.g., semi-structured interview script, focus group script)</li>
+<li>Scoping Review</li>
+<li>Semi-Structured Interviewing</li>
+<li>Stemming</li>
+<li>Structured Interviewing</li>
+<li>Subjectivity</li>
+<li>Surveying (e.g., using a questionnaire)</li>
+<li>Systematic Review</li>
+<li>Text Mining</li>
+<li>Thick Description</li>
+<li>Title 45 of the U.S. Code of Federal Regulations (CFR)</li>
+<li>Tokenization</li>
+<li>Triangulated Methods</li>
+<li>Tuskegee Study</li>
+<li>Unstructured Interviewing</li>
+<li>User Experience (UX) Research</li>
+<li>Validity</li>
+</ol>
+</section>
+<section class="lesson-section" id="suggested-readings-60-minutes">
+<h2>Suggested Readings (60 minutes)</h2>
+<p>Instructions: Read at least two of these suggested readings</p>
+<h4>Library and Information Science Research Methods are Diverse and Nuanced</h4>
+<p>Chu, H., &amp; Ke, Q. (2017). Research methods: What's in the name?. <em>Library &amp; Information Science Research</em>, <em>39</em>(4), 284-294. Annotation: Challenging traditional definitions of research methods, this study examined hundreds of LIS articles and found that "data collection" is perhaps the best term for many LIS methods. The authors urged researchers to name their research methods by their data collection techniques.</p>
+<h4>Mixed Methods Research: Explanations, Justifications, and a Call for More MMR</h4>
+<p>Fidel, R. (2008). Are we there yet?: Mixed methods research in library and information science. <em>Library &amp; Information Science Research</em>, <em>30</em>(4), 265-272. Annotation: In this highly-regarded study, the authors describe the goals and benefits of mixed methods research (e.g., quantitative and qualitative), and demonstrate that LIS scholars do not publish sufficient MMR research.</p>
+<h4>Patron Segmentation, Research Methods Selection, and Another Call for Mixed Methods Research</h4>
+<p>Xie, I., Wang, S., &amp; Saba, M. (2021). Studies on blind and visually impaired users in LIS literature: A review of research methods. <em>Library &amp; Information Science Research</em>, <em>43</em>(3), 101109. Annotation: This research reviews the methodological choices, strengths, and weaknesses in 40 years of research on blind and visually impaired (BVI) patrons. It helps us think about segmenting patron populations, selecting appropriate methods, and thinking about our research methods gaps. One gap uncovered by this study: a lack of mixed methods research studies on BVI user experience.</p>
+<h4>A Machine Learning Study of How LIS Methods and Topics of Study Have Shifted over the Past 30 Years</h4>
+<p>Zhang, C., Tian, L., &amp; Chu, H. (2023). Usage frequency and application variety of research methods in library and information science: Continuous investigation from 1991 to 2021. <em>Information Processing &amp; Management</em>, <em>60</em>(6), 103507. Annotation: In a machine learning study/analysis of almost 30,000 LIS journal article abstracts and metadata, the researchers discovered that LIS researchers have moved from a system to user focus, and that they choose research methods based upon their topics.</p>
+</section>
+<section class="lesson-section" id="research-step-5-1-entertain-possible-research-methods-determ">
+<h2>Research Step 5.1: Entertain Possible Research Methods &amp; Determine Your Human Subjects Research Pathway (10 minutes)</h2>
+<p>Think about all the ways that organizations and individuals collect our data. Companies track our online shopping and in-store purchasing. Pollsters get us to answer questions via email or text solicitation. Cities record our traffic violations with cameras. Our neighbors make note of our physical comings and goings. Our friends and family (and students and coworkers) email, Teams chat, Zoom, text, call, etc. Every day, hundreds of entities obtain information from us. And now, it's our turn to ask for information.</p>
+<p>As Library and Information Science (LIS) researchers, we seek information for human good. We aren't trying to sell a product or persuade someone to vote in a certain way. We just want to understand how humans interact with information so that we can design better systems and support. Sometimes we want to validate the support systems we already have, like the university library with the multi-million dollar budget. Yes, that research has an agenda. But the agenda is not profit-motivated; our belief in the value of university libraries comes from our lived experiences watching them serve people well. And so, we approach data collection from a human services perspective. And we strive to seek data that matters!</p>
+<p>As you entertain possible research methods, or techniques for collecting original information and data, your hypothesis(es) and/or research question(s) are your north star. The question is: what sorts of data would best test these hypotheses and/or respond to these research questions? The nature, scope, and complexity of the Hs and RQs drive research methods decision making, including:</p>
+<ul>
+<li>what kind of data to collect (e.g., text, narrative, voice; text messages, email, typed survey responses)</li>
+<li>how much data to collect (e.g., 11 semi-structured interviews; 27 graphic medicine drawings)</li>
+<li>how much your research participants will be involved, empowered, interested, burdened, drained, etc.</li>
+</ul>
+<p>As you entertain possible research methods, you should take stock of what your hypothesis(es) and research question(s) require. To test a hypothesis, for example, you will need certain kinds of data (e.g., quantitative, possibly interval-ratio level). Beyond such technocratic concerns, your research will succeed when you think through a range of options and decide which approaches not only meet your H/RQ requirements but also honor your topic, your subject population, your desired outcomes, and the best practices of your discipline.</p>
+<h3>Let's Think Big!</h3>
+<p>For the next five minutes, think about the big picture of your research. You are trying to get useful and relevant information from documents or websites or human beings (etc.). How do you want to do this? Use the <a href="../learning.html#workbook">Research as a Series of Continuums</a>handout to think through some of the big-picture considerations, like how much control you want during data collection. After that, you need to make one big decision: Will any part of your research involve collecting data from real human beings? If your answer is yes, be sure to spend time exploring the human subjects/I.R.B. materials in this module.</p>
+</section>
+<section class="lesson-section" id="research-step-5-2-explore-possible-research-method-s-select-">
+<h2>Research Step 5.2: Explore Possible Research Method(s) (select two or more methods pages; 90-180 minutes)</h2>
+<p>In the following pages, you will read about a host of research methods. Please select at least two pages to explore and complete.</p>
+</section>
+<section class="lesson-section" id="method-1-autoethnography">
+<h2>Method 1: Autoethnography</h2>
+<h3>Description of the Method</h3>
+<p>Autoethnography is a qualitative research method where the researcher explores personal experiences to understand cultural phenomena. It emphasizes reflexivity and the researcher's subjective engagement with the cultural context under study. Carolyn Ellis is one of the most influential figures in autoethnography. She is known for her pioneering work in this methodology, particularly for advocating a blend of autobiography and ethnography to explore social issues through personal experiences. Ellis's writings have significantly shaped the development and understanding of autoethnography within qualitative research.</p>
+<p>What does autoethnography look like in practice? Like all research, autoethnography requires the establishment of rules prior to research data collection. For instance, the rules could include: Must journal at least 1 page 5 days per week, or Must collect all emails related to x from time period y to z. Autoethnographic research can be retrospective/historical or forward looking. Since the researcher is both controlling the study and serving as its research participant, the researcher needs to self-manage in a rigorous, ethical, and flexible manner. When I was completing my PhD studies, one of my classmates was conducting autoethnographic research on her experience as a young woman and researcher with multiple sclerosis.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<p>1. Adams, T. E., &amp; Herrmann, A. F. (2023). Good autoethnography. <em>Journal of Autoethnography</em>, <em>4</em>(1), 1-9.</p>
+<p>2. Spinazola, L. P., Ellis, C., &amp; Bochner, A. (2021). Evocative autoethnography–Evoking is as evoking does. In I. Fourie (Ed.), <em>Autoethnography for Librarians and Information Scientists</em> (pp. 33-48). Routledge.</p>
+<h3>Examples of Library &amp; Information Science Study that Used the Method</h3>
+<p>1. Dodd, S., &amp; Bawden, D. (2024). Stories not statistics: A qualitative narrative exploration of the value of public libraries in the United Kingdom. <em>The Library Quarterly</em>, <em>94</em>(2), 159-179.</p>
+<p>2. Shearer, J. J., &amp; Chiewphasa, B. B. (2022). Radical re-imagination: centering a BIPOC library workforce in an asset-based autoethnography. <em>Reference services review</em>, <em>50</em>(1), 113-126. Note: This study uses autoethnography as a jumping off point for a mixed methods study that includes interviewing, role playing, etc.</p>
+</section>
+<section class="lesson-section" id="method-2-archival-research">
+<h2>Method 2: Archival Research</h2>
+<h3>Description of the Method</h3>
+<p>Archival research involves the systematic investigation of historical documents, records, and data stored in archives or repositories. Researchers analyze these primary sources to uncover insights into past events, behaviors, or social phenomena, offering a rich perspective on historical contexts and developments. Archival research spans various disciplines and historical periods. However, historians like Jacques Le Goff, Marc Bloch, and Natalie Zemon Davis are renowned for their significant contributions to archival research, each bringing unique insights and methodologies to the field. Their work has shaped how historians and researchers utilize archival sources to reconstruct and understand past societies and events.</p>
+<p>What does archival research look like in practice? Like all research, archival research requires detailed planning. The researcher must articulate the population of <em>documents </em>of interest, find a sampling frame such as a library special collections finding aid, arrange for access to the documents, and methodically analyze each document. Once I am in the archive conducting research, I am careful to record the path for each item I review (e.g., down to the folder or item number). I also approach each document with the same question set or goal (e.g., record all human participants in x). Finally, I appreciate archives that allow me to bring a flatbed scanner to capture images. I have found that archives vary widely in their usage policies. When I am coordinating my visit to the archives, I note the location of materials storage (e.g., is it off-site and will be available two days following my request?), restrictions on certain materials (e.g., embargoed/restricted for 30 years), and technology policies (e.g., can I bring a camera, scanner).</p>
+<h4>Suggested Research Methods Reading about the Method</h4>
+<ol>
+<li>Schmidt, L. (n.d.). Using archives: A guide to effective research.<em> Society of American Archivists. </em>https://www2.archivists.org/book/export/html/14460</li>
+<li>Humphrey, J. R. (2010). "No food, no drinks, pencil only." In M. Gasman (Ed.), <em>The History of U.S. higher education - methods for understanding the past (pp. 44-55). Routledge.</em></li>
+<li>Subotić, J. (2021). Ethics of archival research on political violence. <em>Journal of Peace Research</em>, <em>58</em>(3), 342-354.</li>
+<li>Bastian, J. A., &amp; Yakel, E. (Eds.) (2020). <em>Defining a Discipline: Archival Research and Practice in the Twenty-First Century, Essays in Honor of Richard J. Cox</em>. Chicago, IL: Society of American Archivists. Reviewed at: https://crl.acrl.org/index.php/crl/article/view/25021/32898</li>
+</ol>
+<h3>Example of a Library &amp; Information Science Study that Used the Method</h3>
+<ol>
+<li>Johnson-Jones, A. M. (2019). <em>The African American struggle for library equality: The untold story of the Julius Rosenwald Fund library program</em>. Rowman &amp; Littlefield.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-3-case-study">
+<h2>Method 3: Case Study</h2>
+<h3>Description of the Method</h3>
+<p>Case study research involves an in-depth investigation of a single instance or a small number of instances within their real-life context, aiming to provide detailed, contextualized understanding rather than generalizable insights. It often uses multiple sources of data such as interviews, observations, and documents to uncover intricate relationships and dynamics. Case study is one of the most commonly used research methods in library science, with libraries reporting on the technical details of a project, technology roll-out, or program.</p>
+<p>What does case study research look like in practice? Like all research, case studies should be presented methodically so that readers can understand the initial problem or opportunity, key decision points, available options, choice-making, criteria, etc. Rather than simply reporting "we did x," case study researchers should take readers on a journey from a problem or opportunity through the entire decision-making process and its outcomes. While case studies are not meant to be generalizable, the "<a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118430873.est0774" target="_blank" rel="noopener">thick description</a>" of the case study context and problem solving can yield wisdom that will help readers better approach problems and opportunities in their organizations. I have written a number of case studies in my career. I often include graphics depicting various choices an organization could make under certain circumstances. I hope that this will make my case study work more useful to diverse readers.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Quintão, C., Andrade, P., &amp; Almeida, F. (2020). How to improve the validity and reliability of a case study approach?. <em>Journal of Interdisciplinary Studies in Education</em>, <em>9</em>(2), 264-275.</li>
+<li>Hancock, D. R., Algozzine, B., &amp; Lim, J. H. (2021). <em>Doing case study research: A practical guide for beginning researchers</em> (4th ed.). Teachers College Press.</li>
+</ol>
+<h3>Example of a Library &amp; Information Science Study that Used the Method</h3>
+<ol>
+<li>Garnar, M., &amp; Tonyan, J. (2021). Library as place: Understanding contradicting user expectations. <em>The Journal of Academic Librarianship</em>, <em>47</em>(5), 102391. Note: This study uses focus group data to inform the case study.</li>
+<li>Walker, S., &amp; Laper, E. (2024). Using ILLiad Custom Searches to Develop and Refine Collections. <em>Journal of Library Resource Sharing</em>, 1-14.</li>
+<li>Schmidt, L., Boczar, J., Lewis, B., &amp; Taylor, T. (2021). Increasing scholarly productivity: Developing an in-house academic librarian support network. <em>The Journal of Academic Librarianship</em>, <em>47</em>(5), 102385.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-4-content-analysis">
+<h2>Method 4: Content Analysis</h2>
+<h3>Description of the Method</h3>
+<p>Content analysis is a research method that involves systematically analyzing texts, documents, or other forms of communication to identify patterns, themes, and relationships within the content. It aims to uncover implicit and explicit meanings, providing insights into how language and communication shape attitudes, behaviors, and societal trends. One of the most influential content analysis researchers is Klaus Krippendorff. His work, particularly in the book <em>Content analysis: An introduction to Its methodology</em> has been foundational in shaping the method. Krippendorff's approach emphasizes rigorous methodological standards while allowing for the flexible application of content analysis across diverse research contexts. Krippendorff has also written extensively on methods for <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2958.2004.tb00738.x?casa_token=949g1CvtYa4AAAAA%3AGPhQeAdjio-NBsexRc8N_vxwyAK600v9PAJ2TvukOe5oYw_YWPcUgdIuWhkT7jd6_JOnHI2HLxHYeg" target="_blank" rel="noopener">calculating intercoder reliability</a>, or the agreement among two or more researchers' content analysis scores.</p>
+<p>What does content analysis look like in practice? Like much research, good content analysis is driven by a good codebook/dictionary and good content analysis instrument. Sometimes the codebook is embedded in the instrument. A good content analysis instrument-with-codebook is characterized by clear operational definitions, clear instructions, and an ability to capture both manifest and latent content in the data. For instance, in my content analysis of empirical legal research journal articles, I designed a content analysis form with a range of objective to subjective items. Near the top of the form, coders recorded objective information such as the journal title (from a pull down menu). At the bottom of the form, coders recorded their subjective summaries of the article in 3 words or less. In between, coders followed instructions to record the first research method listed in the article, then the second. By designing an instrument that ranged from objective to subjective data collection, I was hoping to gather manifest/objective/surface data about the articles and latent/subjective/hidden data about the articles. On the more objective instrument items, our intercoder reliability scores, or levels of agreement between coders, were high (i.e., using one of the more simplistic ICR calculation methods recommended by Krippendorff).</p>
+<p>Note: Emerging topic modeling research is a form of automated content analysis. For an example of recent library and information science (LIS) topic modeling research that discusses older forms of content analysis, see: Han, X. (2020). Evolution of research topics in LIS between 1996 and 2019: An analysis based on latent Dirichlet allocation topic model. <em>Scientometrics</em>, <em>125</em>(3), 2561-2595.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>White, M. D., Marsh, E. E., Marsh, E. E., &amp; White, M. D. (2006). Content analysis: A flexible methodology. <em>Library trends</em>, <em>55</em>(1), 22-45.</li>
+<li>McKibben, W. B., Cade, R., Purgason, L. L., &amp; Wahesh, E. (2020). How to conduct a deductive content analysis in counseling research. <em>Counseling Outcome Research and Evaluation</em>, <em>13</em>(2), 156-168.</li>
+<li>Serafini, F., &amp; Reid, S. F. (2023). Multimodal content analysis: expanding analytical approaches to content analysis. <em>Visual Communication</em>, <em>22</em>(4), 623-649.</li>
+<li>Squires, A., Clark-Cutaia, M., Henderson, M. D., Arneson, G., &amp; Resnik, P. (2022). “Should I stay or should I go?” Nurses' perspectives about working during the Covid-19 pandemic's first wave in the United States: A summative content analysis combined with topic modeling. <em>International Journal of Nursing Studies</em>, <em>131</em>, 104256.</li>
+<li>Krippendorff, K. (2018). <em>Content analysis: An introduction to its methodology</em>. Sage.</li>
+</ol>
+<h3>Example of a Library &amp; Information Science Study that Used the Method</h3>
+<p>Tuomaala, O., Järvelin, K., &amp; Vakkari, P. (2014). Evolution of library and information science, 1965–2005: Content analysis of journal articles. <em>Journal of the Association for information science and technology</em>, <em>65</em>(7), 1446-1462.</p>
+</section>
+<section class="lesson-section" id="method-5-experiment-staged-laboratory">
+<h2>Method 5: Experiment (staged, laboratory)</h2>
+<h3>Description of the Method</h3>
+<p>The experiment research method involves manipulating one or more variables in a controlled environment to observe their effect on other variables, while minimizing external influences. It aims to establish cause-and-effect relationships between variables by systematically varying conditions and measuring outcomes under controlled conditions. Formal experiments are conducted in spaces controlled by researchers while quasi-experimental research can take place in real world settings such as schools and organizations.</p>
+<p>A number of experimental researchers have described nine steps to the experimental research process (see Martella, Nelson,  Morgan, &amp; Marchand-Martella; Pruzan, 2016).</p>
+<ol>
+<li>Start with observations and reflections, often based on existing theory. Identify and define the problem</li>
+<li>Survey the literature relating to the problem</li>
+<li>Formulate a problem hypothesis, deducing the consequences and defining basic terms and variables</li>
+<li>Construct an experimental plan:</li>
+<ul>
+<li>Identify all non-experimental variables that might contaminate the experiment and determine how to control them</li>
+<li>Select a research design</li>
+<li>Select a sample of subjects to represent a given population, assign subjects to groups, and assign experimental treatments to groups</li>
+<li>Select or construct and validate instruments to measure the outcome of the experiment</li>
+<li>Outline procedures for collecting the data and possibly conduct a pilot or trial run test to perfect the instruments or design</li>
+<li>State the statistical or null hypothesis</li>
+</ul>
+<li>Conduct the experiments</li>
+<li>Reduce the raw data in a manner that will produce the best appraisal of the effect which is presumed to exist</li>
+<li>Apply an appropriate test of significance to determine the confidence one can place on the results of the study</li>
+<li>Evaluate whether the hypothesis is justified by the observations</li>
+<li>State conclusions and recommendations based on the results</li>
+</ol>
+<p>References: Martella, R. C., Nelson, J. R., Morgan, R. L., &amp; Marchand-Martella, N. E. (2013). <em>Understanding and interpreting educational research</em>. Guilford Press; Pruzan, P. (2016). <em>Research methodology: The aims, practices and ethics of science</em>. Springer.</p>
+<h3>What does experimental research look like in practice?</h3>
+<p>Like all research, experimental research requires detailed planning. I participated in an experimental economics workshop years ago. As a participant, I was given a role (investor) and led through specific scenarios. I received different information, or treatments, than some other participants. I recorded my financial decisions via the computer program that fed me financial information. The organizers of the experiment had to construct the roles, scenarios, treatments, etc. in advance of the workshop. Then, they had to guide us through the experiment and answer our questions. For me, the experience was akin to participating in a highly organized role-playing game. For researchers, especially economists and psychologists, experimental research such as this is a window into how humans evaluate new information and make decisions.</p>
+<p>Today, experimental research can be conducted remotely, with users completing tasks on their own computers. For instance, Garrett and colleagues (2020) assigned more than 1,500 research participants to evaluate the credibility of videotaped witness testimony (delivered by professional actors). The researchers engaged Qualtrics to recruit participants and deploy the experiment in 32 different versions/scenarios. The researchers' scripts and study materials are available through the Open Science Foundation <a href="https://osf.io/gep9v" target="_blank" rel="noopener">portal.</a></p>
+<p>Reference: Garrett, B. L., Liu, A., Kafadar, K., Yaffe, J., &amp; Dodson, C. S. (2020). Factoering the role of eyewitness evidence in the courtroom. <em>Journal of Empirical Legal Studies</em>, <em>17</em>(3), 556-579.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Mize, T. D., &amp; Manago, B. (2022). The past, present, and future of experimental methods in the social sciences. <em>Social Science Research</em>, <em>108</em>, 102799.</li>
+<li>Mutz, D. C., &amp; Pemantle, R. (2015). Standards for experimental research: Encouraging a better understanding of experimental methods. <em>Journal of Experimental Political Science</em>, <em>2</em>(2), 192-215.</li>
+<li>Morton, R. B., &amp; Williams, K. C. (2010). <em>Experimental political science and the study of causality: From nature to the lab</em>. Cambridge University Press.</li>
+</ol>
+<h3>Example of a Library &amp; Information Science Study that Used the Method</h3>
+<p>Macgregor, G., Lancho-Barrantes, B. S., &amp; Pennington, D. R. (2023). Measuring the concept of PID literacy: User perceptions and understanding of PIDs in support of open scholarly infrastructure. <em>Open Information Science</em>, <em>7</em>(1), 20220142.</p>
+</section>
+<section class="lesson-section" id="method-6-focus-group">
+<h2>Method 6: Focus Group</h2>
+<h3>Description of the Method</h3>
+<p>Focus group research involves gathering a small group of individuals with <em>relevant </em>shared characteristics (e.g., single parents going to college) to discuss a specific topic under the guidance of a moderator. Focus group research does not aim to collect simplistic, objective data. Rather, it seeks to explore opinions, attitudes, and experiences in depth. Good moderators facilitate qualitative insights through interactive discussion and group dynamics, providing rich data for understanding participant perspectives.</p>
+<p>What does focus group research look like in practice? Like all research, focus group research requires detailed planning. I suggest the following 11 steps for conducting focus group research:</p>
+<ol>
+<li>Read focus group research studies to review methodological steps and challenges</li>
+<li>Reach out to members of the population to form connections for background information-gathering, future participant recruitment (e.g., snowballing)</li>
+<li>Meet with members of the population to gather information and gain buy-in</li>
+<li>Design and disseminate recruitment materials (e.g., web form)</li>
+<li>Confirm participants’ registration and send reminder</li>
+<li>Review documents, data, and other information obtained during information-gathering</li>
+<li>Draft focus group question/discussion topic script</li>
+<li>Prepare for focus group (e.g., purchase food for in-person; test set-up for online)</li>
+<li>Conduct focus group(s)</li>
+<li>Thank participants within days of the focus group(s)</li>
+<li>Report results and share results with participants</li>
+</ol>
+<p>In preparation for designing this course, I conducted two information gathering focus groups with librarians at the University of North Texas. These were not <em>research </em>focus groups because they were not approved in advance by UNT's Institutional Review Board. So, I cannot report their results in journal articles. Rather, they were quality improvement (QI) focus groups designed to help me create a more useful research methods course. To prepare for the focus groups, I contacted individual colleagues, attended a committee meeting, sent emails to various stakeholders, and then created two Google registration forms, one for the in-person focus group and one for the Zoom focus group.</p>
+<p>Example Solicitation: You are Invited to a Focus Group for Librarians and Library Staff!</p>
+<p>To solicit and organize participation in my recent in-person focus group, I created a Google form that read:</p>
+<p>"On May 20th at 9am in Willis Library, Dr. Sarah Ryan will conduct the first of two focus groups on the guiding question: What learning content and community support do academic librarians need for conducting social science research?</p>
+<p>Background: As part of IMLS grant RE254915-OLS-23, Sarah will be designing a research methods course for librarians, tentatively titled "Research Will Save Us." The course will be hosted via UNT DSI's new free/open access instance of Canvas and a free registration system. The first offering of the course will feature synchronous sessions, writing groups, and instructor support. After that, all of the materials will remain available for years; they will be free and open for librarians and others to use.</p>
+<p>Focus Group Intention: The focus group process will help Sarah to design a course that is relevant, useful, and engaging. The focus groups are NOT for research purposes, and they have not been vetted with the UNT IRB. No research data will be collected, and participants' knowledge and perspectives will be used only for quality improvement purposes for the "Research Will Save Us" course.</p>
+<p>Participation in each focus group will be capped at around 12 people and preference will be given to full-time librarians. Participants will receive confirmation of registration and a calendar invitation. Pastries and breakfast food will be provided. Thank you for considering this request!</p>
+<p>Sincerely,<br>Sarah E. Ryan, MLS, JD, PhD<br>Director of the Law Librarianship program and Editor of the Journal of Library Resource Sharing"</p>
+<p>At the in-person focus group, I used a <a href="../learning.html#workbook">script</a>to guide the discussion. I modified the script for my Zoom focus group. Both focus groups yielded pages of written notes and countless tips and recommendations for the design of this course.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Hackett, S., Janssen, J., Beach, P., Perreault, M., Beelen, J., &amp; Van Tartwijk, J. (2023). The effectiveness of Collaborative Online International Learning (COIL) on intercultural competence development in higher education. <em>International Journal of Educational Technology in Higher Education</em>, <em>20</em>(1). Note: Focus groups are one method; the authors include a linked Word appendix of their instruments and questions.</li>
+<li>Betts, D., &amp; Herb, A. (2023). Queer connections and fostering inclusion: Reflections on qualitative focus group design. <em>International Journal of Qualitative Methods</em>, <em>22</em>, 16094069231205180.</li>
+<li>Liamputtong, P. (2011). <em>Focus group methodology: Principle and practice</em>. Sage.</li>
+</ol>
+<h3>Examples of Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Scott, R. E., &amp; Varner, B. (2020). Exploring the research and library needs of student-parents. <em>College &amp; Research Libraries</em>, <em>81</em>(4), 598-616.</li>
+<li>Emerson, M. E. (2024). “But where are you really from?”: Multiracial students, sense of belonging, and academic libraries. <em>College &amp; Research Libraries</em>, <em>85</em>(5), 695-711.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-7-found-data-analysis">
+<h2>Method 7: Found-data Analysis</h2>
+<h3>Description of the Method</h3>
+<p>Research using existing or found data involves analyzing information that has already been collected for purposes other than the current study, such as government records, survey data, or archival materials. This method allows researchers to examine trends, patterns, or relationships without directly collecting new data, often leveraging large datasets for statistical or qualitative analysis.</p>
+<p>What does found-data analysis look like in practice? Like much research, good found-data research hinges on explicit, specific, and truthful decisions and disclosures throughout the process, as documented in the research methods section. For instance, U.S. Census data requires detailed explication because the data collected and reported by the Census is complex and rarely conforms to the exact desires of the researcher. For instance, researchers can <a href="https://www.census.gov/programs-surveys/geography/guidance/geo-areas/usps_census_city.html" target="_blank" rel="noopener">use postal code</a> data to observe trends in geographic units below the county or city level. But what are postal codes? Well, they are geographic units related to the delivery of mail. They can change when new development occurs in an area of a city, and they can reflect the resources of local post office branches. In other words, postal codes were designed for the real world challenge of delivering mail to millions of people, not precise social science measurements of intra-city life. When using found data from the Census or any other organization, researchers need to explore the methodologies, assumptions, and reporting practices and issues of that organization, then interpolate the data into the research study, and finally, spell out the entire process in the methods section of the resulting publications.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Shaw, R. J., Harron, K. L., Pescarini, J. M., Pinto Junior, E. P., Allik, M., Siroky, A. N., ... &amp; Katikireddi, S. V. (2022). Biases arising from linked administrative data for epidemiological research: a conceptual framework from registration to analyses. <em>European journal of epidemiology</em>, <em>37</em>(12), 1215-1224.</li>
+<li>Boyd, C. L., Kim, P. T., &amp; Schlanger, M. (2020). Mapping the iceberg: The impact of data sources on the study of district courts. <em>Journal of Empirical Legal Studies</em>, <em>17</em>(3), 466-492. Note: This important empirical legal research article demonstrates how difficult it is to obtain complete records (to be used as data) from public court cases.</li>
+<li>Kenny, C. T., Kuriwaki, S., McCartan, C., Rosenman, E. T., Simko, T., &amp; Imai, K. (2021). The use of differential privacy for census data and its impact on redistricting: The case of the 2020 US Census. <em>Science advances</em>, <em>7</em>(41), eabk3283. Note: This advanced article discusses how the U.S. Census Bureau purposefully manipulates released data to increase privacy protections for individuals and how that data-manipulation introduces biases.</li>
+</ol>
+<h3>Example of a Library &amp; Information Science Study that Used the Method</h3>
+<p>Kabo, F., Paulson, A., Bradley, D., Varnum, K. J., &amp; Teasley, S. (2023). Longitudinal associations between online usage of library-licensed content and undergraduate student performance. <em>College &amp; Research Libraries, 85</em>(4), 516-538.</p>
+</section>
+<section class="lesson-section" id="method-8-interviewing">
+<h2>Method 8: Interviewing</h2>
+<h3>Description of the Method</h3>
+<p>Research interviewing is a methodical process where a researcher engages participants in conversation to gather data and insights related to a specific topic. It aims to uncover firsthand experiences, opinions, and perspectives.</p>
+<p>Interviews can be conducted along a continuum from (highly) structured to unstructured, with semi-structured interviewing occupying a middle ground and acting as the preferred format for social scientists. Structured interviews are like surveys that are read aloud. U.S. Census takers used to follow a structured interview format when collecting information door-to-door, as <a href="https://usa.ipums.org/usa/voliii/tEnumForm.shtml" target="_blank" rel="noopener">past census questionnaires</a> demonstrate. By contrast, unstructured research interviews are informal and open-ended conversations with participants, allowing for spontaneous exploration of diverse topics without a predetermined set of questions.</p>
+<p>In the middle, semi-structured research interviewing involves a flexible interview format where the interviewer has a predetermined set of open-ended questions but can also explore new topics as they arise. It allows for depth and exploration while maintaining some structure to ensure key topics are covered and that the same questions are asked of subsequent interviewees. Many social scientists prefer this middle ground because it facilitates a respectable level of research transparency and reliability while still allowing participants/interviewees to exercise some control (i.e., a goal of qualitative research) and researchers to gain novel and unpredictable information (i.e., another goal of qualitative research).</p>
+<p>What does research interviewing look like in practice? Like all research, interviewing requires the establishment of rules and procedures prior to research data collection. Researchers need to decide on their research goals, and then select the interviewing format (structured, semi-structured, unstructured) that meets those goals. Researchers also need to articulate the interviewee population, sampling frame, and sampling strategy(ies). I recently conducted research interviews of rural librarians, with my colleague <a href="https://facultyinfo.unt.edu/faculty-profile?query=Sarah+Evans&amp;type=name&amp;profile=sae0143" target="_blank" rel="noopener">Dr. Sarah Evans</a>. We articulated our population as public librarians serving rural communities. We used <a href="https://www.arsl.org/" target="_blank" rel="noopener">The Association for Rural &amp; Small Libraries listserv</a> to recruit participants (i.e., via nonprobability convenience sampling). We used this <a href="../learning.html#workbook">semi-structured interview script</a>in each of our 11 interviews.</p>
+<p>Students often ask me "how many interviews is enough?" Like much of research, it depends upon a variety of factors, including:</p>
+<ol>
+<li>the researchers' goals</li>
+<li>the population size and diversity (e.g., five distinct subgroups within the population)</li>
+<li>the complexity of the research topic</li>
+<li>the desired depth of the data</li>
+<li>the length of each interview</li>
+<li>the researchers' resource constraints, and</li>
+<li>how many interviews are needed to reach data saturation, or diminishing returns from new data.</li>
+</ol>
+<p>I often tell students to think about how many pages of transcripts their interviews will yield. In our recent interviews with rural librarians, we had 100+ pages of interview transcripts, which was sufficient for our goals. In advance, we had determined to recruit at least 10 participants, which we expected would yield 100+ transcript pages. We also had participants from nine different states, which was more than we had expected (and a delightful surprise!). For students who press me on a minimum number of interviews---regardless of the seven factors listed above---I offer 10 as a minimum. However, I have read published studies based upon six interviews. Looking for published interview studies in loosely related research areas can help researchers set a "how much" goal.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Rabionet, S. E. (2011). How I learned to design and conduct semi-structured interviews: An ongoing and continuous journey. <em>Qualitative Report</em>, <em>16</em>(2), 563-566.</li>
+<li>Oliffe, J. L., Kelly, M. T., Gonzalez Montaner, G., &amp; Yu Ko, W. F. (2021). Zoom interviews: Benefits and concessions. <em>International Journal of Qualitative Methods</em>, <em>20</em>, 16094069211053522.</li>
+<li>Rzeszewski, M., Osborne, T., Jones, P., Evans, L., &amp; Weitkamp, G. (2024). Interviewing in the metaverse: The renewed importance of location and embodiment. <em>Applied Geography</em>, <em>167</em>, 103295.</li>
+<li>Galletta, A. (2013). <em>Mastering the semi-structured interview and beyond: From research design to analysis and publication</em> (Vol. 18). NYU press.</li>
+</ol>
+<h3>Examples of a Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Gerke, J., Couture, J., &amp; Knievel, J. (2023). Once You Get Tenure, You’re on Your Own: Mentoring and Career Support for Mid-Career Academic Librarians. <em>College &amp; Research Libraries</em>, <em>84</em>(6), 843-861. Note: This research used the powerful triangulated method of surveying, followed by semi-structured interviewing.</li>
+<li>Latham, D., Gross, M., &amp; Julien, H. (2024). Community College Librarian Views of Student Information Literacy Needs. <em>College &amp; Research Libraries</em>, <em>85</em>(5), 712-725.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-9-machine-analysis">
+<h2>Method 9: Machine Analysis</h2>
+<h3>Description of the Method</h3>
+<p>Machine analysis research methods involve the use of machines or computational methods to analyze data, information, or phenomena. They often involve applying algorithms, statistical techniques, or artificial intelligence to process and derive insights from large datasets or complex systems, aiming to understand patterns, make predictions, or uncover relationships that might not be immediately apparent through manual analysis alone. These approaches have been common in fields such as computer science, data science, and certain natural sciences (e.g., epidemiology) and they are increasingly used across the social sciences. In sum, "machine analysis" refers to a host of methods across a number of disciplines, including Library and Information Science (LIS).</p>
+<p>What does machine analysis research look like in practice? Like much research, machine research requires detailed planning and a strong research team. Machine learning studies, in particular, require a plan for the corpus-building phase (e.g., how to assemble 3,000 snippets/documents), training phase(s), testing phase(s), and data analysis phase(s). In 2022-23, I led a team that explored machine learning for state statutes. We uncovered difficulties at every turn, which we documented in our 2023 <em>Review of Communication</em> article (Ryan, Hong, &amp; Rashid, 2023). Among other issues, we discovered great variability in open government systems across the U.S. states and territories. While the law---particularly legislation---is supposed to be available to the public, that access is idiosyncratic and unreliable. We described the research challenge of that reality as follows:</p>
+<p>"We could not reliably retrieve state session laws from Alaska’s open government sites (e.g., Alaska was transitioning to a new search interface). After that, retrieval issues added up. Some states took years to post session laws to their public sites. Others worked with commercial vendors, which increased the research steps and potential for retrieval error. The number of laws varied widely across the states, suggesting that Alabama’s 41 laws might be a low outlier. By Georgia, we realized that using human retrievers and open data sites would be unreliable and likely result in underinclusion of state laws...."</p>
+<p>Through my experience leading the session laws team, I learned that machine analysis is wickedly tricky to plan, and also very interesting. My experience reaffirmed my commitment to building diverse research project teams. Our team had a subject matter expert (me), machine learning expert (<a href="https://facultyinfo.unt.edu/faculty-profile?query=Lingzi+Hong&amp;type=name&amp;profile=lh0463" target="_blank" rel="noopener">Dr. Lingzi Hong</a>), and other support (e.g., doctoral candidate Rashid and others). Most machine analysis studies, I learned, are conducted by teams of researchers with various expertise and project roles.</p>
+<p>Reference: Ryan, S. E., Hong, L., &amp; Rashid, M. (2023). From corpus creation to formative discovery: the power of big-data-rhetoric teams and methods. <em>Review of Communication</em>, <em>23</em>(1), 38-61.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Van Kessel, P. (2020, June 4). What is machine learning, and how does it work? [video and accompanying resources]. Pew Research Center. https://www.pewresearch.org/short-reads/2020/06/04/what-is-machine-learning-and-how-does-it-work/</li>
+<li>Grimmer, J., Roberts, M. E., &amp; Stewart, B. M. (2021). Machine learning for social science: An agnostic approach. <em>Annual Review of Political Science</em>, <em>24</em>(1), 395-419.</li>
+<li>Orrù, G., Monaro, M., Conversano, C., Gemignani, A., &amp; Sartori, G. (2020). Machine learning in psychometrics and psychological research. <em>Frontiers in Psychology</em>, <em>10</em>, 2970.</li>
+<li>Alpaydin, E. (2021). Machine learning (revised and updated edition [released following 4th edition]). MIT Press.</li>
+<li>Kelleher, J. D., Mac Namee, B., &amp; D'Arcy, A. (2020). Fundamentals of machine learning for predictive data analytics: Algorithms, worked examples, and case studies (2nd ed.). MIT Press.</li>
+</ol>
+<h3>[Bonus Section: Broad, Professional Readings about AI and Libraries]</h3>
+<ol>
+<li>Appleton, L. (2024). AI and academic libraries: what’s all the fuss about?. <em>New Review of Academic Librarianship</em>, <em>30</em>(1), 1-3.</li>
+<li>Cox, A. (2023). How artificial intelligence might change academic library work: Applying the competencies literature and the theory of the professions. <em>Journal of the Association for Information Science and Technology</em>, <em>74</em>(3), 367-380.</li>
+</ol>
+<h3>Examples of a Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Cheng, W., Wu, J., Moen, W., &amp; Hong, L. (2021). Assessing the spatial accessibility and spatial equity of public libraries' physical locations. <em>Library &amp; Information Science Research, 43</em>(2), 101089.</li>
+<li>Tang, M., Chen, J., Chen, H., Xu, Z., Wang, Y., Xie, M., &amp; Lin, J. (2020). An ontology-improved vector space model for semantic retrieval. <em>The Electronic Library</em>, <em>38</em>(5/6), 919-942.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-10-legal-analysis">
+<h2>Method 10: Legal Analysis</h2>
+<h3>Description of the Method</h3>
+<p>Legal analysis research involves systematically examining legal principles, statutes, case law, regulations, and/or legal commentary to develop a thorough understanding of a specific legal issue or question, such as whether AI-generated images can be copyrighted. It focuses on identifying relevant legal sources, interpreting their meaning, and applying them to analyze and resolve legal problems or disputes.</p>
+<p>In Library and Information Science (LIS), legal analysis often explores perennial information access and dissemination issues like copyright protection and fair use (see Cornish, 2019). The resulting articles often aim to foster better policies, workflows, staff trainings, etc. Many of these studies are multi-methodological, with legal analysis forming a small portion of a larger study (e.g., on patron understandings of the law). When I was a librarian, I published a mixed methods legal analysis of how institutional review boards are legally governed, operate, and are staffed (Ryan, 2016). My goal was to facilitate greater law library involvement in I.R.B. work and human subjects research support services for faculty and students.</p>
+<p>What does legal analysis look like in practice? Like much research, good legal analysis is driven by a thorough search process and a strong organizational plan. In legal analysis, the author should present a clear picture of the law, as it is, before arguing about what the law ought to be. In 2019-20, I tackled a large legal analysis project that required a systematized strategy and careful searching. My broad legal synthesis was that Congress had created loopholes through a terse and vague part of the 2018 First Step Act (Ryan, 2020). My broad legal argument was that the law should be read broadly because Congressional testimony supported such a reading and a sizable proportion of federal judges agreed with a broad reading of the statute on some legal issues.</p>
+<p>As background, the First Step Act was meant to ameliorate unjustly lengthy prison terms from 1980s-2000s crack cocaine convictions (e.g., some prison terms were longer for crack distribution than murder). So, the law allowed federal district court judges to reopen old crack cases. But the four-sentence case-reopening provision did not detail a process for the reopening of the cases, for dealing with complexities such as a crack conviction alongside another conviction, etc. That's where my research started. As part of my legal analysis, I had to summarize the law as it was. That meant understanding the tripartite federal court structure (Supreme Court, Circuit/appellate courts, district/trial courts), and surveying that landscape for binding case law. The Supreme Court had not ruled on the First Step Act, but the Circuit courts had. I created a spreadsheet for the hundreds of Circuit Court decisions, and tracked the judges' rulings on the legal issues I was writing about. Then, I read a nonrandom sample of district court, or non-binding, cases. In my law review article, I wrote forcefully about the state of the law vis-a-vis the Circuit Courts, including the emerging "circuit split" that could make the legal issues ripe for a Supreme Court hearing. I then wrote more persuasively and less conclusively about emerging trends in the district courts, and how I thought they ought to shake out (i.e., normative analysis rather than state-of-the-law analysis). My arguments about the legal loopholes were cited in national media (e.g., Fuchs, 2020), and my legal analysis about the Circuit Court split was cited in briefs to the Supreme Court from three U.S. Circuits. One of those cases was granted certiorari! However, the Supreme Court did not agree with my opinion/normative analysis on certain issues. Still, I felt that my arguments were heard by attorneys and jurists.</p>
+<p>Most legal analysis, including most of my research, is not this impactful. Usually, our legal analyses persuade local attorneys or other practitioners, help law students understand the law, etc. In law schools, most students write a "Note" for a law review (i.e., journal); Notes strive for comprehensive legal analysis but often land as interesting topical explorations.</p>
+<p>References: Cornish, G. P. (2019). <em>Copyright: Interpreting the law for libraries, archives and information services</em>. Facet Publishing.</p>
+<p>Fuchs, H. (2020, August 1). Law to reduce crack cocaine sentences leaves some imprisoned. <em>New York Times</em>, A16.</p>
+<p>Ryan, S.E. (2016). Human subjects research review: Scholarly needs &amp; teaching opportunities. <em>Law Library Journal, 108</em>(4), 579-598.</p>
+<p>Ryan, S.E. (2020). Judicial authority under the First Step Act: What Congress conferred through section 404. <em>Loyola U. of Chicago Law Journal, 52</em>(3), 67-125.</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li><a href="https://www.law.nyu.edu/students/studentwriting" target="_blank" rel="noopener">NYU Law. Writing a student note [LibGuide]</a>.</li>
+<li><a href="https://lib.law.uw.edu/writing" target="_blank" rel="noopener">Gallagher Law Library, University of Washington School of Law. Writing resources for legal writers [LibGuide].</a></li>
+<li>Steenken, B., &amp; Brooks, T. M. (2021). <a href="https://www.cali.org/books/sources-american-law-introduction-legal-research" target="_blank" rel="noopener">Sources of American law: An introduction to legal research</a>. CALI.</li>
+<li>Ryan, S.E. (2022). <a href="https://openbooks.library.unt.edu/legalresearch" target="_blank" rel="noopener">Empirical legal research services</a>. UNT Libraries.</li>
+<li>Coupette, C., Beckedorf, J., Hartung, D., Bommarito, M., &amp; Katz, D. M. (2021). Measuring law over time: A network analytical framework with an application to statutes and regulations in the United States and Germany. <em>Frontiers in Physics</em>, <em>9</em>, 658463.</li>
+</ol>
+<h3>Examples of Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Rodgers, W. (2018). Buy, borrow, or steal? Film access for film studies students. <em>College &amp; Research Libraries</em>, <em>79</em>(4), 568-591. Note: Like many LIS legal analyses, this is a multi-methodological, or mixed methods, study.</li>
+<li>Tobin, T. J. (2014). Training your faculty about copyright when the lawyer isn't looking. <em>Online Journal of Distance Learning Administration</em>, <em>17</em>(2).</li>
+<li>Little, L. (2024). We take judicial notice: Non-English terms in modern U.S. case law. <em>Law Library Journal, 116</em>(1), 39-56.</li>
+<li><em>Ali, I.</em>, &amp; Ryan, S.E. (2024). The law and policy of library development: A legal text analysis of Indonesian library bills. <em>Alexandria: The Journal of National and International Library and Information Issues.</em></li>
+</ol>
+</section>
+<section class="lesson-section" id="method-11-observation-naturalistic-participatory">
+<h2>Method 11: Observation (naturalistic, participatory)</h2>
+<h3>Description of the Method</h3>
+<p>Observational research involves documenting natural behavior, characteristics, or phenomena without manipulating specific conditions or treatments. This research aims to describe relationships, patterns, or trends within a population. While observational is a broad research methods term that can encompass many methods--even surveys--most qualitative researchers tend to conceive of observational research as naturalistic observation or participant observation. In Library and Information Science (LIS), user experience (UX) research can involve naturalistic observation if participants are patrons using the library or information center as they naturally would. Naturalistic observation and participant observation research are two methods of ethnographic field research, or data-gathering within natural environments or real-life settings.</p>
+<p>Naturalistic and participant observation research are key qualitative observation methodologies. Naturalistic observation research involves studying individuals or groups in their natural environment without any intervention or manipulation by the researcher (i.e., other than being in the environment, as an observer, which can influence community members' behavior). Naturalistic observation aims to capture authentic behaviors and interactions as they naturally occur, providing insights into real-world phenomena without artificial constraints. Library UX researchers use naturalistic observation when the librarian-researcher observes how real patrons are using the library space or resources as they normally would; such studies can inform space design, resource selection, library reference services, and more. Naturalistic observation is one of the more ethical methods for conducting research about children because the researcher is not manipulating their learning or development.</p>
+<p>Participant observation research involves researchers immersing themselves in a specific social setting or group and actively participating in activities while also observing and documenting behaviors and interactions. This method allows for a deep understanding of the context and dynamics within the studied group, often providing rich qualitative data.</p>
+<p>From 2009-2011, I conducted naturalistic and participant observation research in Rwanda. I was interested in Rwanda because the nation had made great strides in healthcare and education since its devastating 1994 genocide. I thought that Rwanda might have developed methods for social transformation that could help many struggling areas, including the rust belt area where I grew up (e.g., former factory towns now struggling to rebuild their economies and communities). In Rwanda, I engaged in naturalistic observation by attending the meetings of female-led agronomy associations. I took notes as association leaders explained their goals and emerging work opportunities to local women. I did not contribute to the meetings aside from my presence. By contrast, I engaged in participant observation research when I engaged, along with my research assistants, in compulsory communal labor projects known as umuganda. On one umuganda Saturday, I helped pass mud down a line into brick forms as part of a project to build a mud-brick house for a homeless man. As an umuganda participant, I attended the town halls that followed the physical labor projects.</p>
+<p>What does observational research look like in practice? Like all research, particularly highly reflexive and subjective research, observational studies require the establishment of rules prior to research data collection. Observational researcher must decide certain rules in advance, including:</p>
+<ol>
+<li><strong>Informed consent</strong>: Researchers must decide how they will explain their research and, if necessary, obtain informed consent from community members. Approaches to informed consent vary in observational research. Naturalistic research conducted in public, e.g., a researcher on a bus stop bench, rarely involves a formal informed consent process. However, participant observation research conducted with the assistance of an organization, e.g., library or nonprofit, often requires at least an explanation of the research to leadership.</li>
+<li><strong>Non-interference</strong>: Researchers must decide how much or how little they will interfere. Naturalistic researchers strive not to interfere as a matter of ecological validity (i.e., do not disturb/influence what you are studying). In naturalistic research, non-interference can introduce ethical issues. For instance, does the researcher intervene to assist injured people or to prevent violence or harm? I faced issues of child endangerment/harm while in Rwanda and chose not to intervene because I thought the children would be safer without my brief, underdeveloped, and possibly misguided interference.</li>
+<li><strong>Objectivity/Subjectivity</strong>: Researchers must define objectivity and subjectivity and decide how to manage these issues to meet validity, reliability, ethics, and research design goals. Researchers can use  standardized protocols, worksheets, or recording methods to increase objectivity.</li>
+</ol>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Given, L. M., &amp; Archibald, H. (2015). Visual traffic sweeps (VTS): A research method for mapping user activities in the library space. <em>Library &amp; Information Science Research</em>, <em>37</em>(2), 100-108.</li>
+<li>Vanden Abeele, M. M., Abels, M., &amp; Hendrickson, A. T. (2020). Are parents less responsive to young children when they are on their phones? A systematic naturalistic observation study. <em>Cyberpsychology, Behavior, and Social Networking</em>, <em>23</em>(6), 363-370. Note: This article includes the naturalistic observation coding instrument.</li>
+<li>James, M. E., Jianopoulos, E., Ross, T., Buliung, R., &amp; Arbour-Nicitopoulos, K. P. (2022). Children’s usage of inclusive playgrounds: A naturalistic observation study of play. <em>International journal of environmental research and public health</em>, <em>19</em>(20), 13648. Note: For more detail about the SOPARC observational tool used in this research, visit the <a href="https://www.activelivingresearch.org/soparc-system-observing-play-and-recreation-communities" target="_blank" rel="noopener">SOPARC site</a>.</li>
+<li>Lofland, J., Snow, D., Anderson, L., &amp; Lofland, L. H. (2022). <em>Analyzing social settings: A guide to qualitative observation and analysis</em>. Waveland Press.</li>
+<li>Harvey, G. (2021). Field Research and participant observation. In <em>The Routledge handbook of research methods in the study of religion</em> (pp. 273-299). Routledge.</li>
+<li>Hicks, A., Nicholson, K. P., &amp; Seale, M. (2022). Make me think! exploring library user experience through the lens of (critical) information literacy. <em>The Library Quarterly</em>, <em>92</em>(2), 109-128.</li>
+</ol>
+<h3>Examples of Library &amp; Information Science Study that Used the Method</h3>
+<ol>
+<li>Bedwell, L., &amp; Banks, C. S. (2013). Seeing through the eyes of students: Participant observation in an academic library. <em>Partnership: The Canadian Journal of Library and Information Practice and Research</em>, <em>8</em>(1).</li>
+<li>Hursh, D. W., &amp; Avenarius, C. B. (2013). What do patrons really do in music libraries? An ethnographic approach to improving library services. <em>Music Reference Services Quarterly</em>, <em>16</em>(2), 84-108.</li>
+<li>Walters, W. H., Gormley, J., Handfield, A. E., López-Fitzsimmons, B. M., Markgren, S., Paradise, L., &amp; Sheehan, S. E. (2020). Library book selection decisions and selectors’ effectiveness: Differences among librarians, faculty, and students. <em>College &amp; Research Libraries</em>, <em>81</em>(4), 617-645.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-12-surveying-i-e-a-crash-course-on-surveying">
+<h2>Method 12: Surveying; i.e., a crash course on surveying</h2>
+<h3>Description of the Method</h3>
+<p>The survey research method involves collecting data from a sample of individuals through standardized instruments, aiming to gather information about their attitudes, behaviors, opinions, or characteristics. It is widely used in social sciences and market research to generalize findings to a larger population and make statistical inferences. While the survey method can refer to structured interviewing, most social scientists and laypeople equate surveys with questionnaires.</p>
+<p>What does survey research look like in practice? Like all research, survey research involves a lengthy decision-making process prior to implementation. Having presented on this topic numerous times, let me offer you a crash course on the decisions you will need to make!</p>
+<h3>Decision 1: To Survey or Not to Survey?</h3>
+<p>Surveying is one of dozens of possible methods for Library and Information Science (LIS) research. Among the more quantitative and objective alternatives to surveying, a researcher could also analyze gate counts, library spending/budget lines, user data (e.g., EZproxy data). Among the more qualitative and subjective methods, a LIS researcher could use semi-structured interviewing, focus groups, participant observation, participatory art or sketching.</p>
+<p>So, while the survey has become a default data collection tool, a researcher should ask: Is there nothing better than a survey? Or, will a survey really yield the data I am seeking?</p>
+<p>To answer such questions, let's consider the characteristics of a typical survey.</p>
+<ol>
+<li>Short interaction: Surveys tend to be shorter interactions with participants (&lt;10 minutes or you risk survey fatigue)</li>
+<li>No immediate follow-up: Online surveys allow for no immediate follow-up with users (e.g., researchers cannot answer questions, ask "what did you mean by that?")</li>
+<li>Quantitative: Surveys favor objective, countable items since the interaction time is limited and there is no opportunity for follow-up or dialogic engagement with the participant; open-ended items are permitted but should be used sparingly (e.g., because of survey fatigue; participants will generally not write essays)</li>
+<li>Reliable/valid counting: Surveys favor items that users would count in the same way over time (reliability) and that can actually be counted (validity). Though surveys permit the reporting of emotions and sentiments, these items tend to be less reliable and valid (i.e., semi-structured interviewing might be better method for delving into complex emotional responses)</li>
+<li>Informative counting: Surveying---and all research---should only be conducted when it will help the researcher test a significant (meaningful/important) hypothesis or explore a significant research question*</li>
+<li>Usefulness: Though research does not have to be useful in the real world, most LIS research is applied and should be useful to some practitioner, decision-maker, etc. Surveys should thus be useful too</li>
+<li>Complementary: Surveys are a great choice when they add to prior survey data to facilitate longitudinal data, or when they complement and triangulate other forms of data collection (e.g., naturalistic observations of patron behaviors that suggest X, followed by confirmatory surveying)</li>
+</ol>
+<p>If you think through these considerations and decide that surveying is the best method, you should then approach the survey as a means to an end, e.g., by deciding what data you need from it.</p>
+<p>Decision 2: What Data Do I Need? (broad, survey-level decision-making)</p>
+<p>You <em>could </em>ask anything via survey. But you <em>should </em>ask for relevant, meaningful, and useful data. As you decide what data you need from the survey, ask yourself (and your research team):</p>
+<ol>
+<li>Does this new data need to interact with old survey data or other forms of data (e.g., Census data, in which case you would design the demographic items using Census terms for race, etc.)?</li>
+<li>Does this new data need to be reducible to charts (e.g., for city council people, university administrators, in which case you would design simple, objective items that might persuade your audience)?</li>
+<li>Do I need to have large cell sizes across most/all categories (e.g., I am at a large university with sizeable African American, Asian, and Hispanic populations; if certain subgroups are underrepresented, my survey could be discounted)?</li>
+<li>And, of course, Will my survey help me test my hypothesis and/or explore my research questions (i.e., if they do not, the survey is likely a waste of people's time*)?</li>
+</ol>
+<p>*I have helped library administrators create lengthy surveys for quality improvement (QI) purposes. These experiences have sometimes been frustrating for me because they seemed to be driven by a "let's ask a lot of questions and see what we find!" attitude. In my opinion, that approach risks wasting participants and researchers' time (and good will, etc.). I believe that even QI research should be driven by hypotheses and research questions, or, at the very least, concrete information-gathering goals.</p>
+<h3>Decision 3: How Should Each Item be Written?</h3>
+<p>(narrow, item-level decision-making)</p>
+<p>Once we have decided what data we need, broadly, we need to design a survey item by item (i.e., question by question). To design quality items, we need to construct questions/statements that are clear, understandable, and appropriate for our participants. We need to consider item-level validity and reliability. And then, we need to decide what output we need for our data analysis.</p>
+<h3>Validity</h3>
+<p>Survey item validity centers around two main questions:</p>
+<ol>
+<li>Will this item/question help me draw an accurate conclusion about <strong>this respondent's</strong> attitudes, values, behaviors, etc.? (i.e., does this measure what I think it's measuring? if I had a conversation with this person about this topic, would I come away with the same understanding of this person's stance or worldview, etc.? These concerns can be labelled internal validity and/or construct validity.)</li>
+<li>Will this item/question help me draw accurate conclusions about <strong>similar respondents or situations</strong>, etc.? (i.e., if I ask this item of this person today, can it help inform how I think about people like this person, or situations like this in the future, etc.? These concerns can be labelled external validity and/or predictive validity).</li>
+<li>Have I used so many items that my respondents will grow tired, get distracted, or otherwise experience survey fatigue that could lead them to sloppily report their true feelings and behaviors (e.g., slapdash rounding)?</li>
+</ol>
+<h3>Reliability</h3>
+<p>Survey items are reliable if they would yield similar responses over time from the same participants, and/or if they would yield similar results with similar participants. For instance, an item posing "I am quite tired" should yield a "strongly agree" or "agree" for quite some time among any caretaker of a newborn child. By contrast, many <a href="https://www.thecut.com/2017/01/psychologys-racism-measuring-tool-isnt-up-to-the-job.html" target="_blank" rel="noopener">implicit bias items</a> (e.g., racial bias) have proved highly unreliable as stable measures of participants' real world prejudices. After assessing these reliability issues, you should also revisit the survey fatigue concern.</p>
+<p>Note: Does it seem like the validity and reliability concerns run together, or overlap? They do! Validity and reliability <em>do </em>interact and can become overlapping concerns at the item level. Still, we should think about them separately because they draw our focus to different aspects of survey design and administration.  The concept of validity should help us focus on whether we are getting to a person's or group's "truth" with a survey item, whereas reliability should help us focus on how we have sequenced items or delivered the survey (i.e., research process concerns).</p>
+<h3>Needed Data: Mathematical/Statistical Considerations</h3>
+<p>Every statistical measure and test requires a certain kind(s) of data. For instance, to calculate a mean, or average, the data must be in real, incremental numbers, not categories. We can calculate an average of a child's numerical test scores (e.g., average of 86, 74, 99, 88 is 86.75) but we cannot calculate an average of alphabetical test scores (e.g., average of B, C, A+, B+ is ???). We cannot take an average of agreement scores (e.g., strongly agree), even if we assign numbers to those scores (e.g., strongly agree = 5; strongly disagree = 1) because agreement is not actually experienced in real numbers/increments.</p>
+<p>Social scientists have developed terms for three levels of data, each offering an enhanced level of mathematical/statistical power.</p>
+<ol>
+<li>Categorical/nominal data - uses numbers as category placeholders without mathematical meaning. Assigning numbers to racial categories (e.g., African American = 1, Asian = 2) can enable us to make counts in those categories. But the underlying numbers do not mean anything in the real world (e.g., Asians are not twice of some characteristic than African Americans; As- is simply further along the alphabet than Afr-). Categorical/nominal data permits the calculation of counts and modes.</li>
+<li>Ordinal data - uses numbers to show more or less, or a range along a continuum. Ordinal measurement involves categorizing data into ordered groups or categories based on some characteristic or attribute, but the intervals between categories may not be uniform or measurable. A common survey item asks participants to assign numbers to more-or-less categories (e.g., strongly agree). Such items can enable us to find the midpoint/median. But we cannot calculate averages or anything beyond averages, including standard deviations and many inferential statistics (e.g., OLS regressions). Ordinal data permits the calculation of counts, modes, and medians.</li>
+<li>Interval-ratio data - uses numbers that have real meaning in the world. 87 degrees Fahrenheit is two more degrees Fahrenheit than 85 degrees. Earning $100,000 per year is twice as much as earning $50,000 per year. Each increment matters and means something. Interval-ratio is needed for most advanced mathematics and statistics--even averages! So, any time we can design an item as interval-ratio, we should!</li>
+</ol>
+<p>Pop quiz! What measurement level are these items written at:</p>
+<ol>
+<li>What is your sex? __female  __male ___other (e.g., nonbinary, prefer not to answer)</li>
+<li>Rounding to the nearest hundred, how much do you spend on concert tickets each year? __ $100 or less  __$101-500 __$501-999 __ $1000 or more</li>
+<li>What is your level of work satisfaction? __ highly unsatisfied __unsatisfied __neutral __satisfied __ highly satisfied</li>
+<li>In whole dollars (rounded up), how much did you spend on lunch today? $___</li>
+</ol>
+<p>Quiz answers are at the bottom of this page!</p>
+<h3>Needed Data: Real World Considerations</h3>
+<p>Sometimes, we need patrons to rank-order items so that we can prioritize spending or report research on their resource preferences. Sometimes, we need to know all of the services that each patron is utilizing (e.g., using a "check all" question, which can yield messy data) for QI or research purposes. Sometimes, we need to subdivide patrons and see if they behave as a group (e.g., do graduating seniors need something different from their library than first year students?). These real world needs should drive item design. We should ask of each item: Will this yield the data that I need, or others need, to set priorities, make decisions, understand subpopulations, design new technologies, etc.?</p>
+<p>When in doubt, design items that permit one choice (i.e., not "check all"). Also, avoid these common mistakes:</p>
+<ol>
+<li>Double-barreled questions - Cramming two or more questions into a single item (e.g., Do you like coming to the library at night to study? This item asks about timing and purpose. A better design: Item 1: What time do you typically come to the library? Item 2: What is your most common reason or purpose for coming to the library?)</li>
+<li>Mutually unexhaustive choices - Creating overlapping categories so that some participants would need to select more than one option (e.g., Age: 0-18, 18-20, 20-25)</li>
+<li>Leading questions - Questions that lead respondents to an answer (i.e., such as a socially-accepted answer; e.g., Should our town's vibrant library receive a needed budget increase from city council? __yes  __ no)</li>
+<li>Ambiguous items - Items that are unclear, can have multiple meanings, etc.</li>
+</ol>
+<h3>Decision 4: How Should I Reach Participants?</h3>
+<p>Survey writing is tough. Dissemination can be even tougher! When thinking about who should take your survey and how you will reach them, follow these steps:</p>
+<ol>
+<li>Define the population of interest and articulate important subgroups</li>
+<li>Think critically about sampling challenges</li>
+<ol>
+<li>Who will be hard to reach?</li>
+<li>How hard to reach? Why?</li>
+<li>How can you reach them?</li>
+<li>How will you reach enough of them?</li>
+</ol>
+<li>Self-reflect honestly about what sort of sample is needed to meet your research goals and whether your resources are enough (e.g., I need to reach at least 500 high school students, with at least 100 participants from each year/grade level; I have money for some flyers and we previously struggled to recruit 50 participants using flyers)</li>
+<ol>
+<li>Specifically, consider the <a href="https://www.qualtrics.com/experience-management/research/determine-sample-size" target="_blank" rel="noopener">sample size needed</a> for advanced, inferential statistics, if that is your goal</li>
+</ol>
+</ol>
+<p>Decision 5: How Can I Make the Most of the Survey Design/Deployment Software?</p>
+<p>Modern survey software, such as the Qualtrics platform, allows designers to use display and skip logic, to embed audio-video content, to recruit panels of participants, and more. Before you use a new platform, you should explore all that it can do for you. Knowing what Qualtrics can do for me, I often sketch out questions using pen-and-paper or, if working as part of a team, a shared web document. Then, I transfer the items into Qualtrics and use the logic and display features that meet my item-level goals.</p>
+<h3>Key Lessons from Our Crash Course in Survey Design</h3>
+<ol>
+<li>Hypotheses and research questions should drive every survey, even QI surveys</li>
+<li>Don’t survey unless you need to survey; most other methods will yield a longer and stronger interaction with your research subjects and deeper/richer data</li>
+<li>Consider problems, pitfalls, and minimum requirements for “goodness” from the beginning</li>
+<li>Think about output as you design questions/items</li>
+<li>Design items with cells, columns, spreadsheets, and statistics in mind</li>
+<li>Use pen, paper, shared docs, and all your tools for survey design; then, use the survey software features that help you reach your goals</li>
+</ol>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Pew Research Center. <a href="https://www.pewresearch.org/writing-survey-questions/" target="_blank" rel="noopener">Writing survey questions</a>.</li>
+<li>Dilman, D.A., Smyth, J.D. &amp; Christian, L.M. (2014). <em>Internet, phone, mail and mixed-mode surveys: The tailored design method</em> (4th ed.). Hoboken: John Wiley &amp; Sons.</li>
+<li>Wallace, D. P., &amp; Van Fleet, C. J. (2012). <em>Knowledge into action: Research and evaluation in library and information science</em>. Bloomsbury Publishing USA.</li>
+<li>Thompson, S. K. (2012). <em>Sampling</em>. John Wiley &amp; Sons.</li>
+</ol>
+<h3>Examples of Library &amp; Information Science Studues that Used the Method</h3>
+<ol>
+<li>Kennedy, M., &amp; Brancolini, K. R. (2018). Academic librarian research: An update to a survey of attitudes, involvement, and perceived capabilities. <em>College &amp; Research Libraries, 79</em>(6) 822-851. Note: Includes survey questionnaire, recruitment text, and more.</li>
+<li>Wiggins, B., Hennesy, C., Vetruba, B., Logsdon, A., &amp; Janisch, E. (2022). Digital Scholarship Programs in Practice. <em>College &amp; Research Libraries</em>, <em>83</em>(4), 568-592. Note: Includes survey questionnaire.</li>
+</ol>
+<p>Quiz answers: nominal, ordinal, ordinal, interval-ratio</p>
+</section>
+<section class="lesson-section" id="method-13-systematic-and-other-literature-reviews-as-researc">
+<h2>Method 13: Systematic and Other Literature Reviews (as Research)</h2>
+<h3>Description of the Method</h3>
+<p>Nearly every academic journal article contains a literature review. But in recent years, comprehensive literature reviewing has become a hot research method. So, what is the difference between a lit- review and a systematic, scoping, or other type of review?</p>
+<p>A typical literature review will cover seminal publications, major debates, and selected relevant studies en route to original data collection by some other method (e.g., surveying, semi-structured interviewing). By contrast, a review-as-research will produce data on publications as the original research. A systematic review is one type of this original research, somewhat analogous to content analysis, in which a dataset is created through repeated extraction of information from research publications. Other <a href="https://guides.temple.edu/c.php?g=78618&amp;p=9548660" target="_blank" rel="noopener">types include scoping and rapid reviews</a></p>
+<p>The researchers leading a systematic review pose a narrow research question that can be answered by published research. The research question will include words that screen out, or exclude, non-pertinent studies while allowing in relevant/included research. Relevant published research is the <em>population </em>under study in a systematic review. And, unlike a literature review, systematic reviewers strive to capture every relevant study, not a sample or subset.</p>
+<p>Before reviewing their research corpus, systematic reviewers develop a procedure for extracting the same pieces of information from every document. For biomedical research, where systematic reviews are the gold standard, commonly extracted information includes: number of study participants, health intervention, and treatment efficacy. A number of software programs, e.g., Covidence, can be used to systematize this data collection.</p>
+<p>After data collection, most researchers disclose their systematic process, including their search strings. They typically report their findings in a table that enables readers to compare individual studies to each other. The researchers also draw conclusions from the research corpus.</p>
+<p>In 2022-23, I led a systematic review of research studies addressing the question: How do higher education researchers/administrators operationally define diversity in self-studies of their curriculum? My team and I used the popular <a href="https://pressbooks.library.torontomu.ca/graduatereviews/chapter/conducting-a-systematic-review" target="_blank" rel="noopener">SALSA framework</a> (i.e., Search, Appraisal, Synthesis and Analysis) for planning and conducting our systematic review. We hired and trained master's student reviewers. We used the popular <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005925" target="_blank" rel="noopener">PRISMA framework</a> for identifying, screening, and including/excluding studies. We managed the review process using the <a href="https://www.covidence.org/" target="_blank" rel="noopener">Covidence </a>systematic review platform. We reported our findings at the ALISE fall 2023 conference and published them in the <a href="https://iopn.library.illinois.edu/journals/aliseacp/article/view/1389/1160" target="_blank" rel="noopener">conference proceedings</a>.</p>
+<p>Our findings in brief: We noticed five article characteristic trends in: (1) year of publication (e.g., a large increase in DEI curriculum articles around 2020), (2) discipline, (3) study location, (4) research methods, and (5) highly-included identity topics. We found five prevalent approaches to curricular improvement: (1) an early all-student intervention, (2) a focus on cultural humility as the outcome, (3) attention to classroom climate and safety, (4) multi-year data analysis, and (5) a working group as leader of curricular change. We noted three challenges to conducting systematic reviews: (1) the U.S. bias of selected library databases, (2) missed studies due to database indexing and other issues, and (3) student coding issues.</p>
+<p>I was glad to have the opportunity to conduct a systematic review with the assistance of a doctoral student and three master's students. I appreciated using the Covidence software platform. The entire experience taught me a great deal about systematic reviewing; I would recommend the experience to other curious researchers.</p>
+<p><em>However</em>, I came away from the experience believing that systematic reviewing is not an ideal method for social science literature exploration. The systematic review method was initially design to yield cross-study data on the efficacy of specific health interventions. That goal/approach does not seem to translate well to many social science inquiries, in my opinion, because we are generally not testing specific interventions across a body of studies, in controlled environments, with agreed-upon objective outcomes (e.g., increasing 5-year survival rates). My question to you: What is your opinion about the reliability, validity, and/or utility of systematic, scoping, and other review types for social science inquiries, especially common Library and Information Science (LIS) research concerns?</p>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Ohio State University: Health Sciences Library. <a href="https://hslguides.osu.edu/systematic_reviews/steps" target="_blank" rel="noopener">What are the steps of a systematic review [LibGuide]</a>?</li>
+<li>Grant, M. J., &amp; Booth, A. (2009). A typology of reviews: An analysis of 14 review types and associated methodologies. <em>Health Information &amp; Libraries Journal</em>, <em>26</em>(2), 91-108.</li>
+<li>Munn, Z., Peters, M. D., Stern, C., Tufanaru, C., McArthur, A., &amp; Aromataris, E. (2018). Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach. <em>BMC Medical Research Methodology</em>, <em>18</em>, 1-7.</li>
+<li>Atkinson, C. F. (2024). Cheap, quick, and rigorous: Artificial intelligence and the systematic literature review. <em>Social Science Computer Review</em>, <em>42</em>(2), 376-393.</li>
+</ol>
+<h3>Examples of Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Mitola, R., Rinto, E., &amp; Pattni, E. (2018). Student employment as a high-impact practice in academic libraries: A systematic review. <em>The Journal of Academic Librarianship</em>, <em>44</em>(3), 352-373.</li>
+<li>Vassilakaki, E., &amp; Moniarou-Papaconstantinou, V. (2015). A systematic literature review informing library and information professionals’ emerging roles. <em>New Library World</em>, <em>116</em>(1/2), 37-66.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-14-text-mining">
+<h2>Method 14: Text Mining</h2>
+<p><em>Before Reading this Page, Review "Method 9: Machine Analysis"</em></p>
+<h3>Description of the Method</h3>
+<p>Text mining is a process of extracting meaningful patterns and insights from unstructured text data. It involves techniques such as natural language processing, machine learning, and statistical analysis to categorize, summarize, and interpret large volumes of textual information for various applications like sentiment analysis, topic modeling, and information retrieval. Text mining is a large and growing subspecialty within Library and Information Science (LIS), including in the interdisciplinary specialty of Digital Humanities (DH). As English professor Ted Underwood explained in a <a href="https://tedunderwood.com/2015/06/04/seven-ways-humanists-are-using-computers-to-understand-text" target="_blank" rel="noopener">2015 blog</a> on text mining in the Digital Humanities, text mining allows DH researchers to engage with (social) scientists and others in new ways.</p>
+<p>Librarians have long viewed texts as both data and non-data (i.e., material objects that thwart reductionism). We have cataloged in MARC record fields and attached metadata to items in various formats. We have embraced Optical Character Recognition (OCR) in cataloging and other library specialties. Even our federated search tools treat texts as data. Text mining allows us to use that data for research.</p>
+<p>What does text analysis research look like in practice? Like much research and like other forms of machine analysis, text mining research requires detailed planning and a strong researcher or research team. Researchers/teams typically perform text mining through several systematic steps:</p>
+<ol>
+<li>Data collection: Researchers gather text data from various sources such as documents, websites, social media, or other repositories</li>
+<li>Preprocessing: Researchers clean the data by removing noise (like punctuation and special characters), normalizing text (lowercasing, <a href="https://nlp.stanford.edu/IR-book/html/htmledition/stemming-and-lemmatization-1.html" target="_blank" rel="noopener">stemming, lemmatizing</a>), and removing stop words (commonly occurring words that typically do not carry much meaning)</li>
+<li>Tokenization: Researchers segment the text into smaller units called tokens, which could be words, phrases, or other small units (e.g., n-grams)</li>
+</ol>
+<h3>Suggested Research Methods Reading about the Method</h3>
+<ol>
+<li>Macanovic, A. (2022). Text mining for social science–The state and the future of computational text analysis in sociology. <em>Social Science Research</em>, <em>108</em>, 102784.</li>
+<li>Nguyen, D., Liakata, M., DeDeo, S., Eisenstein, J., Mimno, D., Tromble, R., &amp; Winters, J. (2020). How we do things with words: Analyzing text as social and cultural data. <em>Frontiers in Artificial Intelligence</em>, <em>3</em>, 62.</li>
+<li>The University of Queensland. <a href="https://guides.library.uq.edu.au/research-techniques/text-mining-analysis" target="_blank" rel="noopener">Text mining and text analysis</a> [LibGuide].</li>
+<li>Kuckartz, U., &amp; Radiker, S. (2023). Qualitative content analysis: Methods, practice and software (2nd ed.). Sage.</li>
+</ol>
+<h3>Examples of a Library &amp; Information Science Studies that Used the Method</h3>
+<ol>
+<li>Al-Daihani, S. M., &amp; Abrahams, A. (2016). A text mining analysis of academic libraries' tweets. <em>The Journal of Academic librarianship</em>, <em>42</em>(2), 135-143.</li>
+<li>Joo, S., &amp; Cahill, M. (2018). Exploring research topics in the field of school librarianship based on text mining. <em>School Libraries Worldwide</em>, <em>24</em>(1), 1-28.</li>
+<li>Ye, G., Peng, Z., Wei, J., Hong, L., Li, S., &amp; Wu, C. (2022). Dynamic sentiment sensing of cities with social media data. <em>The Electronic Library</em>, <em>40</em>(4), 413-434.</li>
+</ol>
+</section>
+<section class="lesson-section" id="method-15-other-methods">
+<h2>Method 15: Other Methods</h2>
+<p>The methods covered in this module are by no means exhaustive. Researchers continually develop new methods, remix and rename old methods, combine methods, and more. To my knowledge, no gold-standard list of research methods exists. So, I prompted ChatGPT 3.5, one of my course design assistants, for an exhaustive list of research methods. It yielded this list and summary text:</p>
+<ol>
+<li>" <strong>Experimental Research</strong>: Manipulating variables to observe cause-and-effect relationships under controlled conditions.</li>
+<li><strong>Quasi-Experimental Research</strong>: Similar to experimental research but lacks full random assignment of participants.</li>
+<li><strong>Correlational Research</strong>: Examining relationships between variables without manipulating them.</li>
+<li><strong>Survey Research</strong>: Using questionnaires or interviews to collect data from a sample of individuals.</li>
+<li><strong>Longitudinal Research</strong>: Studying subjects over an extended period to observe changes over time.</li>
+<li><strong>Cross-Sectional Research</strong>: Collecting data from a diverse population at a single point in time.</li>
+<li><strong>Case Study Research</strong>: In-depth analysis of a particular individual, group, or event.</li>
+<li><strong>Ethnographic Research</strong>: Immersing oneself in the culture or context being studied to understand behaviors and beliefs.</li>
+<li><strong>Action Research</strong>: Conducting research to solve specific problems within a community or organization.</li>
+<li><strong>Grounded Theory</strong>: Developing theories based on qualitative data analysis, allowing theories to emerge from the data.</li>
+<li><strong>Content Analysis</strong>: Systematically analyzing text or media to identify patterns or themes.</li>
+<li><strong>Meta-Analysis</strong>: Statistical analysis that combines results from multiple studies to draw conclusions about a research question.</li>
+<li><strong>Historical Research</strong>: Studying past events, trends, and contexts to understand historical processes.</li>
+<li><strong>Descriptive Research</strong>: Describing characteristics of a population or phenomenon without manipulating variables.</li>
+<li><strong>Cohort Study</strong>: Following a specific group (cohort) over time to study how characteristics or behaviors change.</li>
+<li><strong>Phenomenological Research</strong>: Exploring individuals' experiences and perceptions to understand a phenomenon.</li>
+<li><strong>Comparative Research</strong>: Comparing different groups or contexts to identify similarities and differences.</li>
+<li><strong>Participatory Action Research</strong>: Collaborating with participants to identify problems and create solutions together.</li>
+<li><strong>Surveys</strong>: Collecting data through questionnaires or interviews to gather information about attitudes, behaviors, or characteristics.</li>
+<li><strong>Systematic Review</strong>: Synthesizing evidence from multiple studies to provide a comprehensive overview of a research topic.</li>
+</ol>
+<p>These methods can be combined or adapted depending on the research questions, goals, and contexts of the study. Each method offers unique advantages and limitations, influencing the choice of approach in research design."</p>
+<p>As I reviewed the list, I noticed that ChatGPT 3.5 described surveying just as one of my colleagues does: as a broad method including questionnaires and interviews. I've heard that for years, but surveys still mean questionnaires to me and interviews mean semi-structured interviews (not surveys). The point is: varied vernacular is one reason that there is no gold-standard list of research methods.</p>
+<p>As you approach your research design, you should not be concerned if your idea for conducting research does not seem to have a name. Rather, record what you do, do your work systematically, and share your work with senior researchers/mentors during the design, deployment, data analysis, and reporting phases. If you receive positive feedback from smart mentors throughout the process, trust that feedback and know that you will find a publication home for your research. Who knows? You might even invent a new research method along the way!</p>
+</section>
+<section class="lesson-section" id="research-step-5-3-consider-a-triangulated-research-methods-d">
+<h2>Research Step 5.3: Consider a (Triangulated) Research Methods Design (15-20 minutes)</h2>
+<p>If your research topic is complex, you might need to obtain data from several different angles, or methods. For instance, our policy preferences and voting behaviors are incredibly complex. Mine are informed by my mostly working class childhood in rural Ohio, completion of five university degrees, teaching in half-dozen states in three regions of the U.S., international travel, work as a genocide scholar, work as a librarian... and so on. While I have completed voter preference surveys, I find them laughably shallow (and I bet you do too!). To understand my political beliefs, a researcher would need to spend the time to gather data from me through multiple methods (e.g., a survey, interview, experiment, etc.). If your research seeks to capture data on complex beliefs or behaviors, you might need to invest in triangulated data collection.</p>
+<p>Research methods triangulation refers to using multiple methods or data sources in a study to enhance the credibility and validity of findings. By combining different approaches such as interviews, observations, and surveys, researchers can view their results from various angles, The goal in triangulated research is to observe and make sense of both harmony and dissonance among the data yielded by the different methods.</p>
+<p>In 2008, I conducted one of my favorite studies, assisted by eight M.P.A. students enrolled in a special topics course (i.e., Triangulated Research Methods). Our broad research question was: What diversity content is in the M.P.A. curriculum? To discern this, we reviewed course descriptions and syllabi, surveyed nearly 300 students (i.e., print questionnaire), interviewed a small group of faculty (i.e., semi-structured), attended program events, and engaged in team reflection and sense-making (Ryan, 2012). We found, among other things, that students seemed to conceive of diversity more broadly than many faculty and that syllabi rarely telegraphed the specific real world topics that would be taught in courses (Ryan, 2012). We also created a useful method for simultaneously training graduate students in research methods and conducting programmatic assessment. Personally, the project helped me become a better research methods instructor and a more nuanced thinker about diversity and students' experiences of their coursework.</p>
+<p>Reference: Ryan, S. E. (2012). Assessing diversity in public affairs curricula: A multi-methodological model for student-led programmatic self-study. <em>Journal of Public Affairs Education</em>, <em>18</em>(4), 757-774.</p>
+<h3>Time to Draft a Triangulated Research Methods Design!</h3>
+<p>You do not have to implement a triangulated research methods design. Most published Library and Information Science (LIS) studies employ a single method or use a single data source. Still, you will be more confident in whatever design you choose if you spend a few minutes conceiving a triangulated research design. Use the <a href="../learning.html#workbook">My Triangulated Research Design</a>worksheet to consider your options. Note: any methodological strengths or limitations you draft on this worksheet can become part of a journal article's methodology, discussion, or conclusion sections.</p>
+</section>
+<section class="lesson-section" id="research-step-5-4-explore-the-i-r-b-optional-but-highly-reco">
+<h2>Research Step 5.4: Explore the I.R.B. (optional but highly recommended; 15-25 minutes)</h2>
+<p>Research involving humans must be conducted ethically. At most universities, hospitals, government agencies, and a host of other institutions, an internal committee reviews human subjects research proposals for compliance with federal law and community standards. The committee is typically called the institutional review board, or I.R.B.</p>
+<p>Prior to the 1970s, the U.S. lacked a legal-ethical regulatory regime. Shocking and harmful research was carried out by government and university researchers. For instance, government researchers studied the progression of untreated syphilis in a group of mostly African American men in what is now know as the <a href="https://www.cdc.gov/tuskegee/index.html" target="_blank" rel="noopener">Tuskegee Study</a> (1932-1973). The men were not informed that doctors had effective treatments for syphilis; they were allowed to suffer and die while researchers collected data on their declining health.</p>
+<p>Even when unethical research was not physically harmful, it sometimes failed standards of decency, personal autonomy, or fair reporting. For instance, Henrietta Lacks <a href="https://www.nature.com/articles/d41586-020-02494-z" target="_blank" rel="noopener">unknowingly donated</a> some of her cancer cells before succumbing to the disease at age 31. <a href="https://www.hopkinsmedicine.org/henrietta-lacks" target="_blank" rel="noopener">Her cells were the originators of the HeLa cell line, which contributed to countless advances in cancer research over the years</a>. Ms. Lacks was <a href="https://www.nature.com/articles/d41586-020-02494-z" target="_blank" rel="noopener">never told</a> that she had contributed her cells to research. Her contribution to science went unrecognized for many years.</p>
+<p>1970s to Today: Protecting Human Subjects through Law, Training, and Research Monitoring</p>
+<p>In the late 1970s, the U.S. began to develop legal-ethical standards for humane human subjects research. In 1979, the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research issued the <a href="https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html" target="_blank" rel="noopener">Belmont Report</a>. The report drew upon U.S. and international examples of research ethics violations, including the crimes against humanity perpetrated by dozens of German doctors during the Holocaust. The Belmont Report articulated three ethical principles for human subjects research: respect for persons, beneficence, and justice. These principles, and more concrete guidelines, are now enshrined in law, including the regulations known as “the Common Rule,” contained in Title 45 of the U.S. Code of Federal Regulations (CFR).</p>
+<p>If you plan to conduct human subjects research---such as distributing a survey, conducting research interviews, participating in a community event (as a researcher)---you will learn about The Belmont Report, the Common Rule, and other research guidelines in your human subjects training course. Every institution that receives federal research funding requires its human subjects researchers to be trained in ethics <strong><em>before </em></strong>they conduct human subjects research. Our institutions also maintain I.R.B.s that require researchers to submit applications for I.R.B. review and approval <strong><em>prior</em></strong> to commencing the research. When you submit one of these applications, you will do so as a principal investigator (PI).</p>
+<h3>What is in an I.R.B. Application?</h3>
+<p>An I.R.B. application includes the researcher’s training course certificate, a written study design, research consent documents, research instruments (e.g., a copy of your survey), research recruitment materials (e.g., copy of the text you will distribute via listserv to recruit survey takers), and more.</p>
+<p>The application can seem daunting until you realize that it can be completed stepwise. Here are five steps to completing your I.R.B. application:</p>
+<ol>
+<li><strong>Find your institution’s I.R.B. website(s) and portal(s)</strong>. Most I.R.B.s will maintain websites that describe their processes (e.g,. calendar of meetings, who to contact with questions) and contain templates (e.g., informed consent template for in-person research with adults). The best I.R.B. websites will offer checklists or step-by-step instructions. If your I.R.B. does not offer these tools, you should create them yourself. My university I.R.B. maintains an I.R.B. website and a separate study protocol* submission portal, through the Cayuse platform. *Your protocol is your study design, consent documents, etc. Basically, it is your I.R.B. application.</li>
+<li><strong>Complete your human subjects training course</strong>. Many institutions contract with the <a href="https://about.citiprogram.org/" target="_blank" rel="noopener">CITI </a>organization for training. As the leading research ethics trainer, CITI offers fully remote/online and self-paced trainings. Before completing a training, you should be sure that it is the right one because CITI offers several. My recent, required CITI training was titled <em>Social &amp; Behavioral Research - Basic/Refresher</em>. Also, be sure to collect your certificate (e.g., download the PDF), as you will need to submit it to the I.R.B.</li>
+<li><strong>Design your study protocol</strong>. Using your institution’s templates or submission forms/portal, design your study protocol. Your protocol will spell out your population of interest, sampling strategies, recruitment plans, and more. Much of the content in this research methods course could contribute to your I.R.B. protocol.</li>
+<li><strong>Complete, submit, and plan to revise your protocol</strong>. I.R.B. staff or boards often ask for revisions. Revising your study protocol is often part of the process. You could receive a request for revisions within 2 weeks or 2 months of your submission. You will need to respond with specific fixes, additional information, etc. Because many I.R.B. protocols must be revised, I recommend that researchers budget 2-3 months for the I.R.B. process.</li>
+<li><strong>Conduct your study and follow-up with the I.R.B. as needed</strong>. Once you have I.R.B. approval (i.e., in the form of a formal letter of a approval), you can conduct research! You should follow up with your I.R.B. as needed based upon instructions the I.R.B. gave you during the submission or approval process. Note: for studies that pose minimal risk to participants, you might not to follow-up with the I.R.B. at all.</li>
+</ol>
+<p>Is there more to know than this? You bet! There are levels of I.R.B. review/scrutiny (e.g., exempt, expedited, full). There are specific carve outs and rules for unique types of research in the federal regulations. And, every institution’s I.R.B. is unique. For this reason, you should spend time exploring I.R.B. processes at your institution (i.e., even if you do not plan to conduct human subjects research; just so you can inform others about your I.R.B.).</p>
+<p>Let's Learn about your Institution's I.R.B.</p>
+<p>For the next 10-15 minutes, you should explore the web resources provided by your institution’s I.R.B. To guide this exploration, answer the following questions:</p>
+<ol>
+<li>What is the URL for the I.R.B.’s homepage?</li>
+<li>What department or unit hosts the I.R.B.? (e.g., Vice President of Research Office)</li>
+<li>What broad guidelines does the I.R.B. offer to researchers via its web page(s)?</li>
+<li>Does the I.R.B. provide templates and forms on its web page(s)?</li>
+<li>Does the I.R.B. require CITI training or other training?</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-5-5-engage-your-research-support-team-and-possible-">
+<h2>Research 5.5: Engage Your Research Support Team (and Possible Co-Authors!) (5-10 minutes)</h2>
+<p>At several points in your research design, you should assess your research support system. In the first weeks of your new project, you should decide if you want/need a mentor, a supervisor's support, a student research assistant, etc. Then, once you have identified your Hs, RQs, population, research methods, etc., you should decide if you need additional team members, especially methodological and topical experts.</p>
+<p>In 2022, I knew I needed to build a highly skilled team. I was concerned with the difficulty of cross-state legal analysis. Simple, real world questions proved tricky for legal researchers to answer, let alone laypeople. For instance, U.S. military veterans have certain state benefits, e.g., <a href="https://tvc.texas.gov/education/hazlewood/" target="_blank" rel="noopener">tuition discounts </a> for their children in some states but not others. Because the benefits are state-based, they can be lost when a veteran moves. If we're talking about college tuition, the loss can be tens of thousands of dollars. So, I think that a veteran should be able to search across state laws to determine their benefits. But no public, searchable state law portal exists and every state publishes its laws in different formats (e.g., some use non-OCRed PDFs!). To date, there has been no easy solution to this problem, which affects all of us on at least some legal benefit/issue (e.g., You want to homeschool your children and you also want to move to one of three new states. What are the homeschool requirements in those states?).</p>
+<p>I think that artificial intelligence and machine learning (AI/ML) could finally fix this problem! My problem: I am not a data scientist, AI or ML expert, etc. I am an attorney, law librarian, and social scientist. The only solution for my open-law research is to find teammates willing to invest in my concerns, research the technical obstacles, and test AI/ML solutions. In 2022, I found such a team in Dr. Lingzi Hong and doctoral candidate Mohotarema Rashid (see Ryan, Hong, &amp; Rashid, 2023)! After finding them, I discovered a dozen people at my institution interested in law, ethics, and AI/ML.</p>
+<p>Reference: Ryan, S. E., Hong, L., &amp; Rashid, M. (2023). From corpus creation to formative discovery: the power of big-data-rhetoric teams and methods. <em>Review of Communication</em>, <em>23</em>(1), 38-61.</p>
+<h3>Articulate and Engage!</h3>
+<p>Now that you have made key research decisions (e.g., population of interest) and explored research methods, it's time to consider team-building.</p>
+<p>First, think about the skills and capacities needed to execute your research vision. Do you possess them all? If not, who might have these skills? Even if you have all of the requisite skills, do you want to work alone on this project or would you like a co-pilot/co-author?</p>
+<p>Second, if you need or want additional contributors to the research, you need to formulate and disseminate an "ask." This "ask" is concrete not general. You are not seeking a mentor at this point, you're seeking a partner. For this ask, you should conceive a succinct but detailed request (e.g., a 4-sentence paragraph). It could include:</p>
+<ol>
+<li>Your research topic</li>
+<li>Your population of interest</li>
+<li>Your proposed research methods</li>
+<li>The role that you would like this person to play (e.g., statistician, ML designer, co-author on the technical parts of the chapter)</li>
+</ol>
+<p>If you are close colleagues with the person/people you are asking, you might take them to coffee to chat about the project. Or, you might drop them a line with a concrete publication idea (e.g., they're calling for chapters for this book; I'd like to write chapter X, can we talk about your interest in writing it with me?). You might get a "no" if the person is planning to relocate, have another child, etc. If you do not find a "yes" after a couple of asks, talk to your mentor or a trusted colleague about what might be causing the "no's." You might find out, for instance, that your research sounds next-to-impossible to others (even though it isn't!)</p>
+</section>
+      <nav class="lesson-pager" aria-label="Modules"><a href="module-4.html">&larr; Module 4</a><a href="module-6.html">Module 6 &rarr;</a></nav>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a href="../index.html" class="footer-logo">
+            <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo">
+            <span>Joint PDI</span>
+          </a>
+          <p>Joint Professional Development Institute to Cultivate Collaborative Library Scholars</p>
+          <p>Virginia Tech University Libraries</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer Explore">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#features04-w">Program</a></li>
+            <li><a href="../learning.html">Learning</a></li>
+            <li><a href="../project-showcase.html">Projects</a></li>
+            <li><a href="../news.html">News</a></li>
+            <li><a href="../index.html#header01-7">About</a></li>
+          </ul>
+        </nav>
+        <div class="footer-links">
+          <h2>Partner Libraries</h2>
+          <ul>
+            <li><a href="https://lib.vt.edu" target="_blank" rel="noopener noreferrer">Virginia Tech</a></li>
+            <li><a href="https://library.unt.edu" target="_blank" rel="noopener noreferrer">University of North Texas</a></li>
+            <li><a href="https://www.colorado.edu/libraries/" target="_blank" rel="noopener noreferrer">CU Boulder</a></li>
+            <li><a href="https://library.ucr.edu" target="_blank" rel="noopener noreferrer">UC Riverside</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-funding">
+        <a href="https://www.imls.gov/" class="imls-logo-link" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/images/imls-logo-white.png" alt="Institute of Museum and Library Services" width="200" height="74" loading="lazy">
+        </a>
+        <div>
+          <p>This project was made possible in part by the Institute of Museum and Library Services (<a class="grant-number" href="https://www.imls.gov/grants/awarded/re-254915-ols-23" target="_blank" rel="noopener noreferrer">RE-254915-OLS-23</a>).</p>
+          <p class="footer-disclaimer">The views, findings, conclusions or recommendations expressed on this website do not necessarily represent those of the Institute of Museum and Library Services.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Joint PDI &middot; Virginia Tech University Libraries</p>
+        <p><a href="https://github.com/jointpdi/jointpdi.github.io" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/smoothscroll/smooth-scroll.js"></script>
+  <script src="../assets/dropdown/js/navbar-dropdown.js"></script>
+  <script src="../assets/theme/js/script.js"></script>
+  <input name="animation" type="hidden">
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.9.13, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="{{P}}assets/images/jpdi-128x127.png" type="image/x-icon">
+  <meta name="description" content="{{DESC}}">
+
+  <title>{{TITLE}}</title>
+  <link rel="stylesheet" href="{{P}}assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="{{P}}assets/bootstrap/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="{{P}}assets/bootstrap/css/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="{{P}}assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="{{P}}assets/theme/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="{{P}}assets/mobirise/css/mbr-additional.css?v=GBGP4V"><link rel="stylesheet" href="{{P}}assets/mobirise/css/mbr-additional.css?v=GBGP4V" type="text/css">
+  <style>
+    body { background: #fff; }
+    .learning-hero { padding: 8.5rem 0 1.5rem; text-align: center; }
+    .learning-hero h1 { font-size: 2.4rem; font-weight: 700; color: #333; margin: 0 auto 1rem; max-width: 52rem; line-height: 1.2; }
+    .learning-hero p { max-width: 46rem; margin: 0 auto 0.75rem; color: #666; font-size: 1.05rem; line-height: 1.6; }
+    .learning-hero .eyebrow { font-size: 0.95rem; font-weight: 600; color: #888; margin-bottom: 0.5rem; }
+    .learning-hero .eyebrow a { color: #1b5eab; }
+    .learning-block { padding: 2rem 0; border-top: 1px solid #e7ebf1; }
+    .learning-block .container, .lesson .container { max-width: 860px; }
+    .learning-block h2 { font-size: 1.75rem; font-weight: 700; color: #333; margin-bottom: 0.75rem; }
+    .learning-block p, .learning-block li { color: #444; line-height: 1.6; }
+    .credit { background: #f5f8fc; border-left: 4px solid #1b5eab; padding: 1rem 1.25rem; margin: 1.25rem 0 0; color: #444; }
+    .credit p { margin: 0 0 0.5rem; font-size: 0.97rem; }
+    .credit p:last-child { margin-bottom: 0; }
+    .module-list { margin: 0; padding-left: 1.5rem; }
+    .module-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0f2f6; line-height: 1.45; }
+    .module-list li::marker { color: #aaa; font-weight: 600; }
+    .module-list a { font-weight: 600; color: #222; }
+    .module-list a:hover { color: #1b5eab; }
+    .module-list .module-summary { display: block; color: #666; font-size: 0.93rem; margin-top: 0.2rem; }
+    .downloads { list-style: none; padding: 0; margin: 0; }
+    .downloads li { padding: 0.6rem 0; border-bottom: 1px solid #f0f2f6; }
+    .downloads .file-title { font-weight: 600; color: #222; display: block; }
+    .downloads .file-meta { color: #666; font-size: 0.93rem; }
+    .downloads a.file-link { margin-right: 0.9rem; font-size: 0.9rem; font-weight: 600; color: #1b5eab; }
+    .note { color: #777; font-size: 0.93rem; margin-top: 1rem; }
+    .lesson { padding: 0 0 3rem; }
+    .lesson-toc { background: #f5f8fc; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    .lesson-toc h2 { font-size: 1rem; font-weight: 700; color: #555; margin: 0 0 0.4rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .lesson-toc ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+    .lesson-toc li { font-size: 0.93rem; padding: 0.15rem 0; break-inside: avoid; }
+    .lesson-toc a { color: #1b5eab; }
+    .lesson-section { padding: 1.75rem 0 0.5rem; border-top: 1px solid #e7ebf1; margin-top: 1.25rem; scroll-margin-top: 6rem; }
+    .lesson-section h2 { font-size: 1.5rem; font-weight: 700; color: #333; margin-bottom: 0.9rem; }
+    .lesson-section h3 { font-size: 1.2rem; font-weight: 700; color: #1b5eab; margin: 1.4rem 0 0.5rem; }
+    .lesson-section h4 { font-size: 1.02rem; font-weight: 700; color: #333; margin: 1.1rem 0 0.35rem; }
+    .lesson-section p, .lesson-section li { color: #333; line-height: 1.65; font-size: 1rem; }
+    .lesson-section a { color: #1b5eab; word-break: break-word; }
+    .lesson-section figure { margin: 1.25rem 0; text-align: center; }
+    .lesson-section figure img { max-width: 100%; height: auto; border: 1px solid #e7ebf1; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
+    .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
+    .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
+    .lesson-pager a { color: #1b5eab; }
+    @media (max-width: 767px) { .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+
+  <section data-bs-version="5.1" class="menu menu2 cid-tJS6tZXiPa" once="menu" id="menu02-learning">
+    <nav class="navbar navbar-dropdown navbar-fixed-top navbar-expand-lg">
+      <div class="container">
+        <div class="navbar-brand">
+          <span class="navbar-logo">
+            <a href="{{P}}index.html">
+              <img src="{{P}}assets/images/jpdi-96x95.png" alt="Joint PDI logo" style="height: 3rem;">
+            </a>
+          </span>
+          <span class="navbar-caption-wrap"><a class="navbar-caption text-black text-primary display-4" href="{{P}}index.html#header05-1">Joint PDI</a></span>
+        </div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbarSupportedContent" data-bs-target="#navbarSupportedContent" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true">
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="{{P}}index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="{{P}}index.html#features04-w" aria-expanded="false">Program</a></li>
+            <li class="nav-item"><a class="nav-link link text-primary display-4" style="font-weight: 700;" href="{{P}}learning.html" aria-current="page">Learning</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="{{P}}project-showcase.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="{{P}}news.html">News</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="{{P}}index.html#header01-7">About</a></li>
+            <!-- <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="https://forms.gle/Ew8s939y2Lqpd4m99" target="_blank">Contacts</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+

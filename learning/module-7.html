@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.9.13, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="../assets/images/jpdi-128x127.png" type="image/x-icon">
+  <meta name="description" content="Research Will Save Us, Module 7: Undertaking Inferential Statistical Analysis. Open course materials from Joint PDI Level 1.">
+
+  <title>Module 7: Undertaking Inferential Statistical Analysis | Joint PDI</title>
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="../assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="../assets/theme/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V"><link rel="stylesheet" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V" type="text/css">
+  <style>
+    body { background: #fff; }
+    .learning-hero { padding: 8.5rem 0 1.5rem; text-align: center; }
+    .learning-hero h1 { font-size: 2.4rem; font-weight: 700; color: #333; margin: 0 auto 1rem; max-width: 52rem; line-height: 1.2; }
+    .learning-hero p { max-width: 46rem; margin: 0 auto 0.75rem; color: #666; font-size: 1.05rem; line-height: 1.6; }
+    .learning-hero .eyebrow { font-size: 0.95rem; font-weight: 600; color: #888; margin-bottom: 0.5rem; }
+    .learning-hero .eyebrow a { color: #1b5eab; }
+    .learning-block { padding: 2rem 0; border-top: 1px solid #e7ebf1; }
+    .learning-block .container, .lesson .container { max-width: 860px; }
+    .learning-block h2 { font-size: 1.75rem; font-weight: 700; color: #333; margin-bottom: 0.75rem; }
+    .learning-block p, .learning-block li { color: #444; line-height: 1.6; }
+    .credit { background: #f5f8fc; border-left: 4px solid #1b5eab; padding: 1rem 1.25rem; margin: 1.25rem 0 0; color: #444; }
+    .credit p { margin: 0 0 0.5rem; font-size: 0.97rem; }
+    .credit p:last-child { margin-bottom: 0; }
+    .module-list { margin: 0; padding-left: 1.5rem; }
+    .module-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0f2f6; line-height: 1.45; }
+    .module-list li::marker { color: #aaa; font-weight: 600; }
+    .module-list a { font-weight: 600; color: #222; }
+    .module-list a:hover { color: #1b5eab; }
+    .module-list .module-summary { display: block; color: #666; font-size: 0.93rem; margin-top: 0.2rem; }
+    .downloads { list-style: none; padding: 0; margin: 0; }
+    .downloads li { padding: 0.6rem 0; border-bottom: 1px solid #f0f2f6; }
+    .downloads .file-title { font-weight: 600; color: #222; display: block; }
+    .downloads .file-meta { color: #666; font-size: 0.93rem; }
+    .downloads a.file-link { margin-right: 0.9rem; font-size: 0.9rem; font-weight: 600; color: #1b5eab; }
+    .note { color: #777; font-size: 0.93rem; margin-top: 1rem; }
+    .lesson { padding: 0 0 3rem; }
+    .lesson-toc { background: #f5f8fc; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    .lesson-toc h2 { font-size: 1rem; font-weight: 700; color: #555; margin: 0 0 0.4rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .lesson-toc ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+    .lesson-toc li { font-size: 0.93rem; padding: 0.15rem 0; break-inside: avoid; }
+    .lesson-toc a { color: #1b5eab; }
+    .lesson-section { padding: 1.75rem 0 0.5rem; border-top: 1px solid #e7ebf1; margin-top: 1.25rem; scroll-margin-top: 6rem; }
+    .lesson-section h2 { font-size: 1.5rem; font-weight: 700; color: #333; margin-bottom: 0.9rem; }
+    .lesson-section h3 { font-size: 1.2rem; font-weight: 700; color: #1b5eab; margin: 1.4rem 0 0.5rem; }
+    .lesson-section h4 { font-size: 1.02rem; font-weight: 700; color: #333; margin: 1.1rem 0 0.35rem; }
+    .lesson-section p, .lesson-section li { color: #333; line-height: 1.65; font-size: 1rem; }
+    .lesson-section a { color: #1b5eab; word-break: break-word; }
+    .lesson-section figure { margin: 1.25rem 0; text-align: center; }
+    .lesson-section figure img { max-width: 100%; height: auto; border: 1px solid #e7ebf1; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
+    .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
+    .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
+    .lesson-pager a { color: #1b5eab; }
+    @media (max-width: 767px) { .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+
+  <section data-bs-version="5.1" class="menu menu2 cid-tJS6tZXiPa" once="menu" id="menu02-learning">
+    <nav class="navbar navbar-dropdown navbar-fixed-top navbar-expand-lg">
+      <div class="container">
+        <div class="navbar-brand">
+          <span class="navbar-logo">
+            <a href="../index.html">
+              <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo" style="height: 3rem;">
+            </a>
+          </span>
+          <span class="navbar-caption-wrap"><a class="navbar-caption text-black text-primary display-4" href="../index.html#header05-1">Joint PDI</a></span>
+        </div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbarSupportedContent" data-bs-target="#navbarSupportedContent" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true">
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#features04-w" aria-expanded="false">Program</a></li>
+            <li class="nav-item"><a class="nav-link link text-primary display-4" style="font-weight: 700;" href="../learning.html" aria-current="page">Learning</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../project-showcase.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../news.html">News</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#header01-7">About</a></li>
+            <!-- <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="https://forms.gle/Ew8s939y2Lqpd4m99" target="_blank">Contacts</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+
+  <section class="learning-hero">
+    <div class="container">
+      <p class="eyebrow"><a href="../learning.html">Research Will Save Us</a> &middot; Module 7 of 10</p>
+      <h1>Undertaking Inferential Statistical Analysis</h1>
+    </div>
+  </section>
+  <section class="lesson">
+    <div class="container">
+      <nav class="lesson-toc" aria-label="On this page"><h2>On this page</h2><ol>
+<li><a href="#overview-learning-objectives-key-concepts-10-15-minutes">Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</a></li>
+<li><a href="#suggested-readings-120-180-minutes">Suggested Readings (120-180 minutes)</a></li>
+<li><a href="#research-step-7-1-understanding-the-purpose-and-rationale-of">Research Step 7.1: Understanding the Purpose and Rationale of Inferential Statistics (10-15 minutes)</a></li>
+<li><a href="#research-step-7-2-hypothesis-testing-assumptions-and-the-p-v">Research Step 7.2: Hypothesis Testing Assumptions and the P Value (10-20 minutes)</a></li>
+<li><a href="#research-step-7-3-chi-squared-basics-35-50-minutes">Research Step 7.3: Chi-Squared Basics (35-50 minutes)</a></li>
+<li><a href="#research-step-7-4-t-test-basics-45-60-minutes">Research Step 7.4: T-Test Basics (45-60 minutes)</a></li>
+<li><a href="#research-step-7-5-anova-and-ols-regression-basics-60-90-minu">Research Step 7.5: ANOVA and OLS Regression Basics (60-90 minutes)</a></li>
+<li><a href="#module-7-skills-lab-interpreting-inferential-statistical-res">Module 7 Skills Lab: Interpreting Inferential Statistical Results (15-30 minutes)</a></li>
+      </ol></nav>
+<section class="lesson-section" id="overview-learning-objectives-key-concepts-10-15-minutes">
+<h2>Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</h2>
+<h3>Overview</h3>
+<p>In this and the previous module, we are covering statistics. In this first of our two statistics modules, we explored descriptive statistics such as counts, medians, and interquartile ranges. Among other things, descriptive statistics are a precursor to inferential statistics because we need them to take stock of what we've got in our dataset. But after we've seen the descriptive statistics, we might want to make projections to a larger population (i.e., sample --&gt; population) or validate that a statistically significant relationship exists. For example, we might want to show that gender or race or age is a statistically significant predictor of salary at our institution. To support these claims, we need to perform more advanced statistics, inferential statistics.</p>
+<p>Now here's the hard truth: You cannot learn inferential statistics in one, two, or three weeks. If you have no foundation in statistics, you should be able to build solid skills through a series of classes, minimally two, over at least a year of study. What?! So, why even cover inferential statistics in this course?!!</p>
+<p>We are covering this content for three reasons. First, some of you have a statistics background and need a refresher or some new handouts and videos for your teaching.</p>
+<p>Second, all of us need to be able to pick up a journal article and understand which claims are supported by statistically significant findings and which aren't; most of us need refreshers to be able to do this. Third, research is a team sport! There is <strong>no</strong> requirement that you become a statistics wizard to conduct rigorous data analysis. Rather, you need to be able to articulate what sorts of statistical testing you want to do to someone who is a wizard.</p>
+<p>For these reasons, we are covering inferential statistics. And, as you can imagine, we're not going that deep into them. This isn't a statistics course. It's an inferential statistics appetizer. I hope you enjoy it!</p>
+<h3>Learning Objectives</h3>
+<p>This Module will help you make progress on the following course learning objectives:</p>
+<ol>
+<li>Understand and plan for reliable, valid, and high-quality research</li>
+<li>Understand and perform inferential statistical analysis</li>
+<li>Meet other researchers and find connections in a research community</li>
+</ol>
+<h3>Consider a New Career Pathway?!</h3>
+<p>If you're not already an assessment librarian... would you like to be one? Most assessment librarians come to the subfield with an interest in how data can drive library choice-making and impact. The job requires some statistical acumen. But as much or more than that, it requires an openness to diverse research methods, data sources, and approaches to measuring how well the library is performing. Dr. Kawanna Bright of East Carolina University delivered a <a href="https://www.youtube.com/watch?v=iW3-Jc-jtMg" target="_blank" rel="noopener">brilliant overview</a> of this mindset and skillset in a training for the Metropolitan New York Library Council. At around minute 26, she notes that our library systems are already set up--by us or the vendor--to collect a lot of data on patrons.</p>
+<p>Want to know even more about the heterogeneous mindset/skillset of the effective assessment librarian? Check out the Association of College and Research Libraries' <a href="https://www.ala.org/acrl/standards/assessment_proficiencies" target="_blank" rel="noopener"><em>Proficiencies for Assessment in Academic Librarie</em></a></p>
+<h3>Key Concepts</h3>
+<ol>
+<li>ANOVA (Analysis of Variance)</li>
+<li>between-group variance</li>
+<li>chi-squared</li>
+<li>Chi-Squared Test of Independence</li>
+<li>Chi-Squared Goodness of Fit Test</li>
+<li>confidence interval</li>
+<li>degrees of freedom</li>
+<li>dependent variable</li>
+<li>descriptive statistics</li>
+<li>effect size</li>
+<li>expected frequency</li>
+<li>hypothesis testing</li>
+<li>independence (e.g., two groups do not overlap)</li>
+<li>Independent Samples t-Test</li>
+<li>independent variable</li>
+<li>inferential statistics</li>
+<li>intercept</li>
+<li>level of data</li>
+<li>left-tailed hypothesis</li>
+<li>line of best fit</li>
+<li>margin of error</li>
+<li>normal/unimodal distribution</li>
+<li>null hypothesis</li>
+<li>number of subgroups</li>
+<li>OLS (ordinary least squares) regression</li>
+<li>One-Way ANOVA</li>
+<li>one-tailed hypothesis</li>
+<li><em>p</em> value</li>
+<li>Paired Samples t-Test</li>
+<li>Repeated Measures ANOVA</li>
+<li>residuals</li>
+<li>right-tailed hypothesis</li>
+<li>sample size</li>
+<li>slope</li>
+<li>statistical significance</li>
+<li>t-test</li>
+<li>test/research hypothesis</li>
+<li>two-tailed hypothesis</li>
+<li>Two-Way ANOVA</li>
+<li>within-group variance</li>
+</ol>
+</section>
+<section class="lesson-section" id="suggested-readings-120-180-minutes">
+<h2>Suggested Readings (120-180 minutes)</h2>
+<p>Instructions: Read and annotate several chapters of the suggested textbook readings and more</p>
+<h4>Statistics Textbooks</h4>
+<ol>
+<li>Lane, D. (2022). <a href="https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_(Lane)" target="_blank" rel="noopener">Introductory statistics</a>. Annotation: Chapters 7-19 support and expand upon the material covered in this module. You are encouraged to read chapters 12, 14, 15, and 17, which cover tests of means (e.g., t-tests), regressions, ANOVA, and Chi-squares.</li>
+<li>Illowsky, B., &amp; Dean, S. (2023). <a href="https://openstax.org/details/books/introductory-statistics-2e" target="_blank" rel="noopener">Introductory statistics</a> (2nd ed.). Annotation: Chapters 1-7 support and expand upon the material covered in this module. This book goes into great detail about the concepts we cover. You are encouraged to read chapters 9-13, which discuss key inferential statistical methods.</li>
+</ol>
+<h4>Statistics and Ethics</h4>
+<ol>
+<li>Jones, K. M. (2019). " Just because you can doesn't mean you should": practitioner perceptions of learning analytics ethics. <em>portal: Libraries and the Academy</em>, <em>19</em>(3), 407-428. Annotation: This reading was also suggested in the descriptive statistics module, so consider this your second opportunity to read it! In an era where vast data is available on patrons, including student learners, we should pause to ask: is it ethical for me to use this data? This article unpacks numerous ethical issues and illustrates why librarian-researchers have to rely on their own good judgment, not community practice or IRBs (which might not say "no.").</li>
+<li>Jones, K. M., &amp; Hinchliffe, L. J. (2023). Ethical issues and learning analytics: Are academic library practitioners prepared?. <em>The Journal of Academic Librarianship</em>, <em>49</em>(1), 102621. Annotation: In this follow-up to the 2019 article, Jones and colleague survey librarians about data ethics in their human subjects research.</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-7-1-understanding-the-purpose-and-rationale-of">
+<h2>Research Step 7.1: Understanding the Purpose and Rationale of Inferential Statistics (10-15 minutes)</h2>
+<p><strong>Descriptive statistics</strong> enable us to discern the characteristics of our dataset (e.g., in our <em>Los Angeles Crime from 2020-23</em> dataset: stolen vehicles were the most common crime). Sometimes that analysis is sufficient to answer our research question(s) and/or test our hypothesis(es). But other times, descriptive statistics aren't enough. For instance, when a hypothesis or research question concerns a population larger than the dataset, we use <strong>inferential statistics</strong> to talk about the characteristics, attitudes, behaviors, etc. of the larger population represented by our dataset.</p>
+<p>For instance, a library might measure the impact of a five-part information literacy workshop on first-year college student research skills. The library could recruit 371 first-year students to participate, knowing that the total first-year class enrollment is around 10,000 students.* The librarian-researchers would start with descriptive statistics, such as the average score on each post-workshop test question. Then, our researchers would start talking about what the data means about the entire first-year population using inferential statistical tests.</p>
+<p>*Would 371 students be sufficient to represent a population of 10,000 students? Type 10,000 in the Population Size box in this <a href="https://www.calculator.net/sample-size-calculator.html" target="_blank" rel="noopener">sample size estimator</a> to check!</p>
+<h3>Examples of Inferential Statistical Tests</h3>
+<p>Inferential statistics are a set of mathematical tests and tools, based in probability theory, that enable us to make predictions about a population using data from a sample. Probability theory is a set of mathematical "truths" or rules about randomness, predictability, and how large number sets operate. For instance, the law of large numbers says that the more times we repeat an experiment--assuming it is done well, with a random sample, etc.--the closer our derived average will be to the true population average.</p>
+<p>You might have heard of certain inferential statistical tests, including t-tests (there are several types!), ANOVA, Chi-Square, and regressions (there are several types!). Researchers choose statistical tests** based upon four main factors:</p>
+<ol>
+<li>the level of their data (e.g., nominal, ordinal, and interval-ratio)</li>
+<li>the number of sub-groups within their data (e.g., five races; two age groups)</li>
+<li>the distribution of their data (e.g., normal/unimodal distribution)</li>
+<li>their goals (e.g., as announced in the hypothesis)</li>
+</ol>
+<p>For instance, certain statistical tests can handle categorical or nominal data (e.g., race, gender), while others are made for interval-ratio data (e.g., income). When choosing a good fit for the data, researchers must consider the characteristics of their independent variable <strong><em>and </em></strong>dependent variable.</p>
+<p>**Consult this this <a href="https://stats.oarc.ucla.edu/other/mult-pkg/whatstat" target="_blank" rel="noopener">UCLA table</a> to learn more about matching statistical tests to data and goals.</p>
+<p>For instance, let's say that our librarians want to target certain workshops to specific groups, such as students who had no high school libraries. Our college librarian-researchers could use various statistical tests, such as an independent two-sample t-test (unpaired t-test) to compare the test scores of two groups of students:</p>
+<ol>
+<li>No high school library</li>
+<li>At least some high school library</li>
+</ol>
+<p>Or, our researchers could use a one-way ANOVA (Analysis of Variance) to compare the test scores of four high school experience groups:</p>
+<ol>
+<li><strong>High H.S. library experience group</strong>: e.g., required high school literacy class, or 4-hours in library per week...</li>
+<li><strong>Medium H.S. library group</strong>: e.g., English classes required library usage weekly...</li>
+<li><strong>Low H.S. library group</strong>: e.g., visited high school library at least once per semester</li>
+<li><strong>No H.S. library group</strong>: No library in high school</li>
+</ol>
+<p>To further evaluate the results of their t-test or ANOVA, our researchers would use a host of "how good?" tools.</p>
+<h3>"How Good?" Tools for Inferential Statistics</h3>
+<p>Our librarian-researchers might use three tools to examine how good their statistical tests were:</p>
+<ol>
+<li><strong>Statistical significance tools</strong>: measure if the results were likely due to the intervention/independent variable (e.g., library workshop) or just chance/luck. The <em>p</em> value, or probability value, is a common statistical significance measure. A low <em>p</em>-value (e.g., 0.01) suggests that the results (e.g., of the t-test) are unlikely to have occurred by random chance.</li>
+<li><strong>Effect size tools</strong>: measure how strong or impactful certain results are, such as average test scores for synchronous vs. asynchronous workshops.</li>
+<li><strong>Margin of error tools</strong>: produce a range in which the true population is likely to fall, such as a range for how many points all first-years might gain from the synchronous workshop. E.g., +/-3 points.</li>
+</ol>
+<p>These are just some of the ways that our librarian-researchers could use a combination of <strong>inferential statistical tests</strong> and <strong>results-analysis tools </strong>to unpack and extrapolate from their data.</p>
+<h3>The Bottom Line on Inferential Statistics</h3>
+<p>Inferential statistics enable us to go further than descriptive statistics. In our example, the librarian-researchers could use descriptive statistics first, to find interesting patterns in the data from 371 students. Then, if they wanted to make an argument about the skills and needs of 10,000 students, they would use inferential statistical tests and tools. This advanced statistical work could enable them to make a case for funding for certain initiatives, such as a five-part workshop for all students entering with low or no high school library support.</p>
+<p>So, a key purpose of inferential statistics is to project, or leap, beyond a sample to a population. The rationale of inferential statistics is rooted in probability theory, which helps explain the likelihood that a result reflects something true about a larger group.</p>
+</section>
+<section class="lesson-section" id="research-step-7-2-hypothesis-testing-assumptions-and-the-p-v">
+<h2>Research Step 7.2: Hypothesis Testing Assumptions and the P Value (10-20 minutes)</h2>
+<p>Whenever we read research that includes inferential statistics, we should assume that the data and research methods meet several pre-conditions. That is, the social science research community has agreed that inferential statistical testing is not appropriate unless researchers have done the following six things:</p>
+<ol>
+<li>Established thresholds of significance in advance (e.g., I will reject the null hypothesis if the <em>p</em> value, or probability value, is ≤ .05).</li>
+<li>Used the <a href="https://stats.oarc.ucla.edu/other/mult-pkg/whatstat" target="_blank" rel="noopener">appropriate tests for the level of measurement</a> of each variable (e.g., chi-squared for nominal independent variables)</li>
+<li>Employed random sampling</li>
+<li>Had a large enough sample to meet the assumptions of the chosen test (e.g., often, 100 or more participants)</li>
+<li>Had normally-distributed data for most--but not all--statistical tests (e.g., unimodal/one-bell-shaped when graphed)</li>
+<li>Met every other rule/assumption of the specific statistical test</li>
+</ol>
+<p>The best researchers will verify that these conditions have been met in their methodology or findings sections or even in footnotes. But many researchers leave it to readers to assume or guess that they did not move forward to inferential statistical work until these conditions were met. At the very least, all decent researchers state their hypothesis(es) explicitly before they announce the results of their inferential statistical work.</p>
+<h3>Hypothesis Construction and Testing</h3>
+<p>Inferential statistics is often about using sample data to make inferences about a much larger population. For instance, using the results of a telephone survey of 1,964 likely voters to infer how a nationwide general election will go. As a result, the hypotheses we construct reflect our focus on the larger population of interest.</p>
+<p>As previously noted, hypotheses generally include two parts:</p>
+<ol>
+<li>a research/test statement, written as H followed by a subscript numeral</li>
+<li>a null, written as H followed by a subscript zero, that states the status quo or the default assumption that will stand if the data cannot support rejecting the null</li>
+</ol>
+<h3>Left- and Right-Tailed Hypotheses</h3>
+<p>Many research hypotheses are written as greater than or less than statements. For instance, a hypothesis that U.S. cities will experience less murders than other major cities around the world is a less-than hypothesis.</p>
+<p>When we picture such hypotheses as visuals, we think about a bell curve. The mean (and ideally, median and mode) is in the middle of the bell. Observations to the right of the mean are greater than the mean; observations to the left are less than the mean. Let's step away from crime for a minute and talk about the smart kids in your family. Do you think they're above the mean or below? Now, picture that on a bell curve... and you'll agree that those cutie-smarties are over to the right.</p>
+<p>Now, let's get back to U.S. cities and murder rates. If major U.S. cities have <em>less </em>murders on average than their peers (e.g., Khartoum, Paris), then the U.S. cities will be to the left of the mean.</p>
+<p>In statistics, we call greater-than hypotheses <strong>right-tailed</strong>. We call less-than hypotheses <strong>left-tailed</strong>. In either case, these directional hypotheses are called <strong>one-tailed</strong>.</p>
+<ul>
+<li>My right-tailed hypothesis: Children in the Ryan family will have above average scores on I.Q. tests.</li>
+<li>My left-tailed hypothesis: U.S. cities will experience less murders than non-U.S. major cities.</li>
+</ul>
+<p>Sometimes, there is insufficient prior research to suggest a direction. We don't know where the data will shake out. But we are confident we have identified the key variables and have suitable data for hypothesis-testing. In these instances, we do not formulate greater/less-than hypotheses. Our non-directional hypothesis is called a <strong>two-tailed hypothesis</strong>, and we will reject the null if our data lands in the far-left or far-right corners of the bell.</p>
+<h3>Assumptions of <em>p</em> Values</h3>
+<p>So, we have crafted a one-tailed hypothesis and selected a common <em>p</em> value, or probability value of ≤ .05)</p>
+<p>What does this <em>p</em> value mean? Imagine a common clinical hypothesis: drug X will be more effective than no treatment. And imagine that it is confirmed: In the data from a double-blind test (i.e., doctors and patients do not know if the pill is placebo or the drug), patients who received the drug had much better outcomes on some measure (e.g., insulin levels) <strong>and </strong>the <em>p</em> value from the statistical test is .045. The <em>p</em> value suggests that the odds of getting these better outcomes even if the null hypothesis is true is very small. In other words, less than 5% of the time would we see these high values if patients took nothing. Yes, we might still be wrong about the drug, but there's a small statistical chance of us being wrong. Let's walk through this with a simple scenario:</p>
+<p>Vitamin D supplements should increase Vitamin D levels as measured in blood work. But how long does one need to take Vitamin D and how much Vitamin D will be sufficient? Doctors can prescribe 7,000 IU per day. But Dr. Hu has seen fine results with lower doses in certain patients. Dr. Hu tests the hypothesis that patients with slightly-below-normal Vitamin D levels (i.e., 28-29.9 ng/mL), taking 2,000 IU of Vitamin D daily for one month should come into normal range (i.e., 30-80 ng/mL) at the end of that month.</p>
+<p>H0: 2,000 IU of Vitamin D per day, in patients with 28-29.9 ng/mL starting Vitamin D levels, will <strong>not </strong>elevate Vitamin D levels to normal (30-80 ng/mL) in one month.</p>
+<p>H1: 2,000 IU of Vitamin D per day, in patients with 28-29.9 ng/mL starting Vitamin D levels, <strong>will </strong>elevate Vitamin D levels to normal (30-80 ng/mL) in one month.</p>
+<p>Dr. Hu enrolls 200 patients in the Vitamin D study. Half take 2,000 IU of Vitamin D per day for a month. The other half take sugar pills that look like Vitamin D, daily and for one month. After one month, members of both groups have varied results---some have lower D levels, some stay the same, many have higher D levels. Dr. Hu's descriptive statistics show a higher mean Vitamin-D-level for the Vitamin-D-takers. But is that mean <strong>statistically significant</strong>? Do we have confidence in it? Dr. Hu had pre-set a <em>p</em> value of .05. She runs inferential statistical tests, and obtains a <em>p</em> value of .022. With this data, she can confidently state that her intervention---a lower-dose Vitamin D supplement for a month---is likely sufficient for patients with borderline low Vitamin D levels. In research terms, she can reject the null hypothesis that the low-dose Vitamin D supplements will not elevate Vitamin D levels to normal in one month for this given subset of patients.</p>
+<p>Now, this has all been clinical. We librarians work in the realm of socio-behavioral and educational interventions. But the logic is the same. If we want to test the efficacy of a costly early literacy program, for instance, we need to set a <em>p</em> value, articulate a null and test hypothesis, randomly assign children into the expensive program or no program (or existing program, if that is the status quo assumption of our null hypothesis), collect data, and "run the numbers."</p>
+<p>We will compare the control group and treatment group data---e.g., the different means of the two groups on a particular literacy measure---and then evaluate whether our research process, data, and inferential statistical findings---e.g., our <em>p</em> value---indicate that the new literacy program is worth the money for real children in our service area.</p>
+<h3>Complications for Hypothesis Testing</h3>
+<p>As you've seen above, we assume that the researcher and his data have satisfied many pre-conditions. That isn't always true. We have also assumed that the <em>p</em> value is a pretty good indicator that our results aren't just an accident. That isn't always true either. If you were to calculate a <em>p</em> value by hand, you would see that sample size is part of the equation and that the <em>p</em> value will decrease as the sample size increases. This doesn't matter much in smaller-sample research. But in large-sample studies, the sample size can be the <a href="https://royalsocietypublishing.org/doi/10.1098/rsbl.2019.0174" target="_blank" rel="noopener">primary driver of the low <em>p</em> value</a>; so the <em>p</em> statistic will function more as a confirmation of the walloping sample size than of the probability that the study has found a likely-true result. Again, this doesn't matter as much for LIS studies because our sample sizes are usually in the hundreds or smaller. But the <em>p</em> value controversy has roiled the natural and clinical sciences for years.</p>
+</section>
+<section class="lesson-section" id="research-step-7-3-chi-squared-basics-35-50-minutes">
+<h2>Research Step 7.3: Chi-Squared Basics (35-50 minutes)</h2>
+<p>You've just taken a new job. Congratulations! Your first project is to analyze the results of the recent user survey. Ok. Fine. You've got this!</p>
+<p>The first thing you notice about the survey is that many of the variables are nominal/categorical. That is, survey takers chose one of several categories that were then coded as numbers. The first categorical variable was gender and there were three choices:</p>
+<ol>
+<li>female, coded as 0</li>
+<li>male, coded as 1</li>
+<li>other, coded as 2</li>
+</ol>
+<p>Now, you know that the numbers are placeholders without real numerical value. A person that selected "other" is not twice the person as a male. They just have a 2 in their gender box/cell in the spreadsheet because that is the stand-in for other.</p>
+<p>Several of the <strong>independent variables</strong> are nominal/categorical, including gender, race, education level, parental status... even age was presented as "buckets" rather than as real numbers (e.g., 20-29 = 2, 30-39 = 3, etc.). And, several of the <strong>dependent/outcome variables</strong> are also nominal/categorical. These include: preferred database (e.g., EBSCO = 1... Web of Science = 6); preferred library location (e.g., Willis = 5); preferred time of the day to visit (e.g., 8-11:59am = 1; 12-3:59pm = 2).</p>
+<p>Some of the most important questions to your new colleagues involve two categorical variables. That is, they involve a categorical independent variable and a categorical dependent variable. For instance, questions about when different user populations use the library involve two categorical variables since the "who are you?" questions were categorical and the "when do you use the library?" items were categorical.</p>
+<p>Luckily, there's a statistical test made for this double-categorical scenario: the chi-square or χ² or Chi2 test!</p>
+<h3>Chi-Square Basics</h3>
+<p>A chi-square test is an inferential statistical test used to determine whether there is a significant association, or relationship, between categorical variables. The test sets up a table of actual frequencies from our data versus expected frequencies if there was no relationship between the categorical variables; this is called a contingency table. (Note: Researchers can create two tables, one for actual values and another for expected values).</p>
+<p>The chi-square test helps us determine if there is a real, statistical association between our variables. For instance, if women and men use the library at different times, or if certain age groups---e.g., the categories for folks over 60 vs. the categories for under-60 patrons---use the library at different times in a <em>statistically significant and meaningful way</em>. If our data supports rejection of the null, then we might, for example, offer programming for seniors at midday, when they are likeliest to use the library.</p>
+<p>The null assumption of the chi-square is that the two variables have no relationship; they are independent. For instance, that we are <em>not </em>seeing statistically significant relationships between gender or age group and preferred hours at the library.</p>
+<h3>Types of Chi-Square Tests</h3>
+<p>There are two types of chi-square tests.</p>
+<ol>
+<li><strong>Chi-Square Test of Independence</strong>: Assesses whether two categorical variables are associated or have a relationship to each other, as discussed above. The null or skeptical way of stating this is that there is no relationship, the variables are independent. For instance, senior citizens do not patronize the library earlier, in a statistically significant way, than non-seniors.</li>
+<li><strong>Chi-Square Goodness of Fit Test</strong>: Determines if a sample distribution matches an expected distribution. We use this as a test of whether our sample data is likely to come from our population data.</li>
+</ol>
+<h3>Assumptions of the Chi-Square Test</h3>
+<p>Every statistical test has specific rules/assumptions. The chi-square test has four:</p>
+<ol>
+<li><strong>Categorical data</strong>: The data should be in categories or groups (usually nominal, but also ordinal).</li>
+<li><strong>Independence</strong>: Each observation should be independent of others. No single observation should contribute to more than one cell in a contingency table. We cannot allow a person to "select all" of the times they like to come to the library and then have that one person show up on nearly each line/row of the times portion of the table.</li>
+<li><strong>Expected Frequency</strong>: Often, each expected frequency should be 5 or more. If any expected frequency is less than 5, it can affect the validity of the test. (But there are statistical workarounds.... Still, 5 is the general rule).</li>
+<li><strong>Sample Size</strong>: A larger sample size is preferred, as the chi-square approximation improves with larger samples.</li>
+</ol>
+<h3>See Professor Dan Kernler Demonstrate the Two Types of Chi-Square</h3>
+<p>Professor Dan Kernler of Elgin Community College has recorded two chi-square videos that you can re-use with attribution (i.e., Creative Commons BY-NC-SA 4.0 license) as you review or teach chi-square. The first video uses the classic example of M&amp;M distributions. Both videos demonstrate how you would move from the raw data to statistical analysis in a software package. Please watch these now!</p>
+<p>Video 1: <a href="https://www.youtube.com/watch?v=oy1WlT8mfFE&amp;t=6s" target="_blank" rel="noopener">The Goodness-of-Fit Test</a>, Professor Dan Kernler of Elgin Community College (11:29 minutes)</p>
+<p>Video 2: <a href="https://www.youtube.com/watch?v=KOGsC3mpizk" target="_blank" rel="noopener">The Chi-square Test for Independence</a>, Professor Dan Kernler of Elgin Community College (8:11 minutes)</p>
+<h3>Let's See Chi-Square in Action in LIS Research!</h3>
+<p>In 2021, Laura Wright, Associate Professor and Reference and Lending Services Director at Valdosta State University, published a study on the impact of university library instruction. The study was chock full of statistical tables, including two chi-square tables. In Tables 1 and 4, professor Wright makes the most of categorical data. Take the next 10-15 minutes to check out her study!</p>
+<p>Reference: Wright, L. B. (2021). Assessing library instruction: A study of the relationship between attendance, retention, and student success. <em>The Journal of Academic Librarianship</em>, <em>47</em>(5), 102431.</p>
+</section>
+<section class="lesson-section" id="research-step-7-4-t-test-basics-45-60-minutes">
+<h2>Research Step 7.4: T-Test Basics (45-60 minutes)</h2>
+<p>Like the rest of the statistical tools/tests in this module, t-tests serve certain levels of data. <a href="https://stats.oarc.ucla.edu/other/mult-pkg/whatstat" target="_blank" rel="noopener">T-tests are an excellent choice</a> when we have a nominal independent variable with two categories, such as male/female,* and an interval-ratio dependent variable, such as income.</p>
+<p>T-tests assume that the data for each independent-variable group is normally distributed (e.g., unimodal shape when graphed) or that the sample is sufficiently large (&gt;30), that the variances in the two groups are approximately equal, and that the researcher has select the appropriate of the two t-tests: independent or dependent.</p>
+<p>*Imagine that our recent library survey allowed respondents to select female, male, or other, and that we had 564 respondents, and that only two respondents selected other. The other "cell size" would be so small that we would be wary of trying to make any mathematical inferences about a larger population from these two human beings. So, we might exclude the other-respondents and run an independent samples t-test (see below) on the data for the 562 female or male-identifying respondents. We would be sure to explain our choice-making in the methodology section and/or in a footnote or endnote.</p>
+<h3>Two Types of t-Tests</h3>
+<p>There are two main types of t-tests: the <strong>independent samples t-test</strong> and the <strong>paired samples t-test</strong>.</p>
+<ol>
+<li><strong>Independent Samples t-Test</strong>: when you have means (averages) for two truly different and independent groups, like men and women or sophomores and juniors, you use the independent samples t-test.</li>
+<li><strong>Paired Samples t-Test</strong>: when you have means (averages) for related groups---including from the same subjects---you use paired samples t-tests. For instance, you could use a paired samples t-test to compare test scores from the same group of students before and after a specific training program.</li>
+</ol>
+<p>In sum, we would use an independent samples t-test for comparing two independent groups, and a paired samples t-test for comparing two related groups or repeated measures.</p>
+<h3>Interpreting t-Test Results</h3>
+<p>Whenever you have two groups, you will almost always have a difference in mean (average). It is nearly impossible to have identical means for men and women or pre-testers and post-testers on nearly any variable. So, we expect that any two groups will have different means. That difference is not, in and of itself, statistically significant. We run a t-test to ask: is the difference in these means statistically significant?</p>
+<p>The output of a t-test, conducted in any statistical package, will include a t value, a p value, and a confidence interval such as these:</p>
+<ul>
+<li>t = 6.5788</li>
+<li>two-tailed <em>p</em> value is less than 0.0001</li>
+<li>95% confidence interval of this difference: 6009.62 to 11211.81</li>
+</ul>
+<p>The t value relates back to a <a href="https://online.stat.psu.edu/stat414/lesson/26/26.4" target="_blank" rel="noopener">table found in the back</a> of most statistics textbooks. A broad rule of thumb is that a t value of &gt;2 will signal a statistically significant result. The <em>p</em> value, or probability value, generally signals significance at .05 or lower (e.g., .01), at the level selected in advance by the researcher. In t-testing, I use the confidence interval as a logical gut check. For instance, if the confidence interval for the difference in means between pre- and post-tests ran from negative to positive, e.g., -2 to +2, I would be wary of the results because only positive test score gains are practically significant when we're working to improve test scores.</p>
+<h3>Let's Imagine a Law Librarianship t-Test Scenario</h3>
+<p>Imagine that you are a reference librarian at an AmLaw 100 firm (big law firm) based in Des Moines, Iowa. Several members of the women's committee have approached you about their concerns that female first- and second-year associates make less money than male first- and second-year associates. The challenge, they note, is that women's salaries are all over the place. For example, a couple of women have the highest salaries in the class. "But that's not most women, or even a typical woman," one member of the committee explains. "When we compare salaries over Thursday night drinks, we think that most women are making about $13,000 less than their male classmates."</p>
+<p>The committee members hand you a flash drive with an .xls file on it. You open the file and see that the dataset is sufficiently large, with 50 male salaries and 40 female salaries. You also graph male and female salaries and notice that there is a clear, single peak for each: around $96,000 for men and close to $88,000 for women. So, you suggest an independent samples t-test. Here is the data your statistical package produces:</p>
+<div class="table-wrap"><table><tr><th>Male and Female 1st and 2nd Year Associate Salaries, Independent Samples t-Test</th></tr><tr><td></td><td>n</td><td>mean</td><td>standard deviation</td></tr><tr><td>male</td><td>50</td><td>96388.24</td><td>2290.79</td></tr><tr><td>female</td><td>40</td><td>87777.53</td><td>8905.45</td></tr></table></div>
+<p>The software package also generates the following:</p>
+<ul>
+<li>t = 6.5788</li>
+<li>two-tailed <em>p</em> value is less than 0.0001</li>
+<li>95% confidence interval of this difference: 6009.62 to 11211.81</li>
+</ul>
+<h3>Quick Quiz: So, Are Women Paid Less?</h3>
+<p>You show these results to committee members. They ask the following questions: (see suggested answers below)</p>
+<ol>
+<li>Did we have enough data for a t-test?</li>
+<li>Was our data good enough for the t-test?</li>
+<li>What do the different means for men and women signify?</li>
+<li>Is the t value large?</li>
+<li>Is the <em>p</em> value good?</li>
+<li>Does this data back up our assumption that male first- and second-year associates are paid better than their female counterparts?</li>
+</ol>
+<h3>See Professor Dan Kernler Demonstrate the Independent Samples t-Test</h3>
+<p>Professor Dan Kernler of Elgin Community College has recorded a t-test video that you can re-use with attribution (i.e., Creative Commons BY-NC-SA 4.0 license) as you review or teach t-tests. Please watch it now!</p>
+<p><a href="https://www.youtube.com/watch?v=dn7kRL5bjXY&amp;t=627s" target="_blank" rel="noopener">Inference with Two Sample Means &amp; Paired Data</a>, Professor Dan Kernler of Elgin Community College (13:40 minutes)</p>
+<p>Read More about t-Tests in LIS Scholarship (including researcher missteps)</p>
+<p>For the next 15-20 minutes, dive in to the research data analysis and reporting advice of William H. Walters, Executive Director of the Manhattan College Library. If you're pressed for time (or interest), find the t-test sections of the article.</p>
+<p>Walters, W. H. (2021). Survey design, sampling, and significance testing: Key issues. <em>The Journal of Academic Librarianship</em>, <em>47</em>(3), 102344.</p>
+<h3><em>Quick quiz suggested answers</em></h3>
+<ol>
+<li>Yes, you probably had enough data to make your case. While we appreciate larger datasets, especially datasets with 100 or more responses for each group, an independent samples t-test works well when we have at least 30 responses per group. You have 50 male salaries and 40 female salaries; that is sufficient for this statistical test.</li>
+<li>Yes, I graphed your data and found that it was normally distributed, and again, there were more than 30 data points for each group. And finally, each group was independent or separate; no one reported being male <em>and </em>female in your data.</li>
+<li>On their own, the different means for men and women do <em>not </em>prove that there is a statistically significant difference in how women and men are paid. As you noted, and as our standard deviations show, there is a wider variance in women's salaries and men's salaries. And, on their own, different means might be close enough to not be statistically significantly different. In the t-test, we start with the means and standard deviations, but then we move on to the t statistic, p value, and confidence interval to determine if there is a statistically significant difference.</li>
+<li>Yes. In most cases, a t value above 2 will be considered large.</li>
+<li>Yes. Most social scientists set a <em>p </em>value of .05 for rejecting the null hypothesis. Some go further, to .01. Our p value is much smaller and better, 0.0001.</li>
+<li>Yes. In this case, your null would be that the two groups are the same: men's and women's salaries are in the same ballpark. A <em>p</em> value of 0.0001 paired with a t statistic over 6 and a confidence interval suggesting that the true range of difference is roughly $6,000 to 11,000 in extra salary for men means that there is a statistically significant difference that translates to a four- or five-figure gendered salary bias in the real world.</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-7-5-anova-and-ols-regression-basics-60-90-minu">
+<h2>Research Step 7.5: ANOVA and OLS Regression Basics (60-90 minutes)</h2>
+<h3>ANOVA Basics</h3>
+<p><strong>ANOVA</strong>, or <strong>Analysis of Variance</strong>, is a statistical method that can determine if there are significant differences between the means of three or more groups. These groups could be races, grade levels, or different treatments.</p>
+<p>The beauty of the ANOVA is it can handle a continuous, or interval-ratio, dependent variable such as income, SAT or literacy test scores, or blood result levels (i.e., incremental numerical levels that range from a certain low number to a certain high number).</p>
+<p>Let's scramble up all of these variables into a series of research projects! These could include:</p>
+<ol>
+<li>The effect of being in one of five different racial groups on certain Triglyceride levels (finding: Asians have higher levels of Triglyceride x).</li>
+<li>The effect of being in one of four grades (e.g., sophomore) on after-school job income (finding: Juniors make the most from their after-school jobs)</li>
+<li>The effect of being in one of six AP classes on SAT scores (finding: Calculus had the greatest impact on SAT scores)</li>
+<li>The effect of being in one of three library programs on literacy test scores (finding: <em>Phonics is Fun (</em>a fictional program) had the greatest impact on certain literacy test scores)</li>
+</ol>
+<p>An ANOVA measures the difference <em>between </em>distinct groups and <em>within </em>each group (e.g., variance of scores for Asians) and then yields a ratio of <strong>between-group variance</strong> to <strong>within-group variance</strong>. This ratio is called the F-statistic. A larger F-value suggests that the groups are more different from each other compared to the variability within the groups. For instance, a high F-static for race and Triglyceride levels would suggest that doctors should consider race as salient factor when ordering Triglyceride blood tests and counseling on Triglyceride levels.</p>
+<p>Like most broad statistical methods, there are several kinds of ANOVAs. A <strong>One-Way ANOVA </strong>tests the effect of a single independent variable on a dependent variable. For example, comparing test scores across different teaching methods. A <strong>Two-Way ANOVA </strong>examines the effect of two independent variables simultaneously and can assess their interaction effect on the dependent variable. For example, studying the impact of both teaching method and study time on test scores. A <strong>Repeated Measures ANOVA </strong>is used when the same subjects are measured multiple times under different conditions or over time. For example, measuring a subject’s performance on practice SAT tests at different points in time.</p>
+<p>I created a dataset in Excel in which White employees typically made the highest salary for each job followed by Asian, Hispanic, and Black employees. I created seven positions/salaries and then cut and pasted this data eleven times until I had 77 salaries for each group (i.e., the eighth salary for the Asian group would be a repeat of the first: 45. The ninth would be a repeat of the second: 87. And so forth).</p>
+<div class="table-wrap"><table><tr><th>Salaries by Race, partial table</th></tr><tr><td>Asian</td><td>Black</td><td>Hispanic</td><td>White</td></tr><tr><td>45</td><td>35</td><td>38</td><td>46</td></tr><tr><td>87</td><td>66</td><td>68</td><td>86</td></tr><tr><td>106</td><td>90</td><td>92</td><td>111</td></tr><tr><td>143</td><td>90</td><td>92</td><td>123</td></tr><tr><td>77</td><td>58</td><td>60</td><td>99</td></tr><tr><td>98</td><td>80</td><td>88</td><td>102</td></tr><tr><td>58</td><td>60</td><td>62</td><td>65</td></tr></table></div>
+<p>I then ran a one-way ANOVA on the data. Even if you had not read the text above, the ANOVA table would tell you a lot, including:</p>
+<ol>
+<li>There were four groups. We know this because the <strong>Between Groups</strong> degrees of freedom is 3 and Between Groups <strong>degrees of freedom</strong> is the number of groups minus one</li>
+<li>There were 77 salaries for each group. We know this because the <strong>Within Groups</strong> degrees of freedom is 304 and Within Groups degrees of freedom is the number of salaries times the number of groups (77*4=308) minus the number of groups (308-4=304)</li>
+<li>The mean square for Between Groups is ~9535 and for Within Groups is ~560</li>
+<li>Our F statistic is powerful because F is much higher than F crit. In ANOVA, we tend to reject the null if F exceeds F crit</li>
+<li>Our p value is very high and so our results are very significant. The table reports a p value of 3.05583E-10, which could also be written as 0.0000000003055830.... Most social scientists consider 0.05 a strong p value and 0.01 a very strong p value. Ours is much stronger.</li>
+<li>The practical significance of these results is that different races make different salaries</li>
+</ol>
+<div class="table-wrap"><table><tr><th>ANOVA Table for Income Disparities by Race</th></tr><tr><td>ANOVA</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Source of Variation</td><td>SS</td><td>df</td><td>MS</td><td>F</td><td>P-value</td><td>F crit</td></tr><tr><td>Between Groups</td><td>28607.46</td><td>3</td><td>9535.821</td><td>17.01515</td><td>3.05583E-10</td><td>2.634306</td></tr><tr><td>Within Groups</td><td>170371.1</td><td>304</td><td>560.4314</td><td></td><td></td><td></td></tr></table></div>
+<h3>Pop Quiz! What Do these ANOVA Table Values Mean?</h3>
+<ol>
+<li>If your Between Groups df was 5, how many groups would your dataset have?</li>
+<li>If your Between Groups df was 3 and your Within Groups df was 312, how many observations would you have for each group?</li>
+<li>If your F was .240189 and your F crit was 3.008787, would you reject the null?</li>
+<li>If your F was 4.34301 and your F crit was 3.008787, would you reject the null?</li>
+<li>Would your answer to #4 change if your p value was 0.065?</li>
+</ol>
+<p>This has been a quick introduction to ANOVAs, focusing on one-way ANOVA. We are bundling ANOVAs and regressions on this page because most statistical packages will produce an ANOVA table at the start of regression output. You should have familiarity with the ANOVA table if you plan to run regressions in Stata, SPSS, etc. With that in mind, let's move on to regressions.</p>
+<h3>Historical Roots of Regression Analysis</h3>
+<p>The work of Francis Galton is often taught as the cornerstone of regressions. In the 1800s, Galton was interested in the eugenics of inherited traits, like heights. He observed that offspring of outliers, like very tall people, tended to lose ground among their generation. The children's generation might be taller than the prior generation on the whole, but the children of exceptionally tall people wouldn't be as exceptional as their parents. Today, he might note that LeBron James is 6'9" while his son Bronny is 6'2." Bronny's height is 1-2 standard deviations beyond the mean height for U.S. men, but he's closer to his generation's mean than his father.</p>
+<p>Galton's work was theoretically, empirically, and ethically problematic, particularly with regard to the universal law often attributed to him: regression to the mean (Mauran, Gabriel, &amp; Martin, 2011). Galton ignored results, conflated population and individual score logic, and likely had insufficient training in any of the fields needed to substantiate his main contribution to mathematics and biology (Mauran, Gabriel, &amp; Martin, 2011). In recent times, scholars have debated whether regression to the mean is an empirically valid law or not (Fiedler &amp; Unkelbach, 2014). But, they embrace the broad concept of regression techniques: that variables can have meaningful relationships to each other that we can validate through specific statistical methods.</p>
+<h3>Picture This: No-Discount Dog Food</h3>
+<p>I often teach the basics of the most basic regression technique--ordinary least squares--through the example of no-discount dog food. A dog food company has decided that the best way to retain customers is through no-nonsense pricing (and a decent product). The company's founder and CEO believes that customers get frustrated by coupons, promotions, jumbo bag pricing, etc. So, for every 10 pounds of dog food, the company increases the price of the bag by $10. The relationship between pounds and price is positive and linear. The variable pounds perfectly explains the price of a bag of this dog food, as demonstrated in the graphic below.</p>
+<figure><img src="images/figure-2731.png" alt="Graph showing a blue dot at the intersection of 10 and 10, 20 and 20, 30 and 30, and 40 and 40, with a blue line connecting the dots." loading="lazy"></figure>
+<p>This graph started as two columns in a spreadsheet, with pounds on the left and price on the right.</p>
+<div class="table-wrap"><table><tr><th><em>Pounds and Price data table</em></th></tr><tr><td>Pounds</td><td>Price</td></tr><tr><td>10</td><td>10</td></tr><tr><td>20</td><td>20</td></tr><tr><td>30</td><td>30</td></tr><tr><td>40</td><td>40</td></tr></table></div>
+<p>Each blue dot on the chart above represents the intersection of two data points from the data table. At 10 and 10, pounds and price intersect. They intersect again at 20 and 20, and so forth. The chart's line connects these dots, showing a perfect linear relationship. In an OLS regression model, our statistical package would produce an R-squared, or R2 statistic for how much our model explains the difference in various bags of dog food from this company. A perfect R2 is 1, representing 100% or a perfect model. In this case, we would have an R2 of 1! In the real world, I've never seen that happen.</p>
+<h3>Beyond Dog Food: Basic OLS Regression Logic, Rules, and Requirements</h3>
+<p>In OLS regression modelling, a software package (or human that likes to do lots of math by hand!) plots the <strong>line of best fit</strong>. The line of best fit is the straight line that best represents the data. It minimizes the distance between the line and all the data points. You can picture a series of normal curves along the line of best fit. The best line would include most data points within a standard deviation of the line. The goal of the OLS regression is to minimize the difference between the value predicted by the model and the data. The difference between the predicted and actual amount is known as the <strong>residual</strong>. An OLS regression model minimizes the sum of the squared residuals. In fact, the sum of residuals is zero in OLS regression because of how the model is fitted to minimize the sum of squared residuals.</p>
+<p>Suppose a new CEO thinks that customers prefer bulk discounts. What if a 52 pound bag of dog food cost $45 and a 68 pound of dog food cost $56 and an 81 pound bag cost $75. If you're picturing a crooked line in a simple plotting of the old and new data, you're right!</p>
+<figure><img src="images/figure-2742.png" alt="Plotting of the seven data points that shows a crooked line" loading="lazy"></figure>
+<p>But regression lines are not crooked. A regression line would be straight and some data points would not touch the line. In fact, only one data point in our new dog food pricing scheme would bisect the line. The rest would fall near the line.</p>
+<figure><img src="images/figure-2744.png" alt="A graph of a graph" loading="lazy"></figure>
+<p>The new CEO's dog food pricing scheme is more complex than the old CEO's. Large bags are discounted and the perfect relationship between pounds and price has been undermined. Yet the size of the food bag still predicts most of the price. The R2 for the new model is .9824; pounds are still a great predictor of price.</p>
+<h3>Pop Quiz! Name that Correlation</h3>
+<p>In analyzing a series of variables, your math reveals the following R2: .45, .17, and -.85.</p>
+<ol>
+<li>Which of these could easily be characterized as weak?</li>
+<li>Which of these shows a negative correlation (i.e., as one variable increases the other decreases)?</li>
+<li>Do any of these show a strong positive correlation?</li>
+</ol>
+<p>Suggested answers to this quiz are at the bottom of this page.</p>
+<h3>Key Terminology</h3>
+<p>To understand and explain a regression, you should know x key terms.</p>
+<ol>
+<li><strong>Dependent Variable (Response Variable):</strong> This is the variable you are trying to predict or explain. In regressions, the dependent variable is expressed as <strong>Y</strong>. In OLS regressions, our goal is to predict Y from X (the independent variable).</li>
+<li><strong>Independent Variables (Predictors/Explanatory Variables):</strong> This is the variable(s) that seems to drive, influence, cause, etc. the dependent variable. In regressions, the independent variable is expressed as X.</li>
+<li><strong>Intercept </strong>- Where the regression line crosses the vertical axis.</li>
+<li><strong>Slope </strong>- Basically, the angle of the regression line. A positive slope indicates a positive relationship between the dependent and independent variable so that as one increases so does the other. A positively sloped line would go higher and higher. By contrast, a negative slope would show an inverse relationship or a line that goes lower and lower (e.g., as study time increases, incorrect test answers decrease).</li>
+<li><strong>Residual </strong>- As explained above, the residual is the difference between the observed/actual value and the predicted value. Residuals are important in OLS regressions because the regression model will seek to minimize the sum of squared residuals.</li>
+</ol>
+<h3>More than One Variable: Pounds and Meat</h3>
+<p>In an OLS regression, you can have more than one independent variable. With one independent variable, the model is called Simple Linear Regression. When there are two or more independent variables, it's referred to as Multiple Linear Regression. For instance, we might look at pounds and type of meat to predict the cost of dog food, with higher cost meat (e.g., beef) positively correlating with higher priced bags.</p>
+<h3>Let's Dig in to OLS Regressions in the Literature</h3>
+<p>Spend the next 30 minutes exploring recent use of OLS regressions in the literature. Explore two studies and answer the guided reading questions. Suggested answers appear at the bottom of this page.</p>
+<p>Reading 1: Kelly, S. L. (2019). Faculty perceptions of librarian value: The moderating relationship between librarian contact, course goals, and students' research skills. <em>The Journal of academic librarianship</em>, <em>45</em>(3), 228-233.</p>
+<p>Guided Reading Questions:</p>
+<ol>
+<li>Combined, how much of the difference in faculty perceptions of librarians' contributions to student learning did the variables perceived librarian contact and faculty goals predict? This parsimonious model explained approximately 36% of the overall variance in faculty perceptions (<em>R</em> = 0.598, <em>R2</em> = 0.358, <em>F</em> (7,7179) <em>=</em> 571.56, <em>p</em> &lt; .001), which is relatively substantial within the social sciences.</li>
+<li>Is this a good <em>R2?</em></li>
+<li>Would it be fair to say that faculty who want to teach information literacy in a specific course will better appreciate librarian contributions to literacy education than faculty who do not see themselves as information literacy educators?</li>
+<li>Should I library director focus more on faculty that buy in to information literacy as a learning outcome or on faculty who think that students come to college with strong information literacy skills?</li>
+</ol>
+<p>References: Fiedler, K., &amp; Unkelbach, C. (2014). Regressive judgment: Implications of a universal property of the empirical world. <em>Current Directions in Psychological Science</em>, <em>23</em>(5), 361-367.</p>
+<p>Maraun, M. D., Gabriel, S., &amp; Martin, J. (2011). The mythologization of regression towards the mean. <em>Theory &amp; Psychology</em>, <em>21</em>(6), 762-784.</p>
+<h3>Suggested Answers to <em>Pop Quiz!: What Do These ANOVA Table Values Mean?</em></h3>
+<ol>
+<li>6 (df = groups minus 1).</li>
+<li>79.</li>
+<li>No, because the F is below the F crit.</li>
+<li>Maybe, because the F is below the F crit. You would also want to know the p value.</li>
+<li>Probably. Most social scientists set a p value of .05 (or lower) for rejecting the null hypothesis. So, they must consider both the F and the p value.</li>
+</ol>
+<h3><em>Suggested Answers to Pop Quiz!: Name that Correlation</em></h3>
+<ol>
+<li>.17 is a very weak R2. These two variables, e.g., pounds and price, are not strongly related in this dataset.</li>
+<li>-.85.</li>
+<li>No, none of these show a strong positive correlation. Note that -.85 shows a strong negative relationship. And, you're probably wondering what a "good" R2 is. That really depends upon context. For instance, if we have no idea why a certain price is fluctuating and we discover something that accounts for 50% of the fluctuation, like the impact of summer storm systems on the shipping of this product from the island of its production, then we would be grateful to learn that information. Typically, we're looking for more predictive power than R2 of .5 though.</li>
+</ol>
+<h3><em>Suggested Answers to Kelly Guided Reading</em></h3>
+<ol>
+<li>36%</li>
+<li>The author says that this is good <em>R2.</em> I don't know that I agree that this is good across the social sciences or as a general rule. But it might be good in the context of literature on faculty support for librarians and libraries as information literacy supports.</li>
+<li>I think so. The author says: "...there is a positive relationship between faculty goals and perceived librarian contributions...." To me, this suggests that when faculty see a course as a literacy course they understand how librarians can contribute to that course, as opposed to, say a course that covers a niche topic from their dissertation, in which they might perceive that only they can contribute to student learning.</li>
+<li>I think that this study guides us to focus on the faculty who see college as a site of information literacy instruction and view information literacy as a learning outcome for one or more of their courses. The author states "...there is a positive relationship between faculty goals and perceived librarian contributions, and also that this relationship is contingent on the level of librarian contact. The moderating relationship is stronger (the slope increases) as the level of librarian contact increases." Of course, these results don't actually speak to the latter group of faculty (students come with literacy skills) and what might increase/improve their perceptions of librarian contributions. I am, perhaps, reading my own biases into these results. Still, I would target the faculty who already see a need for literacy training in college, and whose opinions improve as interactions with librarians increase, rather than trying to convert who are not interested or aware of the role of college educators (including librarians) in teaching information literacy.</li>
+</ol>
+</section>
+<section class="lesson-section" id="module-7-skills-lab-interpreting-inferential-statistical-res">
+<h2>Module 7 Skills Lab: Interpreting Inferential Statistical Results (15-30 minutes)</h2>
+<h4>Instructions</h4>
+<p>In 2002, University of Wisconsin-Madison information science professor Ethelene Whitmire,* published a data-rich study of undergraduate students' library usage and educational outcomes. Read the study, referenced below.</p>
+<p>Reference: Whitmire, E. (2002). Academic library performance measures and undergraduates' library use and educational outcomes. <em>Library &amp; information science research</em>, <em>24</em>(2), 107-128.</p>
+<p>*Now Professor and Department Chair Afro-American Studies at University of Wisconsin-Madison.</p>
+</section>
+      <nav class="lesson-pager" aria-label="Modules"><a href="module-6.html">&larr; Module 6</a><a href="module-8.html">Module 8 &rarr;</a></nav>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a href="../index.html" class="footer-logo">
+            <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo">
+            <span>Joint PDI</span>
+          </a>
+          <p>Joint Professional Development Institute to Cultivate Collaborative Library Scholars</p>
+          <p>Virginia Tech University Libraries</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer Explore">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#features04-w">Program</a></li>
+            <li><a href="../learning.html">Learning</a></li>
+            <li><a href="../project-showcase.html">Projects</a></li>
+            <li><a href="../news.html">News</a></li>
+            <li><a href="../index.html#header01-7">About</a></li>
+          </ul>
+        </nav>
+        <div class="footer-links">
+          <h2>Partner Libraries</h2>
+          <ul>
+            <li><a href="https://lib.vt.edu" target="_blank" rel="noopener noreferrer">Virginia Tech</a></li>
+            <li><a href="https://library.unt.edu" target="_blank" rel="noopener noreferrer">University of North Texas</a></li>
+            <li><a href="https://www.colorado.edu/libraries/" target="_blank" rel="noopener noreferrer">CU Boulder</a></li>
+            <li><a href="https://library.ucr.edu" target="_blank" rel="noopener noreferrer">UC Riverside</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-funding">
+        <a href="https://www.imls.gov/" class="imls-logo-link" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/images/imls-logo-white.png" alt="Institute of Museum and Library Services" width="200" height="74" loading="lazy">
+        </a>
+        <div>
+          <p>This project was made possible in part by the Institute of Museum and Library Services (<a class="grant-number" href="https://www.imls.gov/grants/awarded/re-254915-ols-23" target="_blank" rel="noopener noreferrer">RE-254915-OLS-23</a>).</p>
+          <p class="footer-disclaimer">The views, findings, conclusions or recommendations expressed on this website do not necessarily represent those of the Institute of Museum and Library Services.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Joint PDI &middot; Virginia Tech University Libraries</p>
+        <p><a href="https://github.com/jointpdi/jointpdi.github.io" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/smoothscroll/smooth-scroll.js"></script>
+  <script src="../assets/dropdown/js/navbar-dropdown.js"></script>
+  <script src="../assets/theme/js/script.js"></script>
+  <input name="animation" type="hidden">
+</body>
+</html>

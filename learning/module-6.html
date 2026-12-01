@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="Mobirise v5.9.13, mobirise.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="shortcut icon" href="../assets/images/jpdi-128x127.png" type="image/x-icon">
+  <meta name="description" content="Research Will Save Us, Module 6: Performing Descriptive Statistical Analysis. Open course materials from Joint PDI Level 1.">
+
+  <title>Module 6: Performing Descriptive Statistical Analysis | Joint PDI</title>
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="../assets/dropdown/css/style.css">
+  <link rel="stylesheet" href="../assets/theme/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V"><link rel="stylesheet" href="../assets/mobirise/css/mbr-additional.css?v=GBGP4V" type="text/css">
+  <style>
+    body { background: #fff; }
+    .learning-hero { padding: 8.5rem 0 1.5rem; text-align: center; }
+    .learning-hero h1 { font-size: 2.4rem; font-weight: 700; color: #333; margin: 0 auto 1rem; max-width: 52rem; line-height: 1.2; }
+    .learning-hero p { max-width: 46rem; margin: 0 auto 0.75rem; color: #666; font-size: 1.05rem; line-height: 1.6; }
+    .learning-hero .eyebrow { font-size: 0.95rem; font-weight: 600; color: #888; margin-bottom: 0.5rem; }
+    .learning-hero .eyebrow a { color: #1b5eab; }
+    .learning-block { padding: 2rem 0; border-top: 1px solid #e7ebf1; }
+    .learning-block .container, .lesson .container { max-width: 860px; }
+    .learning-block h2 { font-size: 1.75rem; font-weight: 700; color: #333; margin-bottom: 0.75rem; }
+    .learning-block p, .learning-block li { color: #444; line-height: 1.6; }
+    .credit { background: #f5f8fc; border-left: 4px solid #1b5eab; padding: 1rem 1.25rem; margin: 1.25rem 0 0; color: #444; }
+    .credit p { margin: 0 0 0.5rem; font-size: 0.97rem; }
+    .credit p:last-child { margin-bottom: 0; }
+    .module-list { margin: 0; padding-left: 1.5rem; }
+    .module-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0f2f6; line-height: 1.45; }
+    .module-list li::marker { color: #aaa; font-weight: 600; }
+    .module-list a { font-weight: 600; color: #222; }
+    .module-list a:hover { color: #1b5eab; }
+    .module-list .module-summary { display: block; color: #666; font-size: 0.93rem; margin-top: 0.2rem; }
+    .downloads { list-style: none; padding: 0; margin: 0; }
+    .downloads li { padding: 0.6rem 0; border-bottom: 1px solid #f0f2f6; }
+    .downloads .file-title { font-weight: 600; color: #222; display: block; }
+    .downloads .file-meta { color: #666; font-size: 0.93rem; }
+    .downloads a.file-link { margin-right: 0.9rem; font-size: 0.9rem; font-weight: 600; color: #1b5eab; }
+    .note { color: #777; font-size: 0.93rem; margin-top: 1rem; }
+    .lesson { padding: 0 0 3rem; }
+    .lesson-toc { background: #f5f8fc; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+    .lesson-toc h2 { font-size: 1rem; font-weight: 700; color: #555; margin: 0 0 0.4rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .lesson-toc ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 2rem; }
+    .lesson-toc li { font-size: 0.93rem; padding: 0.15rem 0; break-inside: avoid; }
+    .lesson-toc a { color: #1b5eab; }
+    .lesson-section { padding: 1.75rem 0 0.5rem; border-top: 1px solid #e7ebf1; margin-top: 1.25rem; scroll-margin-top: 6rem; }
+    .lesson-section h2 { font-size: 1.5rem; font-weight: 700; color: #333; margin-bottom: 0.9rem; }
+    .lesson-section h3 { font-size: 1.2rem; font-weight: 700; color: #1b5eab; margin: 1.4rem 0 0.5rem; }
+    .lesson-section h4 { font-size: 1.02rem; font-weight: 700; color: #333; margin: 1.1rem 0 0.35rem; }
+    .lesson-section p, .lesson-section li { color: #333; line-height: 1.65; font-size: 1rem; }
+    .lesson-section a { color: #1b5eab; word-break: break-word; }
+    .lesson-section figure { margin: 1.25rem 0; text-align: center; }
+    .lesson-section figure img { max-width: 100%; height: auto; border: 1px solid #e7ebf1; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
+    .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
+    .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
+    .lesson-pager a { color: #1b5eab; }
+    @media (max-width: 767px) { .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
+  </style>
+</head>
+<body>
+
+  <section data-bs-version="5.1" class="menu menu2 cid-tJS6tZXiPa" once="menu" id="menu02-learning">
+    <nav class="navbar navbar-dropdown navbar-fixed-top navbar-expand-lg">
+      <div class="container">
+        <div class="navbar-brand">
+          <span class="navbar-logo">
+            <a href="../index.html">
+              <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo" style="height: 3rem;">
+            </a>
+          </span>
+          <span class="navbar-caption-wrap"><a class="navbar-caption text-black text-primary display-4" href="../index.html#header05-1">Joint PDI</a></span>
+        </div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbarSupportedContent" data-bs-target="#navbarSupportedContent" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true">
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#features04-w" aria-expanded="false">Program</a></li>
+            <li class="nav-item"><a class="nav-link link text-primary display-4" style="font-weight: 700;" href="../learning.html" aria-current="page">Learning</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../project-showcase.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../news.html">News</a></li>
+            <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="../index.html#header01-7">About</a></li>
+            <!-- <li class="nav-item"><a class="nav-link link text-black text-primary display-4" href="https://forms.gle/Ew8s939y2Lqpd4m99" target="_blank">Contacts</a></li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+
+  <section class="learning-hero">
+    <div class="container">
+      <p class="eyebrow"><a href="../learning.html">Research Will Save Us</a> &middot; Module 6 of 10</p>
+      <h1>Performing Descriptive Statistical Analysis</h1>
+    </div>
+  </section>
+  <section class="lesson">
+    <div class="container">
+      <nav class="lesson-toc" aria-label="On this page"><h2>On this page</h2><ol>
+<li><a href="#overview-learning-objectives-key-concepts-10-15-minutes">Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</a></li>
+<li><a href="#suggested-readings-90-150-minutes">Suggested Readings (90-150 minutes)</a></li>
+<li><a href="#research-step-6-1-describe-score-frequency-10-15-minutes">Research Step 6.1: Describe Score Frequency (10-15 minutes)</a></li>
+<li><a href="#research-step-6-2-describe-central-tendency-20-25-minutes">Research Step 6.2: Describe Central Tendency (20-25 minutes)</a></li>
+<li><a href="#research-step-6-3-describe-variability-for-ordinal-and-inter">Research Step 6.3: Describe Variability for Ordinal and Interval-Ratio Data (15-30 minutes)</a></li>
+<li><a href="#research-step-6-4-additional-descriptive-techniques-for-inte">Research Step 6.4: Additional Descriptive Techniques for Interval-Ratio Data (40-60 minutes)</a></li>
+<li><a href="#research-step-6-5-visualize-and-analyze-your-data-using-desc">Research Step 6.5: Visualize and Analyze Your Data using Descriptive Techniques (5-10 minutes)</a></li>
+<li><a href="#module-6-skills-lab-descriptive-statistical-analysis-of-foun">Module 6 Skills Lab: Descriptive Statistical Analysis of Found Data (20-30 minutes)</a></li>
+      </ol></nav>
+<section class="lesson-section" id="overview-learning-objectives-key-concepts-10-15-minutes">
+<h2>Overview, Learning Objectives &amp; Key Concepts (10-15 minutes)</h2>
+<h3>Overview</h3>
+<p>In this and the next module, we will cover statistics. If you do not regularly perform descriptive or inferential statistical calculations, you should slow the pace of your work for a few weeks. That is, find the time to dig in to the materials, particularly the open access statistics books and our practice exercises. If you are a statistics whiz, you can use these two modules to develop training exercises and materials for your staff or patrons. You'll find that each of the topics covered in the modules is explained in a second, third, fourth, or fifth way in the statistics books and practice examples. The goal is to provide a variety of pathways into these concepts for our diverse patrons and learners.</p>
+<p>In this first of our two statistics modules, we will explore descriptive statistics such as counts, medians, and interquartile ranges. All good statistical work--even the most advanced modeling--starts with descriptive statistics because thoughtful researchers use them to explore what is in the dataset. Before a researcher can make inferences about people in the U.S., for instance, she needs to look at the characteristics of her sample to determine if it looks like a snapshot of our diverse country. Sometimes, descriptive statistics are the start and end of statistical analysis because the researcher isn't trying to leap from a dataset to a broader population, etc. Regardless of whether descriptive statistics are a beginning, through-put, or end of the statistical analysis, they can tell powerful stories about social science data.</p>
+<h3>Learning Objectives</h3>
+<p>This Module will help you make progress on the following course learning objectives:</p>
+<ol>
+<li>Create organizational systems and marshal human support for your research</li>
+<li>Understand and plan for reliable, valid, and high-quality research</li>
+<li>Understand and perform descriptive statistical analysis</li>
+<li>Meet other researchers and find connections in a research community</li>
+</ol>
+<h3>Meet a Librarian Who Thinks Annual Report Data is Fun!</h3>
+<p>Patrick Bodily is now the Director of the Independence Public Library (Oregon). But he previously served as State Data Coordinator for the Idaho Commission for Libraries. In that role and in this 2020 <a href="https://www.youtube.com/watch?v=ugXTgXlRKFQ" target="_blank" rel="noopener">video</a>, he explained why crunching the numbers for the library's annual report can actually be fun. He offered tips for effectively presenting that data to library stakeholders.</p>
+<h3>Key Concepts</h3>
+<ol>
+<li>ANOVA</li>
+<li>Bar Chart</li>
+<li>Bimodal Distribution</li>
+<li>Cumulative Percentages</li>
+<li>Descriptive Statistics</li>
+<li>Excel</li>
+<li>Frequency Counts</li>
+<li>Histogram</li>
+<li>Inferential Statistics</li>
+<li>Interquartile Range (IQR)</li>
+<li>Interval-Ratio Level Data</li>
+<li>Likert Scale</li>
+<li>Line Graph</li>
+<li>Mean</li>
+<li>Measures of Central Tendency</li>
+<li>Median</li>
+<li>Mode</li>
+<li>Nominal Level Data</li>
+<li>Normal Curve</li>
+<li>Observed Maximum Score</li>
+<li>Observed Minimum Score</li>
+<li>Ordinal Level Data</li>
+<li>Outliers/Outlier Data</li>
+<li>Percentages</li>
+<li>Pie Charts</li>
+<li>Quartiles</li>
+<li>Range</li>
+<li>Standard Deviation</li>
+<li>Tableau</li>
+<li>T-test</li>
+<li>Treemap</li>
+<li>Trimmed Data</li>
+<li>Unimodal Distribution</li>
+<li>X-axis</li>
+<li>Y-axis</li>
+</ol>
+</section>
+<section class="lesson-section" id="suggested-readings-90-150-minutes">
+<h2>Suggested Readings (90-150 minutes)</h2>
+<p>Instructions: Read and annotate several chapters of these suggested readings and more</p>
+<h4>Statistics Textbooks</h4>
+<ol>
+<li>Lane, D. (2022). <a href="https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_(Lane)" target="_blank" rel="noopener">Introductory statistics</a>. Annotation: Chapters 1, 2, 3, and 7 support and expand upon the material covered in this module.</li>
+<li>Illowsky, B., &amp; Dean, S. (2023). <a href="https://openstax.org/details/books/introductory-statistics-2e" target="_blank" rel="noopener">Introductory statistics</a>. (2nd ed.). Annotation: Chapters 1-2 support and expand upon the material covered in this module.</li>
+</ol>
+<h4>Statistics and Ethics</h4>
+<ol>
+<li>Jones, K. M. (2019). "Just because you can doesn't mean you should": practitioner perceptions of learning analytics ethics. <em>portal: Libraries and the Academy</em>, <em>19</em>(3), 407-428. Annotation: In an era where vast data is available on patrons, including student learners, we should pause to ask: is it ethical for me to use this data? This article unpacks numerous ethical issues and illustrates why librarian-researchers have to rely on their own good judgment, not community practice or IRBs (which might not say "no.").</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-6-1-describe-score-frequency-10-15-minutes">
+<h2>Research Step 6.1: Describe Score Frequency (10-15 minutes)</h2>
+<p>As we start analyzing our data, we are concerned with getting organized and seeing what we have in our spreadsheet. In these early stages, we are trying to figure out if our sampled data is robust enough to move forward or if we need to collect more data. Frequency statistics help us to take stock of what we have gathered.</p>
+<p>Consider a public library survey that uses the following common race categories* and instructs respondents to "select the one race that you most identify with":</p>
+<ol>
+<li>American Indian or Alaska Native</li>
+<li>Asian</li>
+<li>Black or African American</li>
+<li>Hispanic or Latino</li>
+<li>Native Hawaiian or Other Pacific Islander</li>
+<li>White</li>
+</ol>
+<p>Before performing any advanced calculations, we would want to know how many respondents we have in each category. Let's say we have 12 Black respondents out of 456 total respondents. Do we have enough Black respondents? We know that 12/456 is much less than the proportion of Black residents in the U.S. But what about the racial composition of this community? We could consult Census data to determine if 12/456, or 2.6%, is a reasonable representation of the Black community in this area. If it is not, we might try to collect more Black responses (i.e., via nonrandom sampling techniques).</p>
+<p>*Race and ethnicity can be coded in many ways. To get some examples, do an Internet search for: common codes for race. Then, look at various government sites and notice the diversity of racial coding schemas. To see how race was coded in the U.S. census since 1850, visit the IPUMS <a href="https://usa.ipums.org/usa/voliii/tEnumForm.shtml" target="_blank" rel="noopener">Questionnaires</a> page.</p>
+<h3>How Do We Report Frequencies?</h3>
+<p>Frequencies are often reported in research findings. They can be reported as <strong>frequency counts (</strong><strong><em>f</em></strong><strong>)</strong>, <strong>percentages</strong>, or <strong>cumulative percentages</strong>. The frequency count is simply how many times the score happened. In the race example above, 12 is the frequency count (<em>f</em>=12), or the number of times the score 3 appears in the race column (i.e., Asian = 2; Black or African American = 3).  The percentage is that count divided by the total number of responses for that column, times 100. In our example, the Excel formula is: =(12/456)*100.</p>
+<p>We can get more specific with cumulative percentages. We report these scores less with nominal data (e.g., race); they are more common for interval-ratio data, such as age or test score. Imagine that you are scoring a library literacy test completed by 200 students. You want a rough estimate of the students' achievement, including how many students have a C-score or higher on a grading scale using 10-point increments for A-D. We can report the cumulative percentages from highest cut-point (90, A) to lowest (50 or below, F).</p>
+<h4>Grading Scale</h4>
+<ul>
+<li>90 and above, A</li>
+<li>80-89, B</li>
+<li>70-79, C</li>
+<li>60-69, D</li>
+<li>59 and lower, F</li>
+</ul>
+<h4>Cumulative Frequency Table (organized A to F)</h4>
+<ul>
+<li>A, 37%*</li>
+<li>B, 22%</li>
+<li>C, 11%; C or above 70%</li>
+<li>D, 18%</li>
+<li>F, 12%</li>
+</ul>
+<p>*Note that because we tested 200 students, <em>f</em>=74 students in the A category</p>
+<h3>Pro tip! : Pay Attention to Your Denominators</h3>
+<p>Be sure to total each column and to consult the codebook. You might have different totals/denominators for each variable because respondents might stop participating or decline to provide that data. Sometimes, this can get complicated. For instance, we might structured our instruments to include a "prefer not to answer" option. In our six-code racial identity scheme, that "prefer not to answer" might be coded as 7. But the 7s are different than people who didn't answer at all (e.g., stopped taking the survey). So, we might need to count the empty cells in our spreadsheet and the 7s to calculate our denominator of participants who actually answered the question and who selected a race.</p>
+<h3>Pop Quiz!</h3>
+<p>Using the race categories above (e.g., 2 = Asian). Answer the questions below using the following 10 scores: 2, 2, 2, 1, 3, 2, 2, 2, 6, 2.</p>
+<ol>
+<li>How many respondents selected Asian?</li>
+<li>If these 10 scores are all of the responses, what percentage of our survey respondents selected Asian?</li>
+<li>Are we certain that this is the correct percentage of Asian respondents for our sample?</li>
+<li>Would this percentage of Asian respondents reflect this community accurately?</li>
+</ol>
+<p><em>Suggested quiz answers appear at the bottom of this page. </em></p>
+<h3>How Great Are Frequencies?!</h3>
+<p>As the test score example shows, frequency statistics can tell a powerful story. This story is that 70% of students tested at C or above and 30% of students did not. Using just these statistics, we could tell the story of an intervention that is working pretty well (e.g., if we expected 50% C or higher grades) or that needs re-tooling (e.g., if we expected 90% C or higher grades), or a subset of test-takers that needs more support (e.g., the below C test-takers). This might be all the data we need to make our case! Even if it is not, our frequency calculations have enabled us to do five things:</p>
+<ol>
+<li><strong>Organize </strong>our data into categories and subcategories (e.g., races, test scores, students within certain score intervals)</li>
+<li><strong>Simplify </strong>our data from raw numbers in a column (e.g., 3  1  5  3  1  1  6  6  6) to a few cells of summarized data (e.g., 12 in the Black residents cell)</li>
+<li><strong>Compare </strong>groups to each other (e.g., score by race, age)</li>
+<li><strong>See patterns</strong> such as a <strong>high</strong> proportion of students who did pretty well on a test (e.g., C and above)</li>
+<li><strong>Describe and depict </strong>the data through tables, frequency graphics, and more (e.g., bar chart for nominal data, histogram for interval-ratio data)</li>
+</ol>
+<p><em>Suggested quiz answers:</em></p>
+<ol>
+<li>7 of these respondents selected Asian</li>
+<li>If these are all of the responses, then 70% of our survey respondents selected Asian</li>
+<li>We do not know how many responses there are, so we do not know if 70% of our survey respondents selected Asian</li>
+<li>We do not know the racial composition of this community, so we do not know how well the current frequencies represent the community</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-6-2-describe-central-tendency-20-25-minutes">
+<h2>Research Step 6.2: Describe Central Tendency (20-25 minutes)</h2>
+<p>Once we have run frequency statistics, we can start to calculate clusters of scores, including the biggest bucket of scores (mode), the middle score (median), and the average score (mean). These <strong>measures of central tendency</strong> take us one step further into the forest of our data. Sometimes, they also answer our research questions or allow us to test our hypotheses.</p>
+<p>Measures of central tendency help us talk about <strong>typicality</strong>. How many hours does the typical college student spend in the campus library each semester? How many times does a typical parent of a 2-year-old visit the public library per month? We can answer such questions with modes, medians, and means.</p>
+<h3>Defining Mode, Median, and Mean</h3>
+<h3>Mode</h3>
+<p>Mode is the most frequent score for a variable (i.e., a column, on most spreadsheets). It is the biggest "bucket" of responses. <strong>For nominal or categorical data,* mode is the only measure of central tendency we can use </strong>because nominal scores do not indicate a ranking or true numerical value. However, we can also calculate the mode for ordinal and interval-ratio variables because this work will help us to see the distribution/shape of our data and to make an argument about the biggest group of patrons, or documents, etc.</p>
+<p>For instance, an elementary school librarian pulls data on fifth grade book check-outs for a week and produces a frequency chart. The variable, check-outs, is interval-ratio. The frequency chart demonstrates the spread of that data and the mode, with the longest bar showing that the largest group of students checked out a single book.</p>
+<figure><img src="images/figure-2099.png" alt="A graph of a number of different colored bars" loading="lazy"></figure>
+<p>The frequencies and mode, together, help us answer circulation and literacy education questions such as:</p>
+<ol>
+<li>Are fifth graders checking out too many books each (i.e., with too many defined as &gt;3)?</li>
+<li>Are fifth graders checking out too few books each (i.e., with too few defined as &gt;2)?</li>
+<li>Do we need to revise our circulation policies to prevent the fifth graders from checking out so many books?</li>
+<li>Do we need to run a campaign to encourage every fifth grader to check out a book every week?</li>
+</ol>
+<p>The mode offers a quick measure for typicality: think of fifth graders as single-book borrowers. Of course, our frequency chart is more complicated than that. We almost have a <strong>bimodal distribution</strong>, or double big-bucket chart, for one- and three-book check-outs (i.e., with a frequency of 134 for one-book checkouts and 98 for three-book check outs). Because check-outs is interval-ratio, we can calculate its median and mean as well; these additional calculations will tell us more about typical fifth grade check-outs.</p>
+<p>*As a refresher, nominal data are answers coded with placeholder numbers that have no true numerical value (e.g., 1=aqua, 2=blue-green). Nominal variables can include nearly anything divisible into categories such as: animal species, book spine colors, genders, marital statuses, religions, sandwich types, vehicle models, etc. Food for thought: are hex color codes nominal?</p>
+<h3>Median</h3>
+<p>Median is the middle score, or the score at the half-way point in the frequency distribution. Medians are middle-of-the-road scores that reflect many people's working definition of typical. In a five number dataset, arranged lowest to highest, it is easy to spot the median. For example, take the following five numbers: 2  3  5  1  2. Arrange them from lowest to highest: 1  2  2  3  5. The median, or number in the middle, is a two. In this case, two is the number of side dishes ordered. The typical person ordered two side dishes.</p>
+<p>Medians are argumentatively persuasive. <strong>For ordinal data,* the median is the highest measure of central tendency we can use </strong>because median scores reflect only relative rankings not true numbers. That is, we can calculate mode or median for ordinal numbers but not mean. Luckily, medians are not sensitive to the pull of extremely high outlier scores like means are.</p>
+<p>Medians don't care about outliers, while means will be pulled or skewed by extreme scores. In workshops, I demonstrate this using the example of the <em>Simpsons </em>cartoon. I present a dataset with and without the annual income of the town's billionaire resident, Mr. Burns. Consider these two Simpsons income datasets, both arranged lowest to highest:</p>
+<p>Dataset 1, no Mr. Burns income: 23,456  34,154  53,253  64,525  72,341  81,934</p>
+<p>Dataset 2, with Mr. Burns income: 23,456  34,154  53,253  64,525  72,341  81,934 34,567,456</p>
+<p>The median for Dataset 1 is the middle in a range of incomes from the low twenty thousands to the low eighty thousands. We have six incomes, an even number of scores. For even-score datasets, most researchers take the two middle scores, add them together, and divide by two (i.e., the average of the two middle scores). That is 53,253 + 64,525 divided by two. That score is $58,889. In Dataset 2, we now have seven scores, so we simply have to locate that score that cuts the dataset in two. That score is $64,525.</p>
+<p>Even with the additional score in Dataset 2, our medians are pretty close to each other. Now, let's calculate the mean. To do that, as you will remember from calculating your grades, we add up the scores and then divide by the number of scores (i.e., 6 scores for Dataset 1, 7 scores for Dataset 2). The (rounded) mean for Dataset 1 is 54,944. That is, a typical resident in Springfield makes around the mid-fifty thousands. The mean for Dataset 2 is $329,663. That is, a typical resident in Springfield makes above three hundred thousand dollars. All of the above figures are mathematically correct, but one defies common logic ($329,663). Because means are susceptible to skew, many government agencies researchers report <strong>medians </strong>rather than means when making arguments about typical people and situations.</p>
+<p>*As a refresher, ordinal data are ranked or ordered categorical data where the categories have a logical or real world that is not transferrable to exact numbers.</p>
+<p>Ordinal categories include:</p>
+<ul>
+<li>strongly agree, agree, neutral, disagree, strongly disagree</li>
+<li>never, rarely, sometimes, often, always (e.g., which might be coded as 1, 2, 3, 4, 5)</li>
+<li>very dissatisfied, dissatisfied, neutral, satisfied, very satisfied</li>
+<li>highly supportive, supportive, undecided, unsupportive, highly unsupportive</li>
+<li>no pain, mild pain, moderate pain, severe pain, very severe pain</li>
+</ul>
+<h3>Mean</h3>
+<p>Mean, or arithmetic average, is the most powerful measure of central tendency. It should only be used with interval-ratio data. As described above, the weakness of means is their susceptibility to skew. However, means are the basis for more advanced statistics including standard deviations, t-tests, and ANOVAs. And, means represent a mathematical fact, the average. The average income for the town of Springfield is over $300,000 when Mr. Burns' income is included. In fact, the comparison of the median and mean for Dataset 2 might support an argument for higher taxes on the ultrawealthy to bring the rest of us closer to the mathematical average. So, median and mean "talk to" each other in interesting ways.</p>
+<h3>How Do We Report Measures of Central Tendency?</h3>
+<p>Modes are usually reported using the word mode. Medians are often represented the same way, though some researchers use Med as the abbreviation for median and a few use a lowercase x with a tilde over it. Means are often represented using x-bar, a lower case x with a dash over it.</p>
+<h3>Pro tip! : Visualize Your Interval-Ratio Data</h3>
+<p>If you want a sneak peak at your mode, median, and mean, or a great way to report interesting data, visualize your data using a bar chart or histogram. Bar charts are used for categorical data whereas histograms are used for continuous data (i.e., usually interval-ratio). The charts will show you: unimodal or bimodal distributions, outliers that can skew means, and more!</p>
+<h3>Pop Quiz!</h3>
+<p>Grab a pencil (or spreadsheet) and answer these central tendency questions. Suggested answers are provided at the bottom of this page.</p>
+<ol>
+<li>What is the mode of this five number dataset? 3  5  5  4  5</li>
+<li>What is the median of the dataset?</li>
+<li>What is the mean of the dataset?</li>
+<li>If we added another response, a 1, to the dataset, what would that do to the mean?</li>
+<li>Would this dataset have a unimodal or bimodal distribution? 1  4  2  5  4  2  4  2  4  2  1</li>
+<li>Would this dataset have a unimodal or bimodal distribution? 1  4  5  4  4  4  2  4  2  4  2</li>
+<li>What is the median of this dataset? 1  4  5  4  4  4  2  4  2  4  2</li>
+<li>What is the mean of the dataset?</li>
+<li>Why/how is the mean different from the median?</li>
+</ol>
+<h3>How Great Are Measures of Central Tendency?!</h3>
+<p>Thus far, we've talked about how measures of central tendency can help us understand a single variable, or column. But they can do more than that! Measures of central tendency can enable:</p>
+<ul>
+<li>a person to compare his score to the typical score (mode, median, or mean)</li>
+<li>a person to analyze her gains over time (e.g., average time on task as efficiency increases)</li>
+<li>a group to compare their typical score--e.g., average income--to another group's typical score</li>
+<li>an institution to assess its ability to serve its typical patron or client</li>
+<li>a society to examine its allocation of resources to typical people as a whole, in groups, or across time</li>
+</ul>
+<p>As with frequency statistics, measures of central tendency can tell a powerful story. They can help us to organize, simplify, describe and depict, compare, and see patterns within our data. Then, they can also enable us to:</p>
+<ol>
+<li>talk about typicality, middle-of-the-road responses, benefits, services, etc.</li>
+<li>see concentrations, or big buckets, of usage, experiences, problems, etc.</li>
+<li>detect anomalies, difference, and diversity in our data</li>
+<li>recognize the pull of low and high outliers and assess atypical experiences</li>
+<li>facilitate advanced statistical work</li>
+</ol>
+<p>But just like a frequency statistic, any central tendency statistic can present an incomplete picture or even obscure the truth. For more on this, see Mark Liddell's short TED talk, "<a href="https://www.ted.com/talks/mark_liddell_how_statistics_can_be_misleading?subtitle=en" target="_blank" rel="noopener">How Statistics Can be Misleading</a>."</p>
+<p><em>Suggested quiz answers:</em></p>
+<ol>
+<li>5 is the mode</li>
+<li>5 is the median</li>
+<li>4.4 is the mean</li>
+<li>If we added a 1, the mean would be pulled/skewed downward (i.e., to 3.8)</li>
+<li>Bimodal distribution</li>
+<li>Unimodal distribution</li>
+<li>4 is the median</li>
+<li>3.27 is the mean</li>
+<li>The mean is lower than the median because low scores -- 1 2 2 2 -- are skewing the mean to the left side of the distribution. The median and mode are higher than this (both are 4) but there is only one still-higher score, a single five, to pull the average to the right of four. In real world terms, e.g., dollars students brought to a book fair, if all eleven children had $4, the book fair would make $44. But this fair will only make $36 because four children could only bring $1 or $2 and no children had $3. The lower mean notifies us that there are a significant number of significantly-poorer-than-median children in our dataset while there are not a large number of significantly-richer-than-median children in our dataset.</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-6-3-describe-variability-for-ordinal-and-inter">
+<h2>Research Step 6.3: Describe Variability for Ordinal and Interval-Ratio Data (15-30 minutes)</h2>
+<h3>Measures of Variability for Ordinal Data and Interval-Ratio Data</h3>
+<p>Measures of variability are our third descriptive statistics tool. With variability statistics, we can describe lowest and highest scores, certain ranges of scores, and standard deviation. These scores go beyond measures of central tendency to give us deeper insights into data distributions and spreads, outliers, clumps of responses, and more. <strong>We use these measures with ordinal and interval-ratio data</strong>.</p>
+<p>Consider this question: How much more should a CEO make than a company's lowest paid worker? In 2023, <a href="https://time.com/6318369/apple-iphone-factory-india" target="_blank" rel="noopener">Time</a> reported that workers at an Apple iPhone assembly hub in Sriperumbudur made approximately $6 per day, or just over $1,500 per year (i.e., assuming 260 work days). <a href="https://www.cnbc.com/2024/06/05/typical-ceo-makes-nearly-200-times-more-than-their-workers.html" target="_blank" rel="noopener">CNBC </a>reported that Apple's CEO made approximately $63 million that year. If these are the minimum and maximum scores for the company, than the range is $1,500 to $63,000,000, with the CEO making 42,000 times the lowest worker's annual salary.</p>
+<p>These distance between our <strong>observed minimum and maximum scores</strong> illustrates the persuasive power and limits of a common variability measure: <strong>range</strong>. The basic range calculation is the difference between the maximum and minimum values (e.g., $63,000,000 minus $1,500). We can also observe the minimum and maximum numbers on their own ($1,500, $63,000,000) and divide the maximum by the minimum to show the magnitude of difference between the top and bottom scores (42,000 times). We can also talk about the <strong>possible minimum and maximum scores</strong>, for instance by comparing Apple to another technology company that pays certain workers less and its CEO more.</p>
+<h3>The Logic of Ordinal Variability Statistics</h3>
+<p>Our pay example has featured interval-ratio data, where each number represents a true dollar that is 100 cents more than the previous dollar, etc. We can report some but not all of these variability statistics for ordinal data, using a typical <strong>Likert scale</strong>* format. Consider a database vendor that surveys its employees about their health benefits using the following item:</p>
+<p>My health insurance/plan generally meets my immediate family's needs.</p>
+<ul>
+<li>strongly agree (coded as 5)</li>
+<li>agree (4)</li>
+<li>neutral (3)</li>
+<li>disagree (2)</li>
+<li>strongly disagree (1)</li>
+</ul>
+<p>The results come in and the responses are:  3  3  2  5  5  4  3  3  4  5  2  3  2  5  4  4  4</p>
+<p>It might be worth reporting that the minimum score was 2 and the maximum score was 5. That is, no respondents find the health insurance/plan highly disagreeable. And, some employees strongly agree that the health plan meets their immediate family's needs. These statistics, on their own, only nudge a benefits conversation forward. Still, they show at least some baseline of agreement that the health plan is serving employees' needs. Now, it would not make sense to report magnitude as we did with the Apple salaries; that would be 5 divided by 2, or 2.5 and it would be a meaningless statistic (note: 2.5 is <em>not </em>the average of these numbers. The average is 3.58. The median is 4. Truly, 2.5 is nonsense). Further, we have to acknowledge that there is no true mathematical distance between each category, such as the distance between neutral and agree. We just know that the numbers start at 2 and go to 5, and so this vendor probably doesn't provide the worst health benefits. Again, that could be useful information.</p>
+<p>We can also perform one more set of variability calculations, we can calculate <strong>quartiles </strong>and <strong> interquartile range (IQR).</strong> Interquartile range divides the data into four buckets using ordering and a <em>median</em>, not a mean. So, we can use IQR with ordinal data because ordinal data is robust enough for (modes and) medians.</p>
+<p>*A Likert scale asks respondents to indicate their level of agreement or disagreement with a series of statements. Likert scales can provide respondents with narrative choices (e.g., strongly disagree) or numerical choices (e.g., on a scale of 1-7 with 7 being exceptional). Researchers debate whether Likert scales are more effective when they offer an odd or even number of choices.</p>
+<h3>Let's practice!</h3>
+<p>Grab your pen and paper and follows these steps to calculate the IQR of our health plan data.</p>
+<ol>
+<li>Write the data in ascending order (least to most) (here's that data again: 3  3  2  5  5  4  3  3  4  5  2  3  2  5  4  4  4)</li>
+<li>Find the median</li>
+<li>Note that there are 8 numbers on either side of the median</li>
+<li>Find the median of the lower-than-median numbers by adding the 4th and 5th numbers and dividing by 2</li>
+<li>Find the median of the higher-than-median numbers by adding the 13th and 14th numbers and dividing by 2</li>
+<li>Now, we can find the interquartile range by subtracting Q1 from Q3. That is, take your answer to step 5 and subtract your answer from step 4.</li>
+<li>Report it! List the following statistics in order: Q1, median, Q3, and IQR. Then, add a sentence about the <strong>practical significance</strong> (i.e., real-world meaning) of these results. Check the suggested answers at the bottom of this page.</li>
+</ol>
+<h3>Ordinal Items Dressed as Interval-Ratio Items</h3>
+<p>Quartile calculations add another gloss to variability analysis for ordinal or interval-ratio data. But the golden hammer--standard deviation---is reserved for interval-ratio data. The standard deviation is a more sensitive and advanced descriptive statistic that enables us to analyze the distance from our outliers to our arithmetic average. We will delve into the standard deviation in our next research step. But before we move on, we must acknowledge that some researchers dress their ordinal items as interval-ratio items. That is, they transform a "strongly agree"-type, narrative-response-option question into a numerical-response question. If you've taken a customer satisfaction survey lately, you have probably encountered this format:</p>
+<p><em>The chatbot administering your survey asks you about a recent service you received and poses a question such as: "Thinking about [whatever service you received], how would you rate that service from 1-7, with 7 be excellent." You then press a number on your cell phone keypad. </em></p>
+<p>The rating you have just provided is ordinal in nature because there is no real-world, constant distinction between the numbers as there is in interval-ratio data. The difference between 6 and 7 is not a dollar or a year of life. It is your subjective evaluation of great versus excellent service. Still, because the item has been transformed into a number, some researchers will treat the data as interval-ratio and will calculate means, standard deviations, and more.</p>
+<p>Want an example? Skim <a href="https://crl.acrl.org/index.php/crl/article/view/26410/34345" target="_blank" rel="noopener">Scoulas and De Groote's article</a> to see ordinal data treated as interval-ratio data. Search for the term "print books" and read from the bottom up, reviewing how "print books" is posed as a numerical ordinal item in the survey and then treated as an interval-ratio item in the Results.</p>
+<p>Reference: Scoulas, J. M., &amp; De Groote, S. L. (2024). Use and importance of library resources to support faculty research productivity. <em>College &amp; Research Libraries, 85</em>(5), 669-684.</p>
+<p><em>Suggested answers for Let's Practice: </em>Q1=3, median=4, Q3=4.5, IQR=1.5, practical significance: Most of the responses fall in a neutral to agree range, suggesting that our health plan is neither terrible nor excellent at serving employees' needs.</p>
+</section>
+<section class="lesson-section" id="research-step-6-4-additional-descriptive-techniques-for-inte">
+<h2>Research Step 6.4: Additional Descriptive Techniques for Interval-Ratio Data (40-60 minutes)</h2>
+<p>When we have interval-ratio data, we can perform advanced descriptive statistics such as standard deviations and z score calculations. Standard deviation is arguably the most persuasive descriptive statistics tool.</p>
+<h3>SD: A Measure of Variability for Interval-Ratio Data</h3>
+<p>One of the most powerful measures of variability, the <strong>standard deviation (SD)*</strong>, requires interval-ratio data. Using standard deviations, we can say how much a single or many scores deviate from an arithmetic mean. Consider a common question: is this child normal? If you are a parent, step-parent, guardian, auntie, uncle, grandparent, family friend, teacher... you might have wondered:</p>
+<ul>
+<li>is this child average height?</li>
+<li>is this child average weight?</li>
+<li>is this child average weight for the height?</li>
+<li>can this child jump an average height?</li>
+<li>can this child run at an average speed?</li>
+<li>does this child sleep an average amount?</li>
+<li>does this child sing an average amount?</li>
+</ul>
+<p>Trust me as a mom of twins, such questions are endless. To answer normalcy questions, we need data on all children, or at least a sample of children representing our child's population. For my twins, that means a sample of children of a certain age in the U.S. Or, since we've moved, maybe just Texas children of a certain age.</p>
+<p>Before exploring the answers to some of the questions considering our children's normality, it is important to consider the normal distribution or normal curve.</p>
+<p>Much of statistics revolves around the normal, or bell shaped curve. In a perfect normal curve, the mode, median, and mean would all line up at the highest point in the perfect center of a bell with two mirror-image sides (i.e., picture identical twins, sitting back to back).</p>
+<p>The theoretical bell is then divided into tranches, again mirror-image on both sides of the bell. Most of the data, 68% will fall within one tranche of the mode-median-mean line, with 34% on one side of the line and 34% on the other. All of this data is within one standard deviation of our perfect mode-median-mean.</p>
+<p>The largest portion of the bell, the area within one standard deviation of the mean, comports with what many people intend when they say normal or typical. The area within one standard deviation the mean captures most of the population, who fall relatively close to the mean. For instance, if around two-thirds of first graders will have turned six years old by the first day of school in Texas (in early August), a normal or typical first grader will be 6 when that first school bell rings, and will fall within the big tranche in the middle of a bell curve of first-grader ages. In two years, when these first graders complete their first set of reportable standardized tests, they will again shake out around a mean for their classroom and school. We will have high and low performing kids at each school and high and low performing schools in the district... if you believe that standardized tests are a good way to determine such things.</p>
+<p>Let's go further toward the edges of the bell, further away from the mean. Within two standard deviations of the mean, all data should be represented. In our example, 95% of all children should fall within two standard deviations of our perfect mode-median-mean. By three standard deviations, we're at 99.7% of the data. There are many illustrations of this curve online, including <a href="https://dietassessmentprimer.cancer.gov/learn/distribution.html" target="_blank" rel="noopener">one </a>presented by the National Cancer Institution of the National Institutes of Health.</p>
+<p>Now, of course, no data is this perfect! In real life, I have never seen a dataset with an identical mode, median, and mean. Still, researchers will perform SD calculations whenever the data meets three criteria:</p>
+<ol>
+<li>interval-ratio</li>
+<li>unimodal</li>
+<li>mode and median are close to the mean, or outliers are removed or "trimmed" to bring the mode and median closer to the mean</li>
+</ol>
+<p>Consider a town of middle class earners and a single billionaire who earns over $34 million per year,* I would eliminate the extreme-high outlier income, note that trimming in a footnote, and then calculate the standard deviation. Without that intervention, the rules and logic for standard deviations would be violated.</p>
+<p>*E.g., incomes: 23,456; 34,154; 53,253; 64,525; 72,341; 81,934; 34,567,456</p>
+<p>*SD is the abbreviation for the standard deviation of <em>sample </em>data, not population data. SD refers to a descriptive statistic not the result of an inferential statistical calculation (i.e., advanced mathematics that use sample data to infer or model what might be true for a population).</p>
+<h3>Let's Practice!</h3>
+<p>Calculating a standard deviation by hand can help crystalize the work that standard deviation commands and calculators do.  Our data appears below, in tabular format.</p>
+<div class="table-wrap"><table><tr><th>Table of data for standard deviation practice</th></tr><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>3</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>6</td></tr><tr><td>6</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>7</td></tr><tr><td>7</td></tr><tr><td>8</td></tr><tr><td>8</td></tr><tr><td>9</td></tr></table></div>
+<p>To find the standard deviation:</p>
+<ol>
+<li>MEAN: Find the arithmetic mean, or average, by summing the numbers and dividing by how many numbers, or scores we have (hint: we have 27 numbers)</li>
+<li>DEVIATIONS: Substract the mean from each data point, these are the deviations. In Excel, you can add a formula to column B to do this. For instance, the formula for cell B1 would be =(A1-whatever your answer was for #1); e.g., =A1-452. Do this for the entire column so that your last formula, appearing in B27, is =A27-whatever your answer was for #1</li>
+<li>SQUARES: Square each deviation to make it positive. In Excel, you can add a formula to column C to do this. For instance, the formula for cell C1 will be =B1*B1 because the asterisk is the symbol for multiply in Excel</li>
+<li>SUMSQUARES: Add the squares together. In Excel, you can sum at the bottom of column C using =sum(C1:C27)</li>
+<li>VARIANCE: Divide by the number of observations or scores (hint: 27). This is the variance.</li>
+<li>SQUAREROOTOFVARIANCE/STANDARD DEVIATION: Manage the squaring you did, to get rid of negative signs, in step 3 by taking the square root of your answer in #5. This involves steps that we'll skip here. Instead, use the square root command on a calculator or the square root function in Excel. In Excel, use =SQRT(the cell where #5 is located).</li>
+</ol>
+<p>Answers to these steps are provided at the bottom of this page.</p>
+<p>Now that we've done these hand calculations, you've seen (or reviewed) the logic of the standard deviation. Admittedly, you might never perform these calculations again. However, you will have to perform a simpler calculation to determine the practical significance of a score given a mean and standard deviation. That is, you might find means and standard deviations in journal articles or other data reporting. But that reporting will not tell you where the score that matters to you--like a child's height or reading score, or a library's number of reference librarians--falls on the normal curve. You have to do that work yourself, and the calculations are much easier.</p>
+<p>Again, let's practice! Find a <a href="https://discovery.cs.illinois.edu/learn/Simulation-and-Distributions/Normal-Distribution" target="_blank" rel="noopener">blank normal curve</a> for practice or draw one! To draw a normal curve, create a symmetrical bell connected to a line below it (i.e., x axis). At the mode-median-mean line, write a 0. Then make six ticks, three on either side of the 0 line, and label them from left to right: -3, -2, -1, [0], 1, 2, 3. Then, answer the following questions. Check your answers at the bottom of this page.</p>
+<ol>
+<li>The mean for a standardized reading comprehension test was 95, and the standard deviation was 12. Your niece scored a 108. Where is that on the curve? Hint: use the numbers at the bottom as your guide. So, the first tick to the <em>left</em> of the 0 line is 95-1(12). The second tick to the left is 95-2(12) or 95-24=71.</li>
+<li>Your niece scored a 108. Where is that on the curve?</li>
+<li>Your niece's best friend scored a 132 on the test. Where is that on the curve?</li>
+<li>The school district's under-funded gifted and talented readers program only accepts students who score in the top .25% on this section of this test. Will your niece make it into the program? Will her best friend?</li>
+</ol>
+<p>Keep your work handy. You'll need it for Z scores!</p>
+<h3>Z Scores: Placing Individual Scores along the Normal Curve</h3>
+<p>It's two years later and you've realized that you're a "tiger" parent, auntie, uncle, loved one.... You want your niece in that gifted readers program. You're willing to pay for a tutoring program that guarantees to move kids further up the normal curve of reading comprehension scores. But you need to assess where your niece is starting from to know if the program can get her where she needs to be. Your niece has recently pre-tested and shown big gains, she's now pre-test scoring at a 125. But where is that on the curve? The school district has more funding now too. It can take the top 2% of students in the district. But what score is that? You can answers these questions by calculating z scores.</p>
+<p>A Z score represents how many standard deviations above or below the mean a particular score is. Z scores yield can include decimal points, so they can show us that a score is 1.2 standard deviations above the mean. To calculate a Z score, you subtract the mean from the score and divide that answer by the standard deviation.</p>
+<p>Two years ago, we had this data for your niece's score:</p>
+<ol>
+<li>Her score was 108.</li>
+<li>The mean score was 95.</li>
+<li>The standard deviation was 12.</li>
+<li>So your niece's Z score was at 1.083333, using the calculation 108-95/12. Her old score was just beyond one standard deviation above the mean.</li>
+</ol>
+<p>Your niece's current pre-test Z score is much higher. It is 2.5, using the calculation 125-95/12. Her new score is a healthy amount above the second standard deviation. Is that enough to get her into the reading program?</p>
+<p>Let's review what we know about normal curves. Approximately 68% of the data is within one standard deviation of the mean, or roughly 34% on either side. Approximately 95% of the data is within two standard deviations of the mean, or roughly 47-48% on either side. Approximately 99.7% of the data is within three standard deviations of the mean. We know that we don't need to get to 99.7% under the new program rules. We need to get to the 98%. So, how much further is that? We can use a Z score table, like you can find in the statistics books you're reading for this module or online. In that table, we'll see that 2.33 is at a certain percentage... Let's hold that thought for a moment. We could then double check by calculating the score needed to reach 98%. For that calculation, we also need the Z score table. Without further ado, here are the numbers from the top of that table:</p>
+<ul>
+<li>95th percentile, Z score is 1.645</li>
+<li>96th percentile, Z score is 1.751</li>
+<li>97th percentile, Z score is 1.881</li>
+<li>98th percentile, Z score is 2.054</li>
+<li>99th percentile, Z score is 2.326</li>
+</ul>
+<p>Using this information, complete the last three practice questions.</p>
+<ol>
+<li>If your niece can match per pre-test score on the actual test, will it be high enough to get her into the gifted and talented readers program, if the cut-off is at the 98th percentile? Remember that your niece's new score is 125, which puts her at a Z score of 2.5.</li>
+<li>If she should drop a few points, what is the minimum score she needs to get into the program? To answer this, multiple the Z score for that percentile, the 98th percentile, by the standard deviation and then add that to the mean. In Excel, the first calculation is =[Zscore]*12. Add that to the mean (hint: 95).</li>
+<li>So, should you pay for the tutoring program for your niece?</li>
+</ol>
+<h3><em>Answers to Let's Practice: Standard Deviation</em></h3>
+<ol>
+<li>The mean is 5</li>
+<li>The deviations are:</li>
+</ol>
+<div class="table-wrap"><table><tr><th>Deviations</th></tr><tr><td>-4</td></tr><tr><td>-3</td></tr><tr><td>-3</td></tr><tr><td>-2</td></tr><tr><td>-2</td></tr><tr><td>-2</td></tr><tr><td>-1</td></tr><tr><td>-1</td></tr><tr><td>-1</td></tr><tr><td>-1</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>2</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>3</td></tr><tr><td>4</td></tr></table></div>
+<ol>
+<li>The squares are:</li>
+</ol>
+<div class="table-wrap"><table><tr><th>Squares</th></tr><tr><td>16</td></tr><tr><td>9</td></tr><tr><td>9</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>0</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>1</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>4</td></tr><tr><td>9</td></tr><tr><td>9</td></tr><tr><td>16</td></tr></table></div>
+<ol>
+<li>The sum of the squares is: 100</li>
+<li>The variance is: 3.7037037</li>
+<li>The square root of the variance, or standard deviation is: 1.9245009. Most people would report this as 1.92</li>
+</ol>
+<h3><em>Answers to Let's Practice: Normal Curve exercises</em></h3>
+<ol>
+<li>The scores at the bottom of the curve, from left to right, are: 59, 71, 83, 95, 107, 119, 131</li>
+<li>Your niece's score of 108 is above the first standard deviation above the mean. Your niece performed better than 68.26% of all students.</li>
+<li>Your niece's best friend's score is above three standard deviations beyond the mean. She scored better than 99.72% of test takers.</li>
+<li>Your niece will not make it into the gifted readers program but her best friend will!</li>
+</ol>
+<h3><em>Answers to Let's Practice: Last Two Questions about Z Scores</em></h3>
+<ol>
+<li>Yes! She is above the 99th percentile with a score of 125 because, among other things, a Z score for the 99th percentile is 2.326.</li>
+<li>The math works out to 119.648, so your niece can drop five points and still make the new 98th percentile cut-off.</li>
+<li>Forget the tutoring program because she's already met the benchmark. Time to start saving for college because she's doing great and that's less than 10 years away.</li>
+</ol>
+</section>
+<section class="lesson-section" id="research-step-6-5-visualize-and-analyze-your-data-using-desc">
+<h2>Research Step 6.5: Visualize and Analyze Your Data using Descriptive Techniques (5-10 minutes)</h2>
+<p>Researchers visualize in order to eyeball, analyze, and explain their data. As researchers we regularly produce charts, graphs, and graphics to both understand and report our data. Modern spreadsheet and statistical software can produce visualizations.</p>
+<p>Some software, such as <a href="https://www.tableau.com/" target="_blank" rel="noopener">Tableau</a>, are primarily for visualizing data. I find it cumbersome to eyeball and manipulate my data in visualization platforms such Tableau. So, I'll sort, scroll, and count in Excel, and then import my data from Excel into the visualization software when it's time to make data art. You should experiment with the combinations of software that help you do your best work. Once you find those packages and platforms, never forget that you are still the brains of the operation.</p>
+<h3>Be the Brain; Choose the Right Charts for Your Data</h3>
+<p>Excel and other software packages will allow you to create almost any kind of visualization for any kind of data. But some of those graphics will be nonsensical. So, we researchers have to drive the visualizations. For instance, we can create:</p>
+<ol>
+<li>Pie charts to show parts of a <strong>single </strong>pie - While most of us love pies 125% (banana cream!), pie charts can only add up to 100%. And, they only tell a sensible story about data points that are part of a single pie. A monthly or annual budget is excellent fodder for a pie chart because it is one budget and all of the line items or buckets will add up to 100%. If a library's annual collections budget is $500,000 and one vendor snags $50,000 of that, we know that that pie piece is 10% of the pie and that 90% of the pie is left. Most survey items are not well-represented in pies; nominal and ordinal-level data rarely fit the assumptions of a pie chart.</li>
+<li>Bar charts are great for <strong>nominal </strong>data - Each bar of a typical bar chart/graph shows the number of responses for a discrete category like material type (e.g., textbooks, study aids, legal loose-leaf (binder)). Bar charts--with blank space between each bar--are excellent for nominal data and good for ordinal data too. The x-axis labels can be narratives, strings, or labels (e.g., first-year, second-year). By contrast, histograms--with touching bars--are excellent choices for continuous, interval-ratio data; the x-axis for those charts is usually labelled as ranges or bins (e.g., [age bin 1:] 18-21, [age bin 2:] 22-25.</li>
+<li>Line graphs are great for showing <strong>time trends</strong> - While line graphs can be used for other types of data, their most powerful deployment is to tell a story of change over time. When creating this type of chart, the x-axis should show months, years, or other relevant time increments.</li>
+</ol>
+<p>There are myriad charts beyond these, as the <a href="https://www.tableau.com/data-insights/reference-library/visual-analytics/charts" target="_blank" rel="noopener">Tableau site</a> and many others demonstrate. Some charts tell the end of our descriptive statistics story and others can assist with inferential statistics. For instance, a scatterplot is often produced at the start of inferential statistical calculations of relationship strength, such as before we dig into regression data. For any report-out chart, we should think about what audiences will assume when they see it (e.g., pie = 100%) and then work to select charts that are intuitive and accurate representations of our data.</p>
+<h3>Descriptive Statistics are Powerful</h3>
+<p>As we conclude our module on descriptive statistics, I want to emphasize that they are powerful tools that often stand on their own. If we want to tell the story of single city's events--crime, hospitalization, school attendance--over a short period of time, for instance, we would perform descriptive statistics and be done with our analysis.</p>
+<p>If you'd like, dig in to the Los Angeles dataset yourself, click one page further to access the dataset.</p>
+</section>
+<section class="lesson-section" id="module-6-skills-lab-descriptive-statistical-analysis-of-foun">
+<h2>Module 6 Skills Lab: Descriptive Statistical Analysis of Found Data (20-30 minutes)</h2>
+<h4>Instructions</h4>
+<p>Download the 2022 IMLS Public Libraries Survey administrative entity data and codebook. (Pelczar, Alhassani, &amp; Mabile, 2024). These files can also be accessed in the FY 2022 tab of the designated <a href="https://www.imls.gov/research-evaluation/data-collection/public-libraries-survey" target="_blank" rel="noopener">IMLS page</a>. Then, use a spreadsheet or statistical analysis software/package to explore the data.</p>
+<p>Citation: Pelczar, M., Li, J., Alhassani, S., &amp; Mabile, S. (2024). Data File Documentation: Public Libraries in the United States Fiscal Year 2022. Institute of Museum and Library Services: Washington, D.C. Note: Unless specifically noted, all information contained in the codebook is in the public domain and may be used and reprinted without special permission. However, citation is required.</p>
+</section>
+      <nav class="lesson-pager" aria-label="Modules"><a href="module-5.html">&larr; Module 5</a><a href="module-7.html">Module 7 &rarr;</a></nav>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <a href="../index.html" class="footer-logo">
+            <img src="../assets/images/jpdi-96x95.png" alt="Joint PDI logo">
+            <span>Joint PDI</span>
+          </a>
+          <p>Joint Professional Development Institute to Cultivate Collaborative Library Scholars</p>
+          <p>Virginia Tech University Libraries</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer Explore">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#features04-w">Program</a></li>
+            <li><a href="../learning.html">Learning</a></li>
+            <li><a href="../project-showcase.html">Projects</a></li>
+            <li><a href="../news.html">News</a></li>
+            <li><a href="../index.html#header01-7">About</a></li>
+          </ul>
+        </nav>
+        <div class="footer-links">
+          <h2>Partner Libraries</h2>
+          <ul>
+            <li><a href="https://lib.vt.edu" target="_blank" rel="noopener noreferrer">Virginia Tech</a></li>
+            <li><a href="https://library.unt.edu" target="_blank" rel="noopener noreferrer">University of North Texas</a></li>
+            <li><a href="https://www.colorado.edu/libraries/" target="_blank" rel="noopener noreferrer">CU Boulder</a></li>
+            <li><a href="https://library.ucr.edu" target="_blank" rel="noopener noreferrer">UC Riverside</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-funding">
+        <a href="https://www.imls.gov/" class="imls-logo-link" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/images/imls-logo-white.png" alt="Institute of Museum and Library Services" width="200" height="74" loading="lazy">
+        </a>
+        <div>
+          <p>This project was made possible in part by the Institute of Museum and Library Services (<a class="grant-number" href="https://www.imls.gov/grants/awarded/re-254915-ols-23" target="_blank" rel="noopener noreferrer">RE-254915-OLS-23</a>).</p>
+          <p class="footer-disclaimer">The views, findings, conclusions or recommendations expressed on this website do not necessarily represent those of the Institute of Museum and Library Services.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Joint PDI &middot; Virginia Tech University Libraries</p>
+        <p><a href="https://github.com/jointpdi/jointpdi.github.io" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/smoothscroll/smooth-scroll.js"></script>
+  <script src="../assets/dropdown/js/navbar-dropdown.js"></script>
+  <script src="../assets/theme/js/script.js"></script>
+  <input name="animation" type="hidden">
+</body>
+</html>
