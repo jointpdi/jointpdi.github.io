@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10
+
+- News: added the Joint PDI lightning talk at the CNI Fall 2026 Membership Meeting.
+
 ## 2026-11-30
 
 - Learning: modules shown as numbered cards that are clearly clickable; download links are now buttons.
