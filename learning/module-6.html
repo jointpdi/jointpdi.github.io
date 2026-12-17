@@ -66,6 +66,12 @@
     .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
     .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
     .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .video { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; margin: 0.5rem 0; }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .video-block { margin: 1.5rem 0 0; }
+    .video-block figcaption { color: #666; font-size: 0.93rem; margin-top: 0.4rem; text-align: center; }
+    .module-list .module-videos { display: inline-block; margin-top: 0.35rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: #eaf1fa; color: #1b5eab; font-size: 0.8rem; font-weight: 600; }
+    .module-videos::before { content: "\25B6"; font-size: 0.65rem; margin-right: 0.35rem; vertical-align: 0.1em; }
     .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
     .lesson-pager a { color: #1b5eab; }
     @media (max-width: 767px) { .module-go { display: none; } .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }

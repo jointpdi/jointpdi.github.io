@@ -15,3 +15,7 @@ python3 -I printpdf.py $B $SITE/learning/files/research-will-save-us-course.pdf 
 ```
 
 `render.py` and `landing.py` look for the shell templates and `landing.json` in the folder given. The workbook Word/PDF downloads were cut from the same file (everything before the course "Introduction"), with unused images removed, and exported to PDF from Microsoft Word.
+
+## Videos
+
+The course has 10 videos of its own, now on Virginia Tech's Panopto (folder `PDI_Level1`): a course introduction plus 9 in Modules 1, 2, 4, 5, 6 and 7 (Modules 3 and 8 to 10 have none). `videos.json` lists them in course order, each with the Canvas page title it stands in for. To add one, put its Panopto id (the `id=` in its embed code) in `panopto` and rebuild: the introduction plays on `learning.html`, each other video becomes a "Video: ..." section of its module where its Canvas page was, its module card shows a video count, and the print PDF gets a link to it. A video without an id stays out. The embed hides Panopto's own title (`showtitle=false`) because the Panopto names are file names such as `V01 - RWSU - Introduction_JDH_pass_color`. The videos must be viewable without a login.

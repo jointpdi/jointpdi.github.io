@@ -25,6 +25,23 @@ DROP_PAGE = re.compile(r'self-quiz|^optional|^articulating and sharing|^notes fr
 DROP_SUBSECTION = {'module to-do list'}
 DROP_LINE = re.compile(r'^Due No due date|^Image credit: Adobe stock image', re.I)
 
+# The course videos, on Virginia Tech's Panopto (videos.json); a video without a Panopto id stays out
+VIDEOS = json.load(open(os.path.join(os.path.dirname(__file__), 'videos.json')))
+VIDEO_PAGES = {v['page']: v for v in VIDEOS if v['panopto']}
+PANOPTO = 'https://virginiatech.hosted.panopto.com/Panopto/Pages/'
+
+
+def video_embed(v):
+    src = (f'{PANOPTO}Embed.aspx?id={v["panopto"]}&amp;autoplay=false&amp;offerviewer=true'
+           '&amp;showtitle=false&amp;showbrand=true&amp;captions=false&amp;interactivity=all')
+    return (f'<div class="video"><iframe src="{src}" title="Video: {html.escape(v["title"])}" loading="lazy" '
+            'allow="autoplay; fullscreen" allowfullscreen></iframe></div>')
+
+
+def video_link(v):
+    return (f'<p>Watch the video online: <a href="{PANOPTO}Viewer.aspx?id={v["panopto"]}">{esc(v["title"])}</a> '
+            f'({v["minutes"]} minutes).</p>')
+
 
 def esc(t):
     return html.escape(t, quote=False)
@@ -49,6 +66,8 @@ def tidy(h):
     h = re.sub(r'\s*,?\s*and share it in the discussion board that comes next', '', h)
     h = re.sub(r',? and answer the questions accordingly', '', h)
     h = re.sub(r' and a discussion board post', '', h)
+    if 'Descriptive Statistics Video [18 minutes]' in VIDEO_PAGES:
+        h = h.replace('Click to the next page to watch my video', 'Next, watch my video')
     h = re.sub(r'\s*Click to the next page to watch my video[^.]*\.', '', h)
     return h
 
@@ -206,16 +225,21 @@ kept_pages = {}
 for m in modules:
     secs = []
     for p in m['pages']:
+        v = VIDEO_PAGES.get(p['title'].strip())
+        if v:
+            t = f'Video: {v["title"]} ({v["minutes"]} minutes)'
+            secs.append((slug('Video: ' + v['title']), t, video_embed(v), video_link(v)))
+            continue
         if DROP_PAGE.search(page_title(p['title'])):
             continue
         body = post_fix(render_blocks(p['blocks'], '../', 'images/'))
         if not re.sub(r'<[^>]+>', '', body).strip():
             continue
         t = page_title(p['title'])
-        secs.append((slug(t), t, body))
+        secs.append((slug(t), t, body, body))
     kept_pages[m['num']] = secs
-    toc = '\n'.join(f'<li><a href="#{s}">{esc(t)}</a></li>' for s, t, _ in secs)
-    sections = '\n'.join(f'<section class="lesson-section" id="{s}">\n<h2>{esc(t)}</h2>\n{b}\n</section>' for s, t, b in secs)
+    toc = '\n'.join(f'<li><a href="#{s}">{esc(t)}</a></li>' for s, t, _, _ in secs)
+    sections = '\n'.join(f'<section class="lesson-section" id="{s}">\n<h2>{esc(t)}</h2>\n{b}\n</section>' for s, t, b, _ in secs)
     prev_l = f'<a href="module-{m["num"]-1}.html">&larr; Module {m["num"]-1}</a>' if m['num'] > 1 else '<a href="../learning.html">&larr; All modules</a>'
     next_l = f'<a href="module-{m["num"]+1}.html">Module {m["num"]+1} &rarr;</a>' if m['num'] < len(modules) else '<a href="../learning.html">All modules &rarr;</a>'
     body = f'''
@@ -254,15 +278,19 @@ for x in intro:
     elif in_obj and objectives:
         break
 objectives = [o for o in objectives if 'research community' not in o]
-json.dump({'modules': [{'num': m['num'], 'name': m['name'], 'summary': summary(m)} for m in modules],
-           'objectives': objectives},
+intro_video = next((v for v in VIDEOS if v['module'] == 0 and v['panopto']), None)
+json.dump({'modules': [{'num': m['num'], 'name': m['name'], 'summary': summary(m),
+                        'videos': sum(1 for v in VIDEO_PAGES.values() if v['module'] == m['num'])} for m in modules],
+           'objectives': objectives,
+           'intro_video': video_embed(intro_video) if intro_video else '',
+           'all_videos': all(v['panopto'] for v in VIDEOS)},
           open(os.path.join(os.path.dirname(blocks_path), 'landing.json'), 'w'), indent=1, ensure_ascii=False)
 
 # ---- one printable document for the PDF ----
 parts = []
 for m in modules:
     parts.append(f'<h1 class="module">Module {m["num"]}: {esc(m["name"])}</h1>')
-    for s, t, b in kept_pages[m['num']]:
+    for s, t, _, b in kept_pages[m['num']]:
         b = b.replace('src="images/', f'src="{os.path.join(site, "learning", "images")}/')
         b = b.replace('href="../learning.html#workbook"', 'href="https://jointpdi.github.io/learning.html#workbook"')
         parts.append(f'<h2>{esc(t)}</h2>\n{b}')

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17
+
+- Learning: Sarah Ryan's three-minute course introduction video now plays on the page.
+
 ## 2026-12-10
 
 - News: added the Joint PDI lightning talk at the CNI Fall 2026 Membership Meeting.

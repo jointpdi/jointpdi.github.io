@@ -66,6 +66,12 @@
     .lesson-section table { border-collapse: collapse; font-size: 0.92rem; }
     .lesson-section th, .lesson-section td { border: 1px solid #dfe4ec; padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
     .lesson-section th { background: #f5f8fc; font-weight: 700; }
+    .video { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; margin: 0.5rem 0; }
+    .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .video-block { margin: 1.5rem 0 0; }
+    .video-block figcaption { color: #666; font-size: 0.93rem; margin-top: 0.4rem; text-align: center; }
+    .module-list .module-videos { display: inline-block; margin-top: 0.35rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: #eaf1fa; color: #1b5eab; font-size: 0.8rem; font-weight: 600; }
+    .module-videos::before { content: "\25B6"; font-size: 0.65rem; margin-right: 0.35rem; vertical-align: 0.1em; }
     .lesson-pager { display: flex; justify-content: space-between; border-top: 1px solid #e7ebf1; margin-top: 2rem; padding-top: 1.25rem; font-weight: 600; }
     .lesson-pager a { color: #1b5eab; }
     @media (max-width: 767px) { .module-go { display: none; } .lesson-toc ol { columns: 1; } .learning-hero h1 { font-size: 1.9rem; } }
@@ -120,9 +126,13 @@
       <h2>Research Will Save Us</h2>
       <p>Research Will Save Us provides an overview of social science research planning, design, organization, execution, and reporting. The course covers topic selection, literature review development, methodological selection, data collection and management, descriptive and inferential statistical techniques, and scholarly communication. Its focus is library and information science, but the materials are useful to anyone starting a research project.</p>
       <p>Each module has an overview with learning objectives and key concepts, annotated suggested readings, step-by-step research activities, and a skills lab.</p>
+      <figure class="video-block">
+        <div class="video"><iframe src="https://virginiatech.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=3654e556-e950-4a52-8de6-b5230117771a&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=false&amp;showbrand=true&amp;captions=false&amp;interactivity=all" title="Video: Welcome to Research Will Save Us" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+        <figcaption>Dr. Sarah E. Ryan introduces the course (3 minutes).</figcaption>
+      </figure>
       <div class="credit">
         <p><strong>Created by Dr. Sarah E. Ryan</strong>, University of North Texas. Supported by the University of North Texas and its Libraries and by the Institute of Museum and Library Services (IMLS grant RE-254915-OLS-23).</p>
-        <p>Licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" target="_blank" rel="noopener">CC BY-NC</a>: you may share and adapt these materials for noncommercial purposes with credit to the creator. This web edition was adapted from the online course for open reading; quizzes, discussion boards, videos, and course logistics are not included.</p>
+        <p>Licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" target="_blank" rel="noopener">CC BY-NC</a>: you may share and adapt these materials for noncommercial purposes with credit to the creator. This web edition was adapted from the online course for open reading; quizzes, discussion boards, module videos, and course logistics are not included.</p>
       </div>
     </div>
   </section>

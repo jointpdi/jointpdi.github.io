@@ -13,10 +13,18 @@ modules = '\n'.join(
     f'          <li><a class="module-card" href="learning/module-{m["num"]}.html">'
     f'<span class="module-num" aria-hidden="true">{m["num"]}</span>'
     f'<span class="module-body"><span class="module-title">{html.escape(m["name"], quote=False)}</span>'
-    f'<span class="module-summary">{html.escape(m["summary"], quote=False)}</span></span>'
+    f'<span class="module-summary">{html.escape(m["summary"], quote=False)}</span>'
+    + (f'<span class="module-videos">{m["videos"]} video{"s" if m["videos"] > 1 else ""}</span>' if m.get('videos') else '')
+    + '</span>'
     f'<span class="module-go" aria-hidden="true">Open &rarr;</span></a></li>'
     for m in L['modules'])
 objectives = '\n'.join(f'          <li>{o}</li>' for o in L['objectives'])
+intro_video = (f'''
+      <figure class="video-block">
+        {L["intro_video"]}
+        <figcaption>Dr. Sarah E. Ryan introduces the course (3 minutes).</figcaption>
+      </figure>''' if L.get('intro_video') else '')
+left_out = 'quizzes, discussion boards, and course logistics' if L.get('all_videos') else 'quizzes, discussion boards, module videos, and course logistics'
 
 body = f'''
   <section class="learning-hero">
@@ -30,10 +38,10 @@ body = f'''
     <div class="container">
       <h2>Research Will Save Us</h2>
       <p>Research Will Save Us provides an overview of social science research planning, design, organization, execution, and reporting. The course covers topic selection, literature review development, methodological selection, data collection and management, descriptive and inferential statistical techniques, and scholarly communication. Its focus is library and information science, but the materials are useful to anyone starting a research project.</p>
-      <p>Each module has an overview with learning objectives and key concepts, annotated suggested readings, step-by-step research activities, and a skills lab.</p>
+      <p>Each module has an overview with learning objectives and key concepts, annotated suggested readings, step-by-step research activities, and a skills lab.</p>{intro_video}
       <div class="credit">
         <p><strong>Created by Dr. Sarah E. Ryan</strong>, University of North Texas. Supported by the University of North Texas and its Libraries and by the Institute of Museum and Library Services (IMLS grant RE-254915-OLS-23).</p>
-        <p>Licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" target="_blank" rel="noopener">CC BY-NC</a>: you may share and adapt these materials for noncommercial purposes with credit to the creator. This web edition was adapted from the online course for open reading; quizzes, discussion boards, videos, and course logistics are not included.</p>
+        <p>Licensed <a href="https://creativecommons.org/share-your-work/cclicenses/" target="_blank" rel="noopener">CC BY-NC</a>: you may share and adapt these materials for noncommercial purposes with credit to the creator. This web edition was adapted from the online course for open reading; {left_out} are not included.</p>
       </div>
     </div>
   </section>
