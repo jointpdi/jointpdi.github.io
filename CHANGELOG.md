@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Learning, Module 5: added the video "Interviewing Methodology" before Method 8: Interviewing.
+- Learning, Module 4: added the video "Five-ish Tips for Organizing Your Data" after Research Step 4.1.
 - Learning, Module 4: added the video "Reliability and Validity" after Research Step 4.2.
 - Learning, Module 1: added the video "Deconstructing a Conference Poster" before the Skills Lab.
 - Learning: Sarah Ryan's three-minute course introduction video now plays on the page.
