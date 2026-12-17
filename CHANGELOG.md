@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- Learning, Module 4: added the video "Reliability and Validity" after Research Step 4.2.
 - Learning, Module 1: added the video "Deconstructing a Conference Poster" before the Skills Lab.
 - Learning: Sarah Ryan's three-minute course introduction video now plays on the page.
 
